@@ -1,0 +1,110 @@
+{
+  "n_images": 3264,
+  "per_split_class": {
+    "Training": {
+      "glioma_tumor": 826,
+      "meningioma_tumor": 822,
+      "no_tumor": 395,
+      "pituitary_tumor": 827
+    },
+    "Testing": {
+      "glioma_tumor": 100,
+      "meningioma_tumor": 115,
+      "no_tumor": 105,
+      "pituitary_tumor": 74
+    }
+  },
+  "exact_dup_bytes_extra_copies": 237,
+  "exact_dup_pixels_extra_copies": 394,
+  "near_dup_pairs": 1717,
+  "n_groups": 2107,
+  "n_groups_size_gt1": 643,
+  "images_in_dup_groups": 1800,
+  "pairs_cross_official_split": 469,
+  "test_images_with_train_neardup": 271,
+  "pairs_label_conflict": 22,
+  "label_conflict_groups": 9,
+  "images_in_label_conflict_groups": 46,
+  "image_sizes_top10": [
+    [
+      "512x512",
+      2341
+    ],
+    [
+      "236x236",
+      79
+    ],
+    [
+      "225x225",
+      43
+    ],
+    [
+      "442x442",
+      22
+    ],
+    [
+      "256x256",
+      18
+    ],
+    [
+      "630x630",
+      14
+    ],
+    [
+      "201x251",
+      10
+    ],
+    [
+      "350x350",
+      10
+    ],
+    [
+      "236x251",
+      8
+    ],
+    [
+      "236x260",
+      8
+    ]
+  ],
+  "modes": {
+    "RGB": 3264
+  },
+  "thresholds": {
+    "phash": 6,
+    "dhash": 8
+  },
+  "partition_counts": {
+    "train": {
+      "glioma_tumor": 543,
+      "meningioma_tumor": 546,
+      "no_tumor": 293,
+      "pituitary_tumor": 539
+    },
+    "val": {
+      "glioma_tumor": 92,
+      "meningioma_tumor": 92,
+      "no_tumor": 49,
+      "pituitary_tumor": 92
+    },
+    "cal": {
+      "glioma_tumor": 136,
+      "meningioma_tumor": 137,
+      "no_tumor": 75,
+      "pituitary_tumor": 135
+    },
+    "test": {
+      "glioma_tumor": 136,
+      "meningioma_tumor": 137,
+      "no_tumor": 81,
+      "pituitary_tumor": 135
+    },
+    "excluded_conflict": {
+      "glioma_tumor": 19,
+      "meningioma_tumor": 25,
+      "no_tumor": 2
+    }
+  },
+  "groups_crossing_partitions": 0,
+  "neardup_pairs_crossing_partitions": 0
+}

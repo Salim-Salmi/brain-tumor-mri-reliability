@@ -1,0 +1,108 @@
+{
+  "n_images": 7153,
+  "per_split_class": {
+    "all": {
+      "glioma": 1621,
+      "meningioma": 1775,
+      "notumor": 2000,
+      "pituitary": 1757
+    }
+  },
+  "exact_dup_bytes_extra_copies": 427,
+  "exact_dup_pixels_extra_copies": 556,
+  "near_dup_pairs": 8139,
+  "n_groups": 3925,
+  "n_groups_size_gt1": 1284,
+  "images_in_dup_groups": 4512,
+  "pairs_cross_official_split": 0,
+  "test_images_with_train_neardup": 0,
+  "pairs_label_conflict": 45,
+  "label_conflict_groups": 18,
+  "images_in_label_conflict_groups": 151,
+  "image_sizes_top10": [
+    [
+      "512x512",
+      4859
+    ],
+    [
+      "225x225",
+      334
+    ],
+    [
+      "630x630",
+      90
+    ],
+    [
+      "236x236",
+      81
+    ],
+    [
+      "201x251",
+      59
+    ],
+    [
+      "228x221",
+      51
+    ],
+    [
+      "232x217",
+      50
+    ],
+    [
+      "300x168",
+      49
+    ],
+    [
+      "442x442",
+      46
+    ],
+    [
+      "200x252",
+      44
+    ]
+  ],
+  "modes": {
+    "L": 3144,
+    "RGB": 4005,
+    "RGBA": 3,
+    "P": 1
+  },
+  "thresholds": {
+    "phash": 6,
+    "dhash": 8
+  },
+  "partition_counts": {
+    "train": {
+      "glioma": 920,
+      "meningioma": 1030,
+      "notumor": 1196,
+      "pituitary": 1046
+    },
+    "val": {
+      "glioma": 157,
+      "meningioma": 172,
+      "notumor": 200,
+      "pituitary": 176
+    },
+    "cal": {
+      "glioma": 232,
+      "meningioma": 258,
+      "notumor": 304,
+      "pituitary": 262
+    },
+    "test": {
+      "glioma": 231,
+      "meningioma": 258,
+      "notumor": 298,
+      "pituitary": 262
+    },
+    "excluded_conflict": {
+      "glioma": 81,
+      "meningioma": 57,
+      "notumor": 2,
+      "pituitary": 11
+    }
+  },
+  "groups_crossing_partitions": 0,
+  "neardup_pairs_crossing_partitions": 0
+}
