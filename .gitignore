@@ -1,0 +1,27 @@
+# Raw images, caches and run-time outputs (not part of the repository)
+data/raw/
+data/cache/
+outputs/
+weights/
+# Model weights and pickles
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.pkl
+*.pickle
+# Python and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+*.log
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
