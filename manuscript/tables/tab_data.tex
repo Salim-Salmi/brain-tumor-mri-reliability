@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Data-integrity audit and duplicate-aware split. Near-duplicates: pHash$\le$6 and dHash$\le$8 bits; groups by union--find.}
+\label{tab:data}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lrr}
+\toprule
+ & Combined-7153 & SARTAJ \\
+\midrule
+Images & 7153 & 3264 \\
+Extra pixel-identical copies & 556 & 394 \\
+Near-duplicate pairs & 8139 & 1717 \\
+Duplicate groups (size $>$1) & 1284 & 643 \\
+Images in duplicate groups & 4512 & 1800 \\
+Label-conflict groups/images (excl.) & 18 / 151 & 9 / 46 \\
+Pairs across official Train/Test & n/a & 469 \\
+Official test imgs with train near-dup. & n/a & 271 \\
+Split train/val/cal/test & 4192/705/1056/1049 & 1921/325/483/489 \\
+\bottomrule
+\end{tabular}}
+\end{table}

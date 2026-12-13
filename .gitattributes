@@ -1,0 +1,9 @@
+# Large per-image outputs are stored as regular files (each < 3 MB).
+# Model checkpoints are NOT tracked (.gitignore). If you decide to version them with Git LFS
+# instead of attaching them to a release/Zenodo record, run `git lfs install`, remove `*.pt`
+# from .gitignore and uncomment the next line:
+# *.pt filter=lfs diff=lfs merge=lfs -text
+*.npz binary
+*.pkl binary
+*.pdf binary
+*.png binary

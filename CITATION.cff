@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or the released results, please cite the article below."
+title: "brain-tumor-mri-reliability: code and results for a leakage-audited evaluation of reliability signals for brain tumor MRI"
+type: software
+version: "2.0.0"
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/Salim-Salmi/brain-tumor-mri-reliability"
+keywords:
+  - brain tumor MRI
+  - uncertainty quantification
+  - Grad-CAM
+  - explanation stability
+  - selective classification
+  - risk control
+  - data leakage
+authors:
+  - family-names: Salmi
+    given-names: Salim
+    affiliation: "Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+  - family-names: Oughdir
+    given-names: Lahcen
+    affiliation: "Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+preferred-citation:
+  type: article
+  title: "Does Explanation Instability Add to Confidence? A Leakage-Audited Evaluation of Reliability Signals and Certified Selective Classification for Brain Tumor MRI"
+  status: submitted
+  authors:
+    - family-names: Salmi
+      given-names: Salim
+      affiliation: "Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+    - family-names: Oughdir
+      given-names: Lahcen
+      affiliation: "Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+  year: 2026

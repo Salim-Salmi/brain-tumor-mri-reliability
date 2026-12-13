@@ -1,0 +1,19 @@
+dataset,cls,n,frac_in_dup_group,median_group_size_if_dup,note
+Combined-7153,glioma,1621,0.4268969771745836,3.0,
+Combined-7153,meningioma,1775,0.5487323943661971,2.0,
+Combined-7153,notumor,2000,0.915,7.0,
+Combined-7153,pituitary,1757,0.5782583949914627,3.0,
+Combined-7153,conflict:glioma<->meningioma,34,,,
+Combined-7153,conflict:glioma<->notumor,8,,,
+Combined-7153,conflict:glioma<->pituitary,2,,,
+Combined-7153,conflict:meningioma<->pituitary,1,,,
+Combined-7153,group_size_hist,3925,,2.0,"{""1"": 2641, ""2"": 653, ""3"": 241, ""4"": 145, ""5"": 90, ""6"": 38, ""7"": 31, ""8"": 22, ""9"": 17, ""10"": 8, ""11"": 14, ""12"": 4, ""13"": 3, ""14"": 5, ""15"": 1, ""16"": 2, ""17"": 3, ""18"": 1, ""21"": 1, ""24"": 1, ""26"": 1, ""27"": 1, ""28"": 1, ""46"": 1}"
+SARTAJ,glioma_tumor,926,0.458963282937365,3.0,
+SARTAJ,meningioma_tumor,937,0.5325506937033084,2.0,
+SARTAJ,no_tumor,500,0.636,4.0,
+SARTAJ,pituitary_tumor,901,0.6193118756936737,3.0,
+SARTAJ,conflict:glioma_tumor<->meningioma_tumor,13,,,
+SARTAJ,conflict:glioma_tumor<->no_tumor,2,,,
+SARTAJ,conflict:meningioma_tumor<->glioma_tumor,7,,,
+SARTAJ,group_size_hist,2107,,2.0,"{""1"": 1464, ""2"": 390, ""3"": 111, ""4"": 88, ""5"": 24, ""6"": 14, ""7"": 7, ""8"": 6, ""10"": 2, ""14"": 1}"
+SARTAJ,cross_split_pairs_exact(phash=0),364,,,

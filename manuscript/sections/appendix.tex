@@ -1,0 +1,22 @@
+\appendices
+\section{Additional Visual Evidence}
+\label{app:visual}
+Fig.~\ref{fig:examples} shows one randomly drawn correctly classified
+and one randomly drawn misclassified test image per true class (fixed
+seed), with the Grad-CAM map for the predicted class. Fig.~\ref{fig:reliability}
+shows the reliability diagrams summarised in Table~\ref{tab:calib}.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_examples}
+\caption{Classification examples (Combined-7153 test, RN18-s0). For each true class, one correctly classified (top) and one misclassified (bottom) image drawn at random (fixed seed); left of each pair: input, right: Grad-CAM for the predicted class. $p$ is the predicted-class probability (MSP).}
+\label{fig:examples}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_reliability}
+\caption{Reliability diagrams on the Combined-7153 test partition (RN18-s0), 15 equal-width bins; numbers inside bars are bin counts. Bars below the diagonal indicate over-confidence.}
+\label{fig:reliability}
+\end{figure*}
+\clearpage

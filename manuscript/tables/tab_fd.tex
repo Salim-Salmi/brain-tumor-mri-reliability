@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering
+\caption{Error detection on the held-out pool (calibration $\cup$ test; nothing fitted on it). Columns 2--5: Combined-7153 ResNet-18 seed 0 with 95\% bootstrap CIs; remaining columns: AUROC of the other models. AURC $\times10^2$; R@80: selective risk (\%) at 80\% coverage; C@2: largest coverage with risk $\le$2\%. Bold: best AUROC per column. $^\dagger$: AUROC lower than MSP (paired DeLong, Holm-adjusted $p<0.05$).}
+\label{tab:fd}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccccc}
+\toprule
+ & \multicolumn{6}{c}{Combined-7153} & \multicolumn{3}{c}{SARTAJ} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-10}
+Score & AUROC (RN18-s0) & AURC & R@80 & C@2 & RN18-s1 & EffB0 & RN18-s0 & RN18-s1 & RN18-s2 \\
+\midrule
+MSP & 0.872 [0.831, 0.910] & 1.03 & 1.1 & 0.91 & 0.870 & 0.937 & 0.824 & 0.810 & 0.859 \\
+MSP (TS) & 0.873 [0.832, 0.911] & 1.02 & 1.1 & 0.91 & 0.870 & 0.937 & 0.824 & 0.810 & 0.858 \\
+Entropy & 0.869$^\dagger$ [0.827, 0.907] & 1.06 & 1.1 & 0.91 & 0.867 & 0.937 & 0.819 & 0.812 & 0.860 \\
+MC-dropout MSP & 0.873 [0.833, 0.911] & 0.99 & 1.1 & 0.91 & 0.870 & 0.938 & 0.825 & 0.810 & 0.859 \\
+MC-dropout MI & 0.865 [0.824, 0.903] & 1.03 & 1.4 & 0.88 & 0.873 & \textbf{0.942} & 0.822 & 0.797 & 0.844 \\
+\addlinespace[2pt]
+$U$ (pert.\ variance) & 0.798$^\dagger$ [0.757, 0.836] & 1.39 & 2.5 & 0.73 & 0.815 & 0.876$^\dagger$ & 0.651$^\dagger$ & 0.631$^\dagger$ & 0.662$^\dagger$ \\
+$U_{\mathrm{flip}}$ & 0.778$^\dagger$ [0.728, 0.827] & 1.86 & 2.2 & 0.77 & 0.801$^\dagger$ & 0.854$^\dagger$ & 0.651$^\dagger$ & 0.670$^\dagger$ & 0.666$^\dagger$ \\
+Pert.\ entropy & 0.820$^\dagger$ [0.781, 0.858] & 1.26 & 2.1 & 0.80 & 0.854 & 0.877$^\dagger$ & 0.744$^\dagger$ & 0.736$^\dagger$ & 0.790$^\dagger$ \\
+\addlinespace[2pt]
+$S_{\mathrm{var}}$ (V1) & 0.811 [0.766, 0.853] & 1.33 & 2.1 & 0.75 & 0.832 & 0.846$^\dagger$ & 0.729$^\dagger$ & 0.752 & 0.698$^\dagger$ \\
+$S_\rho$ & 0.804$^\dagger$ [0.759, 0.847] & 1.48 & 1.9 & 0.80 & 0.824 & 0.787$^\dagger$ & 0.702$^\dagger$ & 0.679$^\dagger$ & 0.703$^\dagger$ \\
+$S_{\mathrm{SSIM}}$ & 0.809$^\dagger$ [0.766, 0.851] & 1.37 & 2.1 & 0.78 & 0.853 & 0.774$^\dagger$ & 0.736$^\dagger$ & 0.741$^\dagger$ & 0.732$^\dagger$ \\
+$S_{\mathrm{IoU}}$ & 0.794$^\dagger$ [0.746, 0.839] & 1.57 & 2.1 & 0.79 & 0.815 & 0.825$^\dagger$ & 0.752$^\dagger$ & 0.725$^\dagger$ & 0.723$^\dagger$ \\
+$S_{\mathrm{CoM}}$ & 0.790$^\dagger$ [0.745, 0.834] & 1.52 & 2.1 & 0.79 & 0.816 & 0.746$^\dagger$ & 0.752 & 0.712$^\dagger$ & 0.694$^\dagger$ \\
+\addlinespace[2pt]
+$J$ (V1, equal wts.) & 0.813 [0.770, 0.853] & 1.31 & 2.1 & 0.78 & 0.838 & 0.895 & 0.707$^\dagger$ & 0.701$^\dagger$ & 0.694$^\dagger$ \\
+LR($U$,$S$) & 0.824 [0.783, 0.863] & 1.26 & 2.1 & 0.79 & 0.857 & 0.865$^\dagger$ & 0.715$^\dagger$ & 0.733$^\dagger$ & 0.684$^\dagger$ \\
+\addlinespace[2pt]
+LR(MSP,$U$) & 0.873 [0.832, 0.911] & 1.02 & 1.0 & 0.91 & 0.877 & 0.941 & 0.823 & 0.795 & 0.835$^\dagger$ \\
+LR(MSP,$S$) & \textbf{0.876} [0.835, 0.914] & 1.00 & 1.0 & 0.92 & 0.877 & 0.934 & 0.826 & 0.841 & \textbf{0.860} \\
+LR(MSP,$U$,$S$) & 0.875 [0.834, 0.913] & 1.01 & 1.0 & 0.91 & \textbf{0.879} & 0.939 & \textbf{0.829} & \textbf{0.843} & 0.837$^\dagger$ \\
+\midrule
+Errors / pool size & \multicolumn{4}{c}{98 / 2105} & 87 & 64 & 92 & 104 & 98 \\
+\bottomrule
+\end{tabular}
+\end{table*}

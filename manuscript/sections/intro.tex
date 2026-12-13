@@ -1,0 +1,82 @@
+%% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+%% =====================================================================
+\IEEEPARstart{D}{eep} networks fine-tuned on public brain MRI collections
+routinely report high accuracy for distinguishing glioma, meningioma,
+pituitary tumour and non-tumour slices. Accuracy alone, however, says
+nothing about \emph{which} individual predictions can be trusted. A
+decision-support tool must be able to flag cases that are likely to be
+wrong and hand them to a radiologist, and it should state how often
+the cases it does not flag are wrong~\cite{begoli2019need,kompa2021second,leibig2017leveraging}.
+
+Two families of signals are commonly proposed for this purpose.
+\emph{Uncertainty} scores---softmax confidence, MC
+dropout~\cite{gal2016dropout}, deep ensembles~\cite{lakshminarayanan2017ensembles},
+or the variability of predictions under input perturbations
+(test-time augmentation, TTA)~\cite{wang2019aleatoric}---aim to rank
+predictions by their probability of error~\cite{kurz2022uncertainty,faghani2023quantifying}.
+\emph{Explanations} such as Grad-CAM~\cite{selvaraju2017gradcam} are
+mostly inspected visually, although saliency maps are known to be
+fragile under small perturbations~\cite{ghorbani2019fragile} and to fail
+trustworthiness criteria in medical imaging~\cite{arun2021assessing,saporta2022benchmarking}.
+A natural hypothesis is that a prediction whose explanation changes
+under perturbations that should not matter is less reliable, and that
+such \emph{explanation instability} could complement uncertainty in
+deciding when to defer~\cite{salvi2025explainability}.
+
+Version~1 of this work proposed exactly this combination: a
+perturbation-based ``self-consistency'' uncertainty, a Grad-CAM
+instability score, an equal-weight joint score, and a conformal
+threshold claimed to guarantee a bounded error rate among accepted
+cases. An independent audit of that version (supplementary
+\texttt{AUDIT\_REPORT}) found that none of its numbers could be
+reproduced from the released material, that three qualitative figures
+had been generated from synthetic images, that the risk-control
+procedure did not control the stated quantity, and that the evaluation
+data contained extensive duplication. This paper is the result of
+re-doing the study from scratch with a protocol designed to answer the
+original question rigorously:
+
+\emph{Does Grad-CAM instability under input perturbation carry
+information about classification errors beyond confidence and
+perturbation sensitivity, and can reliability scores be turned into a
+selective classifier with a valid risk guarantee?}
+
+Our contributions are:
+\begin{enumerate}
+\item \textbf{A leakage-audited protocol.} We quantify exact and
+near-duplicate images in two public brain-tumour MRI collections---in
+the larger one 63\% of images belong to near-duplicate groups, and in
+the smaller one 69\% of the official test images have a near-duplicate
+in the training folder---and evaluate with duplicate-aware
+train/validation/calibration/test splits.
+\item \textbf{A controlled ablation of reliability signals}
+(MSP, temperature scaling, entropy, last-layer MC dropout, a deep
+ensemble, perturbation sensitivity, six explanation-instability
+metrics, and fused scores) with paired DeLong tests, nested
+likelihood-ratio tests and cross-validated AUROC, across two datasets,
+two architectures and several seeds. We find that confidence is the
+strongest single signal, that perturbation sensitivity and the
+Version~1 joint score are \emph{weaker} than confidence, and that
+explanation instability usually adds statistically significant but
+small and model-dependent incremental information (five of six models).
+\item \textbf{A perturbation-validity analysis} showing that the
+perturbations assumed to be semantics-preserving change about one
+prediction in ten, and that faint noise systematically pushes
+predictions towards one class---a dataset shortcut that limits the
+meaning of perturbation-based uncertainty in these collections. We also
+separate explanation stability from faithfulness.
+\item \textbf{Certified selective classification.} We show analytically
+and in simulation why the widely used ``quantile of correct-sample
+scores'' rule does not control $\Pr(\text{error}\mid\text{accepted})$,
+and apply Learn-then-Test~\cite{angelopoulos2025ltt} with binomial
+p-values, which does, including its finite-sample limits on small
+datasets.
+\item \textbf{Transparent reporting}: a simulated-triage sensitivity
+analysis over reader accuracy and correlated errors, and release of
+code, split manifests and all raw model outputs.
+\end{enumerate}
+
+We do not claim a new uncertainty estimator, a new explanation method
+or new risk-control theory, and we make no clinical claim.

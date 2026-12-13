@@ -1,0 +1,433 @@
+%% =====================================================================
+\section{Results}
+\label{sec:results}
+%% =====================================================================
+Unless stated otherwise, numbers refer to the primary model
+(Combined-7153, ResNet-18, seed~0, ``RN18-s0''); other models are
+reported in the tables. All values are traceable to files listed in
+the supplementary number trace.
+
+\subsection{Data Integrity}
+\label{sec:res_data}
+Table~\ref{tab:data}, Fig.~\ref{fig:dataset} and Fig.~\ref{fig:dups} summarise the audit.
+In Combined-7153, 556 images are extra pixel-identical copies and
+4,512 of 7,153 images (63\%) belong to one of 1,284 near-duplicate
+groups (largest group: 46 images, typically consecutive slices of one
+examination). Eighteen groups (151 images) contain the same or nearly
+the same image under different labels. SARTAJ shows the same pattern
+and, because it ships with an official split, the consequence for
+leakage is directly visible: 469 near-duplicate pairs straddle the
+official Training/Testing folders, and 271 of its 394 official test
+images (69\%) have a near-duplicate in the training folder. Any
+evaluation that uses the official SARTAJ split, or a random image-level
+split of either collection, therefore tests partly on training
+images. After group-aware splitting, no duplicate group and no
+near-duplicate pair crossed partitions in either collection.
+
+\input{tables/tab_data}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_dataset_overview}
+\caption{Data overview. (a)~Two randomly drawn test images per class (fixed seed) from each collection, after conversion to grey-scale and resizing to $224\times224$. (b)~Class counts in the duplicate-aware partitions of Combined-7153. (c)~Fraction of images that belong to a near-duplicate group, per class; numbers above bars are the median group size among grouped images. Duplication is class-dependent and highest for ``no tumor'' in Combined-7153 (91.5\%).}
+\label{fig:dataset}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_duplicates}
+\caption{Examples from the SARTAJ integrity audit: a pixel-identical image present in both official Training and Testing folders, adjacent slices of the same examination linked as near-duplicates, and the same image filed under two different classes. All three would leak information across a random or official image-level split.}
+\label{fig:dups}
+\end{figure*}
+
+\subsection{Classification and Calibration}
+\label{sec:res_calib}
+Table~\ref{tab:calib} reports test accuracy and calibration. With
+duplicate-aware splits, RN18-s0 reaches 0.949 test accuracy on
+Combined-7153 (0.892 on SARTAJ). The plain softmax is already well
+calibrated on Combined-7153 (ECE 0.023, 95\% CI [0.016, 0.035]).
+Temperature scaling fitted on the validation split chose $T=0.93$
+(slight sharpening) and did \emph{not} improve test calibration
+(ECE 0.030, NLL 0.168 vs.\ 0.165); the same occurred for Combined-7153
+RN18-s1 and all three SARTAJ models ($T=0.87$--$1.04$), whereas for
+EfficientNet-B0 ($T=1.12$) it slightly improved ECE (0.014 vs.\ 0.017).
+This is not an implementation error: the validation split is small
+(24 errors on Combined-7153, 32 on SARTAJ), it was also used for
+checkpoint selection by validation NLL, and the softmax was close to
+calibrated, so a one-parameter fit to few errors does not transfer;
+the confidence intervals of all ECE values overlap. Last-layer MC
+dropout produces genuinely different probabilities (maximum absolute
+difference to the softmax 0.028) and changes calibration marginally.
+Averaging predictions over the perturbed inputs (as Version~1 did when
+defining $\bar p$) \emph{lowers} accuracy (0.932 vs.\ 0.949) and worsens
+ECE (0.062) and NLL, because the perturbations themselves move
+predictions (Section~\ref{sec:res_pert}). Calibration is therefore a
+property of the predictive distribution used, not of $U$, and we no
+longer attribute calibration values to the perturbation score.
+
+\input{tables/tab_calib}
+Reliability diagrams are given in Appendix~\ref{app:visual} (Fig.~\ref{fig:reliability}).
+
+
+\subsection{Which Signal Detects Errors? Ablation}
+\label{sec:res_fd}
+Table~\ref{tab:fd} and Fig.~\ref{fig:forest} compare all scores on the
+held-out pools of six models (Combined-7153: 98, 87 and 64 errors among
+2,105 images for RN18-s0, RN18-s1 and EfficientNet-B0; SARTAJ: 92, 104
+and 98 errors among 972 images for RN18-s0/s1/s2). Four results are
+consistent across models.
+
+\emph{(i) Confidence-based scores are the strongest single signals.}
+For RN18-s0 on Combined-7153, MSP reached AUROC 0.872 [0.831, 0.910].
+Across the six models MSP ranged from 0.810 to 0.937; temperature
+scaling, entropy and MC-dropout MSP/MI were all within 0.016 of MSP, and
+the only Holm-significant difference was a 0.004 lower AUROC of entropy
+for RN18-s0 on Combined-7153.
+
+\emph{(ii) Perturbation sensitivity is a weaker error detector than
+MSP.} $U$ was lower than MSP in all six models, by 0.055--0.198
+(RN18-s0 on Combined-7153: 0.798 [0.757, 0.836]); the difference was
+Holm-significant in five of six models. The prediction-flip rate
+behaved similarly (0.651--0.854). Perturbation sensitivity therefore
+does not offer better discrimination than the softmax it requires
+anyway.
+
+\emph{(iii) Explanation instability alone, and the Version~1 joint
+score, are also weaker than MSP.} $S_{\mathrm{var}}$ reached
+0.698--0.846 and the alternative stability metrics 0.679--0.853. The
+equal-weight joint score $J$ of Version~1 (0.694--0.895) was lower than
+MSP in all six models (by 0.032--0.166; Holm-significant on the three
+SARTAJ models), and its risk--coverage curve lies above that of MSP over
+almost the whole coverage range (Fig.~\ref{fig:riskcov}).
+
+\emph{(iv) Explanation instability carries incremental, but small and
+model-dependent, information.} In nested logistic models of the error
+indicator (Table~\ref{tab:inc}), adding $\log S_{\mathrm{var}}$ to
+logit-MSP and $\log U$ was significant in five of six models
+(likelihood-ratio $\chi^2_1$ from 6.4 to 53.5, $p\le0.012$; not
+significant for EfficientNet-B0, $p=0.12$), whereas adding $U$ to MSP
+was significant in only three. The 5-fold cross-validated AUROC of the full model
+exceeded that of MSP alone by 0.006--0.017 on Combined-7153 and by
+0.008--0.050 on SARTAJ; relative to MSP$+U$ the change was
+$-0.003$ to $+0.005$ on Combined-7153 and $+0.006$ to $+0.053$ on SARTAJ. Out of sample, with fusion
+weights fitted on the small validation split, the gain was less
+reliable: LR(MSP,$U$,$S$) differed from MSP by $-0.023$ to $+0.033$
+(Holm-significant improvements for RN18-s0 and RN18-s1 on
+Combined-7153 and RN18-s1 on SARTAJ, a significant \emph{loss} for SARTAJ
+RN18-s2, and no difference for EfficientNet-B0). The rank-based
+instability $S_\rho$ did not add information beyond MSP and $U$ for
+RN18-s0 on Combined-7153 (LRT $p=0.54$), suggesting that part of the
+incremental signal of $S_{\mathrm{var}}$ is tied to its min--max
+normalisation (Section~\ref{sec:res_xai}).
+
+\emph{Deep ensemble.} The three SARTAJ seeds formed an ensemble with
+pool accuracy 0.910 (members 0.893--0.905) and lower ECE (0.035 vs.\
+0.043 for seed~0); its MSP detected its own errors with AUROC 0.826
+[0.789, 0.860], similar to single-model MSP, and ensemble disagreement
+was a poor detector (0.596; supplementary \texttt{ensemble.csv}).
+
+The answer to the central question is therefore nuanced: Grad-CAM
+instability is usually statistically \emph{complementary} to
+confidence---it carries information about errors that MSP and $U$ do
+not---but the practical gain is small, varies between seeds and
+architectures, and is not guaranteed to survive a fusion fitted on a
+small validation set.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_auroc_forest}
+\caption{Error-detection AUROC with 95\% stratified bootstrap CIs on the held-out pool, for all models. Rows are grouped into confidence-based baselines, perturbation-sensitivity scores, explanation-instability scores and fused scores.}
+\label{fig:forest}
+\end{figure*}
+
+\input{tables/tab_fd}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_risk_coverage}
+\caption{Risk--coverage curves on the held-out pool (lower is better). Horizontal grey line: error rate at full coverage; dotted: oracle ranking.}
+\label{fig:riskcov}
+\end{figure*}
+
+\emph{Distributions and decisions.} Fig.~\ref{fig:signals}a--c shows
+why the three signals rank errors differently: errors are shifted
+towards low confidence, high $U$ and high $S_{\mathrm{var}}$, but the
+overlap with correct predictions is largest for $U$, whose correct
+predictions spread over five orders of magnitude. Within strata of
+equal confidence (Fig.~\ref{fig:signals}d), images with above-median
+$S_{\mathrm{var}}$ had higher error rates than those below the median,
+which is the visual counterpart of the significant likelihood-ratio
+tests; the difference is concentrated in the least confident quintile,
+where MSP already defers most cases.
+Fig.~\ref{fig:decision} therefore asks the practical question: at a
+fixed coverage, how many \emph{additional} errors does a signal defer
+compared with MSP? On Combined-7153 the fused LR(MSP,$U$,$S$) deferred
+0--2 more errors than MSP at 80, 90 and 95\% coverage (none
+significant; 64--98 errors per model), and its deferred set overlapped
+that of MSP with Jaccard index 0.82--0.95. Used alone, $U$ deferred
+7--29 fewer errors and $S_{\mathrm{var}}$ 7--19 fewer. On SARTAJ the
+picture depended on the seed: for RN18-s1 the fused score deferred
+5--7 more errors (significant at 90\% coverage) and the cross-fitted
+fusion 7--12 more (significant at all three coverages), whereas for
+RN18-s2 the fused score deferred up to 7 fewer. Statistically detectable
+incremental information thus rarely changes which cases are deferred.
+
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_signals}
+\caption{Reliability signals vs.\ correctness (Combined-7153, RN18-s0, held-out pool; 2,007 correct, 98 errors). (a)--(c)~Distribution of $1-$MSP, $U$ and $S_{\mathrm{var}}$ (log axes; percentage of each group per bin); titles give the error-detection AUROC with 95\% CI from Table~\ref{tab:fd}. (d)~Error rate within MSP quintiles, split at the pool median of $S_{\mathrm{var}}$.}
+\label{fig:signals}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_decision_level}
+\caption{Decision-level comparison with MSP. For each model (C: Combined-7153, S: SARTAJ) and coverage, the difference between the number of true errors in the deferred set of an alternative score and in that of MSP, per 1000 held-out cases, with paired bootstrap 95\% CIs (2,000 resamples). Positive values: the alternative defers more errors than MSP. Filled markers: CI excludes zero. Computed from the stored per-image scores (supplementary \texttt{decision\_level.csv}).}
+\label{fig:decision}
+\end{figure*}
+
+\subsection{Relationship Between $U$ and $S$}
+\label{sec:res_align}
+The positive association reported in Version~1 is reproduced:
+Spearman $\rho(U,S_{\mathrm{var}})=0.68$ [0.66, 0.70] on Combined-7153 and
+0.67 [0.63, 0.70] on SARTAJ for RN18-s0, and 0.50--0.70 across all six
+models (Table~\ref{tab:inc}, Fig.~\ref{fig:scatter}); for RN18-s0 on
+Combined-7153 Pearson $r$ was 0.69 on the raw scale and 0.63 on the log
+scale. Two
+caveats change its interpretation. First, the association is expected
+by construction: both scores are computed from the same perturbed
+inputs, and when a perturbation flips or nearly flips the prediction
+the Grad-CAM gradient for $\hat y$ changes too. Rank-based stability
+metrics that discard map scale correlate even more strongly with $U$
+($S_\rho$: 0.87, unit-sum $S_{\mathrm{var}}$: 0.90; Table~\ref{tab:xai}).
+Second, the association is only partly mediated by confidence (partial
+Spearman given MSP: 0.61 for RN18-s0; 0.38--0.66 across models), and it is not specific to errors: it holds
+within correct predictions and within errors (supplementary
+\texttt{correlation.csv}). A strong $U$--$S$ correlation is therefore
+neither evidence that explanation instability is ``a model property''
+nor evidence of complementary value; the incremental-value analysis
+above is the relevant test.
+
+\input{tables/tab_inc}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_U_S_scatter}
+\caption{Perturbation sensitivity $U$ vs.\ explanation instability $S_{\mathrm{var}}$ on the held-out pool (log axes; circles: correct, triangles: errors). Titles give Spearman $\rho$ with 95\% bootstrap CI and the partial Spearman correlation given MSP.}
+\label{fig:scatter}
+\end{figure*}
+
+\subsection{Explanation-Stability Metrics, Normalisation and Faithfulness}
+\label{sec:res_xai}
+Table~\ref{tab:xai} shows that the choice of stability metric matters
+less than its normalisation: all normalised or rank-based metrics had
+AUROC 0.79--0.82, whereas the variance of \emph{raw} (unnormalised)
+Grad-CAM maps had AUROC 0.548 and was essentially uncorrelated with MSP
+($\rho=0.07$). Min--max normalisation turns $S_{\mathrm{var}}$ into a
+measure of \emph{where} attribution lies relative to its own maximum;
+maps with a weak, diffuse peak are amplified, so $S_{\mathrm{var}}$ partly
+reflects how concentrated the clean map is. For RN18-s0 no map was all-zero (in the other models 0.1--0.5\% of
+images had at least one dead map), so the undefined case of min--max
+normalisation was practically irrelevant.
+
+Stability is not faithfulness. In the occlusion test, replacing the
+10\% of pixels with the highest Grad-CAM values reduced the predicted-class
+probability by 0.147 on average, versus 0.033 for random patches of
+equal area (faithfulness gap +0.114; positive for 74\% of test images),
+so the maps are on average more informative than chance. The gap was,
+however, \emph{larger} for the least stable quartile ($+0.182$) than for
+the most stable quartile ($+0.077$) (Spearman $\rho=0.21$ between
+$S_{\mathrm{var}}$ and the gap): stable maps belong mostly to saturated,
+high-confidence predictions whose probability barely moves when any
+region is occluded. A stable explanation is therefore not a more
+faithful one in this sense. In the model-randomisation sanity
+check~\cite{adebayo2018sanity}, re-initialising the last residual block
+made Grad-CAM maps unrelated to the trained ones (median Spearman
+0.00), i.e.\ Grad-CAM passed this check. Without lesion masks (not
+available in either collection) we could not test localisation; the
+qualitative examples in Fig.~\ref{fig:qual} include a stable,
+confidently wrong prediction whose attribution stays on the same region
+across perturbations.
+
+\input{tables/tab_xai}
+
+\subsection{Are the Perturbations Semantics-Preserving?}
+\label{sec:res_pert}
+Version~1 assumed that Gaussian noise ($\sigma_\eta=0.02$) and mild blur
+preserve diagnostic content. For the model this is false
+(Table~\ref{tab:pert}, Fig.~\ref{fig:pert}). On a fixed subset of 500
+test images (clean accuracy 0.944), additive noise with $\sigma=0.01$,
+which is visually imperceptible, lowered accuracy to 0.878 and flipped
+9.1\% of predictions; $\sigma=0.05$ lowered it to 0.558. Blur was benign
+at $\sigma=0.5$\,px (accuracy 0.958) but not at 1--3\,px
+(0.834--0.594). Brightness shifts up to $\pm0.1$, contrast changes up to $\pm40\%$ and gamma changes up to 25\% were largely benign (accuracy 0.930--0.948, flip rate $\le4.5\%$), whereas halving the resolution lowered accuracy to 0.836. Because Version~1's default family
+combines $\sigma_\eta=0.02$ noise with blur up to 1\,px, its
+perturbations change the model's decision for roughly one image in ten,
+and Grad-CAM similarity to the clean map drops accordingly.
+
+A follow-up experiment located the cause (supplementary
+\texttt{noise\_shortcut\_resnet18\_s0.csv}). Noise with $\sigma=0.01$
+restricted to the black background flipped 1.7\% of predictions,
+whereas the same noise restricted to the head flipped 8.0\%, and 195 of
+the 200 foreground-noise flips were \emph{towards ``pituitary''},
+mostly from meningioma and glioma. A faint change of texture thus
+pushes the classifier towards one class, which is consistent with a
+source- or acquisition-related shortcut~\cite{geirhos2020shortcut} in
+these merged collections (in which tumour classes come from different
+source datasets) rather than with diagnostic uncertainty. Under such
+conditions $U$ measures the distance of an image to a shortcut
+boundary as much as diagnostic ambiguity, which explains its weak
+error-detection performance.
+
+\input{tables/tab_pert}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_perturbation_families}
+\caption{Perturbation validity (Combined-7153, RN18-s0, 500 test images, 5 draws each): accuracy under perturbation (dotted: clean accuracy), prediction-flip rate, and Grad-CAM Spearman similarity to the clean map, for increasing magnitude levels of each family (see Table~\ref{tab:pert} for magnitudes).}
+\label{fig:pert}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_qualitative_v2}
+\caption{Real test cases (Combined-7153, RN18-s0) drawn at random (fixed seed) from four groups defined by correctness and explanation instability ($S_{\mathrm{var}}$ in the lowest or highest quintile; for errors, below or above the median). Columns: input; the first of the ten perturbed copies used for $U$ and $S$ (noise $\sigma_\eta=0.02$ plus random blur), regenerated by replaying the seeded perturbation stream and checked against the stored perturbed logits (maximum absolute difference $<10^{-5}$); Grad-CAM for the clean image and for perturbed copies \#1--\#3 (target $\hat y$ throughout, min--max normalised). Labels in image corners give the prediction and its probability on each perturbed copy; red labels mark a change of the predicted class. ``flips'' counts changed predictions among the ten copies.}
+\label{fig:qual}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_confident_errors}
+\caption{High-confidence errors (MSP $\ge0.9$). (a,b)~True vs.\ predicted class of all such errors on the held-out pool of RN18-s0 (diagonal not applicable). (c)~Combined-7153 test images of true meningiomas predicted as pituitary with MSP $\ge0.9$: one image from each of four randomly drawn duplicate groups (fixed seed); top: input with predicted-class probability, bottom: Grad-CAM for the predicted class with $U$ and $S_{\mathrm{var}}$. The figure documents a recurring confusion; it does not establish its cause.}
+\label{fig:conf}
+\end{figure*}
+
+\subsection{Sensitivity of $U$}
+\label{sec:res_sens}
+Table~\ref{tab:sens} reports error-detection AUROC of $U$ on the same
+500 images (25 errors; AUROCs on this subset are therefore noisy).
+The ranking induced by $U$ was stable in $T$ (AUROC 0.845 for $T=2$ to
+0.855--0.865 for $T\ge5$; Spearman agreement between $T=10$ and $T=30$:
+0.98) and across perturbation seeds (rank agreement 0.96 between two perturbation seeds). It was
+\emph{not} stable in magnitude: with $\sigma_\eta=0.1$ the AUROC fell to
+0.501 (chance) as 47\% of perturbed predictions flipped, and limiting
+blur to 0.5\,px changed it to 0.744. EfficientNet-B0 behaved in the same way (AUROC 0.906 at the default setting, 0.517 at $\sigma_\eta=0.05$ and 0.477 at $\sigma_\eta=0.1$), so the magnitude dependence is not specific to one architecture. Reproducing the
+Version~1 code path---perturbing the ImageNet-normalised tensor and
+clipping it to $[0,1]$---turned $U$ into a worse-than-chance error detector (AUROC 0.427), flipped 70\% of perturbed predictions, and gave a ranking only weakly related to the corrected $U$ (Spearman 0.30); results produced with that code therefore do not describe the method as written. Taken together, $U$ is not an
+intrinsic property of an image--model pair; it is defined only relative
+to a perturbation distribution, which must be justified and reported.
+
+\input{tables/tab_sens}
+
+\subsection{Certified Selective Classification}
+\label{sec:res_risk}
+\emph{Synthetic validation.} With known ground truth
+(Fig.~\ref{fig:risk}a; supplementary \texttt{sim\_risk\_control.csv}),
+the Version~1 rule exceeded the target selective risk in 100\% of 1,000
+replications whenever $\alpha$ was below the base error rate, for all
+calibration sizes; the naive plug-in rule, which has no finite-sample correction, exceeded it in 49--59\% of replications for the informative score and in 52--96\% for the weak and uninformative scores whenever $\alpha$ was below the base error rate. LTT exceeded $\alpha$ in at most 8.0\% of replications
+across all 27 scenario$\times n\times\alpha$ settings (nominal
+$\delta=0.1$), at the price of lower coverage, which shrank to zero when
+too few calibration cases were available to certify a small $\alpha$.
+
+\emph{Real data.} Table~\ref{tab:risk} and Fig.~\ref{fig:risk}b--c show
+the same behaviour on MRI. On Combined-7153 (test error 5.1\%), at
+$\alpha=0.02$ the Version~1 rule accepted 96\% of test cases with a test
+selective risk of 0.031 [0.021, 0.043], i.e.\ above target, and its
+empirical risk exceeded $\alpha$ in 99.9\% of 1,000 random re-splits.
+LTT accepted 83\% of cases with selective risk 0.017 [0.010, 0.028],
+and over 1,000 random re-splits of the pool its empirical risk exceeded
+$\alpha$ in 9.1\% of re-splits, with a mean coverage of only 37\%: the
+official split happened to allow an unusually high certified coverage,
+and at $\alpha=0.02$ the certificate is often obtained only for a small
+fraction of cases. At $\alpha\ge0.05$
+the base error (4.7\% on the pool) is already at or below the target, so every rule---including
+``accept everything''---essentially satisfies it; such settings, like those reported
+in Version~1, do not test a guarantee. On SARTAJ (test error 10.8\%), the
+Version~1 rule failed at both $\alpha=0.02$ and $0.05$, whereas LTT
+abstained on all cases at $\alpha=0.02$ (too few calibration cases to
+certify 2\%) and accepted 88\% of cases at $\alpha=0.05$ with risk 0.074
+[0.051, 0.103]. The re-split violation frequencies of LTT
+(0--15.1\% across models, scores and $\alpha$) slightly exceed $\delta=0.1$ in some settings because
+they compare $\alpha$ with a \emph{finite} test sample: in the
+simulation, the same comparison with 486 test cases inflated LTT's
+violation frequency to as much as 0.196 in a setting whose true violation
+probability was 0.080, i.e.\ below $\delta$. On the official splits, using $J$ or $U$ instead of MSP never increased
+certified coverage and often reduced it sharply (e.g.\ SARTAJ,
+$\alpha=0.05$: 0.62 for $J$ and 0.47 for $U$ vs.\ 0.88 for MSP;
+Combined-7153, $\alpha=0.02$: no certificate for $J$ or $U$ vs.\ 0.83 for
+MSP); the fused LR(MSP,$U$,$S$) score performed like MSP
+(Table~\ref{tab:risk}, supplementary \texttt{risk\_control\_single.csv}).
+
+\input{tables/tab_risk}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_risk_control}
+\caption{(a) Synthetic validation: probability that the \emph{true} selective risk of the chosen threshold exceeds $\alpha$ (1,000 replications, $n_{\mathrm{cal}}=500$; filled: informative score, open: weak score); dotted line: $\delta=0.1$. (b) Combined-7153, MSP score, $\alpha=0.02$: distribution of test selective risk over 1,000 random calibration/test re-splits (numbers: fraction of re-splits with risk $>\alpha$). (c) Mean test coverage vs.\ target $\alpha$.}
+\label{fig:risk}
+\end{figure*}
+
+\subsection{Simulated Triage}
+\label{sec:res_triage}
+Fig.~\ref{fig:triage} shows expected errors per 1000 cases when the
+cases with the highest MSP risk are deferred to a simulated reader.
+With independent reader errors ($\beta=0$) and a reader accuracy
+of 0.95, deferring the 20\% highest-risk cases reduced expected errors
+from 46.6 to 19.0 per 1000 on Combined-7153 (RN18-s0), and to 13.0 with a
+0.98-accurate reader; with a 0.85-accurate reader the minimum (33.0) was
+reached at 10\% deferral and more deferral was harmful. When reader
+errors were correlated with case difficulty ($\beta=1$), the same
+20\% deferral with a 0.95-accurate reader gave 48.4 errors per
+1000---slightly \emph{more} than no deferral and more than random
+deferral (45.1)---and with $\beta=2$ it gave 57.3. SARTAJ showed the same
+pattern at a higher error level (94.7 per 1000 without deferral). Deferral helps only when the reader is substantially more
+accurate than the model \emph{on the deferred cases}; with errors that
+concentrate on the same difficult cases ($\beta>0$), the benefit
+shrinks and can vanish. These numbers describe a hypothetical
+workflow under stated assumptions; they are not evidence of clinical
+benefit.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_triage}
+\caption{Simulated triage (Combined-7153, RN18-s0, held-out pool): expected total errors per 1000 cases vs.\ fraction deferred by MSP, for reader accuracies 0.85--0.98 and reader-error correlation with case difficulty $\beta\in\{0,1,2\}$ (population-average reader accuracy held fixed). Dashed: random deferral with a 0.95-accurate reader.}
+\label{fig:triage}
+\end{figure*}
+
+\subsection{Class-wise Behaviour and Qualitative Examples}
+\label{sec:res_class}
+Errors were concentrated in meningioma: on Combined-7153 it accounted
+for 57 of the 98 pool errors of RN18-s0 (error rate 11.0\% vs.\
+1.5--3.7\% for the other classes) and had the highest class-wise ECE
+(0.051); on SARTAJ meningioma again had the highest error rate
+(17.9--20.4\%). Within meningioma, $S_{\mathrm{var}}$ was a poor error
+detector (AUROC 0.32--0.74 across models), and on SARTAJ it was below
+0.5 for two seeds, so explanation instability is least useful exactly
+where most errors occur (supplementary \texttt{classwise.csv}). Fig.~\ref{fig:qual} shows real test cases selected by
+correctness and $S_{\mathrm{var}}$ quintile (random draw within each
+group, fixed seed), together with one of the perturbed inputs actually
+used to compute $U$ and $S$ and the model's prediction on each perturbed
+copy; it illustrates that instability can accompany correct predictions
+and that confident errors can have stable explanations. Further correct
+and misclassified examples for every class are shown in
+Appendix~\ref{app:visual} (Fig.~\ref{fig:examples}).
+
+\emph{High-confidence errors.} Of the 98 pool errors of RN18-s0 on
+Combined-7153, 37 had MSP $\ge0.9$, and 20 of these were meningiomas
+predicted as pituitary tumours; on SARTAJ the same confusion accounted
+for 12 of 33 such errors (Fig.~\ref{fig:conf}a--b). Errors of this type
+are, by construction, hard to defer with confidence-based rules. On the
+Combined-7153 test partition there were 15 such images from 7
+duplicate groups; Fig.~\ref{fig:conf}c shows one image from each of
+four randomly drawn groups. In three of the four images the lesion
+lies close to the sella, a location where meningiomas can resemble
+pituitary tumours on a single slice. This confusion has the same direction as the
+noise-induced flips of Section~\ref{sec:res_pert}; the two observations
+are consistent with, but do not establish, a shared cause, and our
+experiments cannot separate anatomical ambiguity from a source-related
+shortcut.
+
+

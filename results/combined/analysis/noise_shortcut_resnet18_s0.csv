@@ -1,0 +1,7 @@
+sigma,region,acc,clean_acc,flip_rate,frac_bg,flips_to,flips_from
+0.01,whole,0.8812,0.944,0.09,0.3440428078174591,"{'glioma': 0, 'meningioma': 1, 'no tumor': 4, 'pituitary': 220}","{'glioma': 74, 'meningioma': 136, 'no tumor': 15, 'pituitary': 0}"
+0.01,background,0.9508,0.944,0.0172,0.3440428078174591,"{'glioma': 0, 'meningioma': 23, 'no tumor': 5, 'pituitary': 15}","{'glioma': 28, 'meningioma': 5, 'no tumor': 0, 'pituitary': 10}"
+0.01,foreground,0.8916,0.944,0.08,0.3440428078174591,"{'glioma': 2, 'meningioma': 0, 'no tumor': 3, 'pituitary': 195}","{'glioma': 68, 'meningioma': 119, 'no tumor': 13, 'pituitary': 0}"
+0.02,whole,0.832,0.944,0.1444,0.3440428078174591,"{'glioma': 7, 'meningioma': 1, 'no tumor': 54, 'pituitary': 299}","{'glioma': 107, 'meningioma': 228, 'no tumor': 21, 'pituitary': 5}"
+0.02,background,0.95,0.944,0.018,0.3440428078174591,"{'glioma': 0, 'meningioma': 25, 'no tumor': 5, 'pituitary': 15}","{'glioma': 30, 'meningioma': 5, 'no tumor': 0, 'pituitary': 10}"
+0.02,foreground,0.844,0.944,0.1292,0.3440428078174591,"{'glioma': 7, 'meningioma': 0, 'no tumor': 47, 'pituitary': 269}","{'glioma': 91, 'meningioma': 209, 'no tumor': 20, 'pituitary': 3}"

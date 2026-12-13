@@ -1,0 +1,44 @@
+\begin{table*}[t]
+\centering
+\caption{Accuracy and calibration on the test partition (ECE: 15 equal-width bins, 95\% bootstrap CI). Pert.-mean = average softmax over the clean and 10 perturbed inputs.}
+\label{tab:calib}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llcccccc}
+\toprule
+Data/model & Distribution & Acc. & ECE [95\% CI] & cw-ECE & NLL & Brier & $T$ \\
+\midrule
+Comb./RN18-s0 & Softmax & 0.949 & 0.023 [0.016, 0.035] & 0.020 & 0.165 & 0.076 &  \\
+ & Temp.\ scaled & 0.949 & 0.030 [0.022, 0.042] & 0.020 & 0.168 & 0.076 & 0.93 \\
+ & MC dropout & 0.949 & 0.021 [0.015, 0.034] & 0.021 & 0.163 & 0.076 &  \\
+ & Pert.-mean & 0.932 & 0.062 [0.050, 0.076] & 0.044 & 0.224 & 0.115 &  \\
+\addlinespace[1pt]
+Comb./RN18-s1 & Softmax & 0.961 & 0.018 [0.013, 0.032] & 0.016 & 0.149 & 0.065 &  \\
+ & Temp.\ scaled & 0.961 & 0.020 [0.014, 0.033] & 0.017 & 0.148 & 0.065 & 1.04 \\
+ & MC dropout & 0.960 & 0.013 [0.009, 0.027] & 0.017 & 0.149 & 0.066 &  \\
+ & Pert.-mean & 0.923 & 0.046 [0.039, 0.063] & 0.049 & 0.209 & 0.109 &  \\
+\addlinespace[1pt]
+Comb./EffB0 & Softmax & 0.971 & 0.017 [0.011, 0.027] & 0.012 & 0.112 & 0.046 &  \\
+ & Temp.\ scaled & 0.971 & 0.014 [0.008, 0.024] & 0.011 & 0.105 & 0.045 & 1.12 \\
+ & MC dropout & 0.971 & 0.017 [0.011, 0.027] & 0.011 & 0.111 & 0.046 &  \\
+ & Pert.-mean & 0.950 & 0.026 [0.018, 0.038] & 0.030 & 0.153 & 0.076 &  \\
+\addlinespace[1pt]
+SART./RN18-s0 & Softmax & 0.892 & 0.057 [0.040, 0.086] & 0.041 & 0.360 & 0.184 &  \\
+ & Temp.\ scaled & 0.892 & 0.062 [0.045, 0.092] & 0.044 & 0.374 & 0.186 & 0.90 \\
+ & MC dropout & 0.890 & 0.051 [0.034, 0.081] & 0.040 & 0.358 & 0.183 &  \\
+ & Pert.-mean & 0.836 & 0.071 [0.060, 0.104] & 0.056 & 0.456 & 0.238 &  \\
+\addlinespace[1pt]
+SART./RN18-s1 & Softmax & 0.888 & 0.061 [0.044, 0.090] & 0.051 & 0.402 & 0.194 &  \\
+ & Temp.\ scaled & 0.888 & 0.069 [0.051, 0.097] & 0.052 & 0.411 & 0.195 & 0.94 \\
+ & MC dropout & 0.888 & 0.062 [0.045, 0.090] & 0.052 & 0.401 & 0.194 &  \\
+ & Pert.-mean & 0.853 & 0.089 [0.067, 0.121] & 0.071 & 0.505 & 0.249 &  \\
+\addlinespace[1pt]
+SART./RN18-s2 & Softmax & 0.898 & 0.046 [0.034, 0.077] & 0.042 & 0.354 & 0.175 &  \\
+ & Temp.\ scaled & 0.898 & 0.054 [0.040, 0.085] & 0.040 & 0.370 & 0.176 & 0.87 \\
+ & MC dropout & 0.898 & 0.046 [0.032, 0.076] & 0.040 & 0.353 & 0.174 &  \\
+ & Pert.-mean & 0.836 & 0.046 [0.041, 0.083] & 0.069 & 0.447 & 0.235 &  \\
+\addlinespace[1pt]
+SART./Ens.\,(3) & Mean softmax (pool) & 0.910 & 0.035 & -- & 0.320 & 0.159 & \\
+\bottomrule
+\end{tabular}
+\end{table*}

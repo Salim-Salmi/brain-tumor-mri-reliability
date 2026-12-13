@@ -1,0 +1,38 @@
+# Raw datasets and caches (not redistributed; see docs/DATA.md)
+data/raw/
+data/cache/
+# Model weights: published separately (docs/MODELS.md)
+weights/
+*.pt
+*.pth
+*.ckpt
+# Logs and run-time flags
+logs/
+results/*/logs/
+*.log
+*.flag
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# LaTeX build artefacts (main.bbl is kept so the manuscript compiles without BibTeX)
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.blg
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+manuscript/*.synctex.gz
+manuscript/main.pdf
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

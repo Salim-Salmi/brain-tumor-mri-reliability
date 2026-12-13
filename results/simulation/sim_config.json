@@ -1,0 +1,9 @@
+{
+  "reps": 1000,
+  "delta": 0.1,
+  "scenarios": {
+    "informative": "error prob rises steeply with score",
+    "weak": "weakly informative score",
+    "uninformative": "score unrelated to error"
+  }
+}

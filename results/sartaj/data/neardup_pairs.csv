@@ -1,0 +1,1718 @@
+i,j,path_i,path_j,label_i,label_j,phash_dist,dhash_dist
+1,815,Training/glioma_tumor/gg (10).jpg,Training/glioma_tumor/gg (9).jpg,0,0,6,3
+1,2943,Training/glioma_tumor/gg (10).jpg,Testing/glioma_tumor/image(75).jpg,0,0,6,3
+3,4,Training/glioma_tumor/gg (101).jpg,Training/glioma_tumor/gg (102).jpg,0,0,4,5
+6,811,Training/glioma_tumor/gg (104).jpg,Training/glioma_tumor/gg (86).jpg,0,0,0,0
+15,16,Training/glioma_tumor/gg (112).jpg,Training/glioma_tumor/gg (113).jpg,0,0,6,7
+19,20,Training/glioma_tumor/gg (116).jpg,Training/glioma_tumor/gg (117).jpg,0,0,6,7
+19,105,Training/glioma_tumor/gg (116).jpg,Training/glioma_tumor/gg (194).jpg,0,0,6,7
+19,158,Training/glioma_tumor/gg (116).jpg,Training/glioma_tumor/gg (241).jpg,0,0,2,4
+23,2944,Training/glioma_tumor/gg (12).jpg,Testing/glioma_tumor/image(76).jpg,0,0,0,0
+25,26,Training/glioma_tumor/gg (121).jpg,Training/glioma_tumor/gg (122).jpg,0,0,6,8
+26,27,Training/glioma_tumor/gg (122).jpg,Training/glioma_tumor/gg (123).jpg,0,0,4,4
+30,111,Training/glioma_tumor/gg (126).jpg,Training/glioma_tumor/gg (2).jpg,0,0,0,0
+44,1252,Training/glioma_tumor/gg (139).jpg,Training/meningioma_tumor/m2 (123).jpg,0,1,6,6
+51,766,Training/glioma_tumor/gg (145).jpg,Training/glioma_tumor/gg (79).jpg,0,0,6,8
+66,68,Training/glioma_tumor/gg (159).jpg,Training/glioma_tumor/gg (160).jpg,0,0,2,5
+66,71,Training/glioma_tumor/gg (159).jpg,Training/glioma_tumor/gg (163).jpg,0,0,6,7
+67,534,Training/glioma_tumor/gg (16).jpg,Training/glioma_tumor/gg (580).jpg,0,0,6,8
+68,69,Training/glioma_tumor/gg (160).jpg,Training/glioma_tumor/gg (161).jpg,0,0,6,7
+70,94,Training/glioma_tumor/gg (162).jpg,Training/glioma_tumor/gg (184).jpg,0,0,0,0
+72,73,Training/glioma_tumor/gg (164).jpg,Training/glioma_tumor/gg (165).jpg,0,0,6,8
+77,79,Training/glioma_tumor/gg (169).jpg,Training/glioma_tumor/gg (170).jpg,0,0,4,8
+78,89,Training/glioma_tumor/gg (17).jpg,Training/glioma_tumor/gg (18).jpg,0,0,6,4
+79,80,Training/glioma_tumor/gg (170).jpg,Training/glioma_tumor/gg (171).jpg,0,0,4,5
+87,88,Training/glioma_tumor/gg (178).jpg,Training/glioma_tumor/gg (179).jpg,0,0,6,7
+89,100,Training/glioma_tumor/gg (18).jpg,Training/glioma_tumor/gg (19).jpg,0,0,6,4
+89,112,Training/glioma_tumor/gg (18).jpg,Training/glioma_tumor/gg (20).jpg,0,0,6,5
+96,97,Training/glioma_tumor/gg (186).jpg,Training/glioma_tumor/gg (187).jpg,0,0,6,8
+100,112,Training/glioma_tumor/gg (19).jpg,Training/glioma_tumor/gg (20).jpg,0,0,4,5
+102,103,Training/glioma_tumor/gg (191).jpg,Training/glioma_tumor/gg (192).jpg,0,0,4,6
+102,1471,Training/glioma_tumor/gg (191).jpg,Training/meningioma_tumor/m3 (162).jpg,0,1,6,7
+103,104,Training/glioma_tumor/gg (192).jpg,Training/glioma_tumor/gg (193).jpg,0,0,6,8
+112,123,Training/glioma_tumor/gg (20).jpg,Training/glioma_tumor/gg (21).jpg,0,0,6,4
+113,114,Training/glioma_tumor/gg (200).jpg,Training/glioma_tumor/gg (201).jpg,0,0,6,4
+114,115,Training/glioma_tumor/gg (201).jpg,Training/glioma_tumor/gg (202).jpg,0,0,6,2
+121,122,Training/glioma_tumor/gg (208).jpg,Training/glioma_tumor/gg (209).jpg,0,0,6,8
+124,125,Training/glioma_tumor/gg (210).jpg,Training/glioma_tumor/gg (211).jpg,0,0,6,5
+126,127,Training/glioma_tumor/gg (212).jpg,Training/glioma_tumor/gg (213).jpg,0,0,2,7
+126,128,Training/glioma_tumor/gg (212).jpg,Training/glioma_tumor/gg (214).jpg,0,0,4,6
+127,128,Training/glioma_tumor/gg (213).jpg,Training/glioma_tumor/gg (214).jpg,0,0,4,5
+128,129,Training/glioma_tumor/gg (214).jpg,Training/glioma_tumor/gg (215).jpg,0,0,4,5
+130,131,Training/glioma_tumor/gg (216).jpg,Training/glioma_tumor/gg (217).jpg,0,0,6,4
+131,132,Training/glioma_tumor/gg (217).jpg,Training/glioma_tumor/gg (218).jpg,0,0,6,8
+134,145,Training/glioma_tumor/gg (22).jpg,Training/glioma_tumor/gg (23).jpg,0,0,4,8
+145,156,Training/glioma_tumor/gg (23).jpg,Training/glioma_tumor/gg (24).jpg,0,0,4,8
+147,148,Training/glioma_tumor/gg (231).jpg,Training/glioma_tumor/gg (232).jpg,0,0,6,7
+154,819,Training/glioma_tumor/gg (238).jpg,Training/glioma_tumor/gg (93).jpg,0,0,6,7
+155,157,Training/glioma_tumor/gg (239).jpg,Training/glioma_tumor/gg (240).jpg,0,0,6,6
+156,167,Training/glioma_tumor/gg (24).jpg,Training/glioma_tumor/gg (25).jpg,0,0,6,6
+175,176,Training/glioma_tumor/gg (257).jpg,Training/glioma_tumor/gg (258).jpg,0,0,6,8
+178,374,Training/glioma_tumor/gg (26).jpg,Training/glioma_tumor/gg (436).jpg,0,0,6,8
+178,376,Training/glioma_tumor/gg (26).jpg,Training/glioma_tumor/gg (438).jpg,0,0,6,7
+179,1642,Training/glioma_tumor/gg (260).jpg,Training/meningioma_tumor/m3 (94).jpg,0,1,6,7
+181,182,Training/glioma_tumor/gg (262).jpg,Training/glioma_tumor/gg (263).jpg,0,0,6,7
+186,187,Training/glioma_tumor/gg (267).jpg,Training/glioma_tumor/gg (268).jpg,0,0,6,7
+187,188,Training/glioma_tumor/gg (268).jpg,Training/glioma_tumor/gg (269).jpg,0,0,4,8
+191,192,Training/glioma_tumor/gg (271).jpg,Training/glioma_tumor/gg (272).jpg,0,0,0,0
+191,799,Training/glioma_tumor/gg (271).jpg,Training/glioma_tumor/gg (819).jpg,0,0,6,4
+192,799,Training/glioma_tumor/gg (272).jpg,Training/glioma_tumor/gg (819).jpg,0,0,6,4
+195,196,Training/glioma_tumor/gg (275).jpg,Training/glioma_tumor/gg (276).jpg,0,0,4,2
+196,197,Training/glioma_tumor/gg (276).jpg,Training/glioma_tumor/gg (277).jpg,0,0,6,6
+197,198,Training/glioma_tumor/gg (277).jpg,Training/glioma_tumor/gg (278).jpg,0,0,6,7
+202,203,Training/glioma_tumor/gg (281).jpg,Training/glioma_tumor/gg (282).jpg,0,0,4,7
+210,216,Training/glioma_tumor/gg (289).jpg,Training/glioma_tumor/gg (294).jpg,0,0,0,0
+222,333,Training/glioma_tumor/gg (3).jpg,Training/glioma_tumor/gg (4).jpg,0,0,4,3
+235,236,Training/glioma_tumor/gg (310).jpg,Training/glioma_tumor/gg (311).jpg,0,0,6,3
+242,243,Training/glioma_tumor/gg (317).jpg,Training/glioma_tumor/gg (318).jpg,0,0,6,6
+252,253,Training/glioma_tumor/gg (326).jpg,Training/glioma_tumor/gg (327).jpg,0,0,4,5
+253,254,Training/glioma_tumor/gg (327).jpg,Training/glioma_tumor/gg (328).jpg,0,0,6,7
+260,261,Training/glioma_tumor/gg (333).jpg,Training/glioma_tumor/gg (334).jpg,0,0,6,5
+262,263,Training/glioma_tumor/gg (335).jpg,Training/glioma_tumor/gg (336).jpg,0,0,0,0
+264,265,Training/glioma_tumor/gg (337).jpg,Training/glioma_tumor/gg (338).jpg,0,0,4,6
+273,274,Training/glioma_tumor/gg (345).jpg,Training/glioma_tumor/gg (346).jpg,0,0,6,1
+275,276,Training/glioma_tumor/gg (347).jpg,Training/glioma_tumor/gg (348).jpg,0,0,2,8
+275,277,Training/glioma_tumor/gg (347).jpg,Training/glioma_tumor/gg (349).jpg,0,0,2,8
+276,277,Training/glioma_tumor/gg (348).jpg,Training/glioma_tumor/gg (349).jpg,0,0,4,4
+279,280,Training/glioma_tumor/gg (350).jpg,Training/glioma_tumor/gg (351).jpg,0,0,6,6
+283,284,Training/glioma_tumor/gg (354).jpg,Training/glioma_tumor/gg (355).jpg,0,0,6,6
+284,285,Training/glioma_tumor/gg (355).jpg,Training/glioma_tumor/gg (356).jpg,0,0,6,8
+289,300,Training/glioma_tumor/gg (36).jpg,Training/glioma_tumor/gg (37).jpg,0,0,6,7
+299,2931,Training/glioma_tumor/gg (369).jpg,Testing/glioma_tumor/image(64).jpg,0,0,0,0
+299,2932,Training/glioma_tumor/gg (369).jpg,Testing/glioma_tumor/image(65).jpg,0,0,0,0
+307,308,Training/glioma_tumor/gg (376).jpg,Training/glioma_tumor/gg (377).jpg,0,0,6,3
+313,314,Training/glioma_tumor/gg (381).jpg,Training/glioma_tumor/gg (382).jpg,0,0,2,5
+313,315,Training/glioma_tumor/gg (381).jpg,Training/glioma_tumor/gg (383).jpg,0,0,6,7
+314,315,Training/glioma_tumor/gg (382).jpg,Training/glioma_tumor/gg (383).jpg,0,0,4,2
+315,316,Training/glioma_tumor/gg (383).jpg,Training/glioma_tumor/gg (384).jpg,0,0,6,8
+333,444,Training/glioma_tumor/gg (4).jpg,Training/glioma_tumor/gg (5).jpg,0,0,6,5
+339,340,Training/glioma_tumor/gg (404).jpg,Training/glioma_tumor/gg (405).jpg,0,0,6,7
+340,341,Training/glioma_tumor/gg (405).jpg,Training/glioma_tumor/gg (406).jpg,0,0,6,6
+344,346,Training/glioma_tumor/gg (409).jpg,Training/glioma_tumor/gg (410).jpg,0,0,6,6
+345,356,Training/glioma_tumor/gg (41).jpg,Training/glioma_tumor/gg (42).jpg,0,0,6,8
+347,348,Training/glioma_tumor/gg (411).jpg,Training/glioma_tumor/gg (412).jpg,0,0,6,6
+353,354,Training/glioma_tumor/gg (417).jpg,Training/glioma_tumor/gg (418).jpg,0,0,4,3
+363,364,Training/glioma_tumor/gg (426).jpg,Training/glioma_tumor/gg (427).jpg,0,0,4,7
+374,375,Training/glioma_tumor/gg (436).jpg,Training/glioma_tumor/gg (437).jpg,0,0,6,3
+375,376,Training/glioma_tumor/gg (437).jpg,Training/glioma_tumor/gg (438).jpg,0,0,4,4
+376,377,Training/glioma_tumor/gg (438).jpg,Training/glioma_tumor/gg (439).jpg,0,0,6,5
+383,2925,Training/glioma_tumor/gg (444).jpg,Testing/glioma_tumor/image(59).jpg,0,0,0,0
+386,387,Training/glioma_tumor/gg (447).jpg,Training/glioma_tumor/gg (448).jpg,0,0,6,7
+386,2927,Training/glioma_tumor/gg (447).jpg,Testing/glioma_tumor/image(60).jpg,0,0,0,0
+387,388,Training/glioma_tumor/gg (448).jpg,Training/glioma_tumor/gg (449).jpg,0,0,4,3
+387,2927,Training/glioma_tumor/gg (448).jpg,Testing/glioma_tumor/image(60).jpg,0,0,6,7
+390,391,Training/glioma_tumor/gg (450).jpg,Training/glioma_tumor/gg (451).jpg,0,0,6,6
+392,393,Training/glioma_tumor/gg (452).jpg,Training/glioma_tumor/gg (453).jpg,0,0,6,4
+400,411,Training/glioma_tumor/gg (46).jpg,Training/glioma_tumor/gg (47).jpg,0,0,6,2
+401,402,Training/glioma_tumor/gg (460).jpg,Training/glioma_tumor/gg (461).jpg,0,0,4,6
+404,1403,Training/glioma_tumor/gg (463).jpg,Training/meningioma_tumor/m3 (10).jpg,0,1,6,7
+406,407,Training/glioma_tumor/gg (465).jpg,Training/glioma_tumor/gg (466).jpg,0,0,6,5
+416,417,Training/glioma_tumor/gg (474).jpg,Training/glioma_tumor/gg (475).jpg,0,0,2,2
+416,418,Training/glioma_tumor/gg (474).jpg,Training/glioma_tumor/gg (476).jpg,0,0,6,7
+417,418,Training/glioma_tumor/gg (475).jpg,Training/glioma_tumor/gg (476).jpg,0,0,4,7
+418,419,Training/glioma_tumor/gg (476).jpg,Training/glioma_tumor/gg (477).jpg,0,0,6,4
+419,420,Training/glioma_tumor/gg (477).jpg,Training/glioma_tumor/gg (478).jpg,0,0,6,4
+421,423,Training/glioma_tumor/gg (479).jpg,Training/glioma_tumor/gg (480).jpg,0,0,6,3
+426,427,Training/glioma_tumor/gg (483).jpg,Training/glioma_tumor/gg (484).jpg,0,0,4,5
+428,429,Training/glioma_tumor/gg (485).jpg,Training/glioma_tumor/gg (486).jpg,0,0,4,3
+431,432,Training/glioma_tumor/gg (488).jpg,Training/glioma_tumor/gg (489).jpg,0,0,6,6
+435,436,Training/glioma_tumor/gg (491).jpg,Training/glioma_tumor/gg (492).jpg,0,0,6,2
+436,437,Training/glioma_tumor/gg (492).jpg,Training/glioma_tumor/gg (493).jpg,0,0,6,3
+437,438,Training/glioma_tumor/gg (493).jpg,Training/glioma_tumor/gg (494).jpg,0,0,6,4
+438,439,Training/glioma_tumor/gg (494).jpg,Training/glioma_tumor/gg (495).jpg,0,0,4,7
+446,447,Training/glioma_tumor/gg (500).jpg,Training/glioma_tumor/gg (501).jpg,0,0,6,7
+450,451,Training/glioma_tumor/gg (504).jpg,Training/glioma_tumor/gg (505).jpg,0,0,2,2
+450,452,Training/glioma_tumor/gg (504).jpg,Training/glioma_tumor/gg (506).jpg,0,0,4,4
+451,452,Training/glioma_tumor/gg (505).jpg,Training/glioma_tumor/gg (506).jpg,0,0,2,2
+452,453,Training/glioma_tumor/gg (506).jpg,Training/glioma_tumor/gg (507).jpg,0,0,6,4
+459,460,Training/glioma_tumor/gg (512).jpg,Training/glioma_tumor/gg (513).jpg,0,0,6,3
+460,461,Training/glioma_tumor/gg (513).jpg,Training/glioma_tumor/gg (514).jpg,0,0,6,3
+461,462,Training/glioma_tumor/gg (514).jpg,Training/glioma_tumor/gg (515).jpg,0,0,4,1
+461,463,Training/glioma_tumor/gg (514).jpg,Training/glioma_tumor/gg (516).jpg,0,0,6,3
+462,463,Training/glioma_tumor/gg (515).jpg,Training/glioma_tumor/gg (516).jpg,0,0,6,2
+468,710,Training/glioma_tumor/gg (520).jpg,Training/glioma_tumor/gg (739).jpg,0,0,6,8
+468,882,Training/glioma_tumor/gg (520).jpg,Training/meningioma_tumor/m (150).jpg,0,1,6,8
+468,1152,Training/glioma_tumor/gg (520).jpg,Training/meningioma_tumor/m1(33).jpg,0,1,6,8
+469,470,Training/glioma_tumor/gg (521).jpg,Training/glioma_tumor/gg (522).jpg,0,0,6,8
+472,473,Training/glioma_tumor/gg (524).jpg,Training/glioma_tumor/gg (525).jpg,0,0,4,5
+474,475,Training/glioma_tumor/gg (526).jpg,Training/glioma_tumor/gg (527).jpg,0,0,4,5
+479,480,Training/glioma_tumor/gg (530).jpg,Training/glioma_tumor/gg (531).jpg,0,0,6,6
+487,488,Training/glioma_tumor/gg (538).jpg,Training/glioma_tumor/gg (539).jpg,0,0,0,2
+487,490,Training/glioma_tumor/gg (538).jpg,Training/glioma_tumor/gg (540).jpg,0,0,6,5
+487,491,Training/glioma_tumor/gg (538).jpg,Training/glioma_tumor/gg (541).jpg,0,0,6,8
+488,490,Training/glioma_tumor/gg (539).jpg,Training/glioma_tumor/gg (540).jpg,0,0,6,3
+488,491,Training/glioma_tumor/gg (539).jpg,Training/glioma_tumor/gg (541).jpg,0,0,6,6
+490,491,Training/glioma_tumor/gg (540).jpg,Training/glioma_tumor/gg (541).jpg,0,0,2,3
+496,497,Training/glioma_tumor/gg (546).jpg,Training/glioma_tumor/gg (547).jpg,0,0,2,3
+496,501,Training/glioma_tumor/gg (546).jpg,Training/glioma_tumor/gg (550).jpg,0,0,2,1
+496,502,Training/glioma_tumor/gg (546).jpg,Training/glioma_tumor/gg (551).jpg,0,0,4,2
+497,501,Training/glioma_tumor/gg (547).jpg,Training/glioma_tumor/gg (550).jpg,0,0,4,4
+497,502,Training/glioma_tumor/gg (547).jpg,Training/glioma_tumor/gg (551).jpg,0,0,6,5
+501,502,Training/glioma_tumor/gg (550).jpg,Training/glioma_tumor/gg (551).jpg,0,0,2,3
+503,504,Training/glioma_tumor/gg (552).jpg,Training/glioma_tumor/gg (553).jpg,0,0,4,8
+511,522,Training/glioma_tumor/gg (56).jpg,Training/glioma_tumor/gg (57).jpg,0,0,4,4
+511,533,Training/glioma_tumor/gg (56).jpg,Training/glioma_tumor/gg (58).jpg,0,0,6,6
+514,515,Training/glioma_tumor/gg (562).jpg,Training/glioma_tumor/gg (563).jpg,0,0,4,7
+517,518,Training/glioma_tumor/gg (565).jpg,Training/glioma_tumor/gg (566).jpg,0,0,4,6
+520,521,Training/glioma_tumor/gg (568).jpg,Training/glioma_tumor/gg (569).jpg,0,0,4,4
+520,523,Training/glioma_tumor/gg (568).jpg,Training/glioma_tumor/gg (570).jpg,0,0,6,5
+520,525,Training/glioma_tumor/gg (568).jpg,Training/glioma_tumor/gg (572).jpg,0,0,6,4
+521,523,Training/glioma_tumor/gg (569).jpg,Training/glioma_tumor/gg (570).jpg,0,0,2,3
+521,524,Training/glioma_tumor/gg (569).jpg,Training/glioma_tumor/gg (571).jpg,0,0,6,4
+521,525,Training/glioma_tumor/gg (569).jpg,Training/glioma_tumor/gg (572).jpg,0,0,4,6
+522,533,Training/glioma_tumor/gg (57).jpg,Training/glioma_tumor/gg (58).jpg,0,0,4,6
+523,524,Training/glioma_tumor/gg (570).jpg,Training/glioma_tumor/gg (571).jpg,0,0,4,3
+523,525,Training/glioma_tumor/gg (570).jpg,Training/glioma_tumor/gg (572).jpg,0,0,2,5
+524,525,Training/glioma_tumor/gg (571).jpg,Training/glioma_tumor/gg (572).jpg,0,0,4,4
+530,531,Training/glioma_tumor/gg (577).jpg,Training/glioma_tumor/gg (578).jpg,0,0,6,4
+532,534,Training/glioma_tumor/gg (579).jpg,Training/glioma_tumor/gg (580).jpg,0,0,6,7
+540,541,Training/glioma_tumor/gg (586).jpg,Training/glioma_tumor/gg (587).jpg,0,0,6,3
+541,542,Training/glioma_tumor/gg (587).jpg,Training/glioma_tumor/gg (588).jpg,0,0,4,2
+541,543,Training/glioma_tumor/gg (587).jpg,Training/glioma_tumor/gg (589).jpg,0,0,4,2
+541,545,Training/glioma_tumor/gg (587).jpg,Training/glioma_tumor/gg (590).jpg,0,0,6,7
+541,2933,Training/glioma_tumor/gg (587).jpg,Testing/glioma_tumor/image(66).jpg,0,0,4,2
+542,543,Training/glioma_tumor/gg (588).jpg,Training/glioma_tumor/gg (589).jpg,0,0,2,4
+542,2933,Training/glioma_tumor/gg (588).jpg,Testing/glioma_tumor/image(66).jpg,0,0,2,4
+543,545,Training/glioma_tumor/gg (589).jpg,Training/glioma_tumor/gg (590).jpg,0,0,2,7
+543,2933,Training/glioma_tumor/gg (589).jpg,Testing/glioma_tumor/image(66).jpg,0,0,0,0
+545,2933,Training/glioma_tumor/gg (590).jpg,Testing/glioma_tumor/image(66).jpg,0,0,2,7
+550,551,Training/glioma_tumor/gg (595).jpg,Training/glioma_tumor/gg (596).jpg,0,0,4,8
+556,567,Training/glioma_tumor/gg (60).jpg,Training/glioma_tumor/gg (61).jpg,0,0,6,5
+563,564,Training/glioma_tumor/gg (606).jpg,Training/glioma_tumor/gg (607).jpg,0,0,4,1
+565,566,Training/glioma_tumor/gg (608).jpg,Training/glioma_tumor/gg (609).jpg,0,0,6,3
+566,568,Training/glioma_tumor/gg (609).jpg,Training/glioma_tumor/gg (610).jpg,0,0,6,3
+568,569,Training/glioma_tumor/gg (610).jpg,Training/glioma_tumor/gg (611).jpg,0,0,4,3
+572,573,Training/glioma_tumor/gg (614).jpg,Training/glioma_tumor/gg (615).jpg,0,0,4,6
+574,575,Training/glioma_tumor/gg (616).jpg,Training/glioma_tumor/gg (617).jpg,0,0,6,4
+581,582,Training/glioma_tumor/gg (622).jpg,Training/glioma_tumor/gg (623).jpg,0,0,6,5
+583,2934,Training/glioma_tumor/gg (624).jpg,Testing/glioma_tumor/image(67).jpg,0,0,0,0
+587,698,Training/glioma_tumor/gg (628).jpg,Training/glioma_tumor/gg (728).jpg,0,0,6,4
+588,610,Training/glioma_tumor/gg (629).jpg,Training/glioma_tumor/gg (649).jpg,0,0,0,0
+591,592,Training/glioma_tumor/gg (631).jpg,Training/glioma_tumor/gg (632).jpg,0,0,6,3
+592,596,Training/glioma_tumor/gg (632).jpg,Training/glioma_tumor/gg (636).jpg,0,0,4,6
+592,598,Training/glioma_tumor/gg (632).jpg,Training/glioma_tumor/gg (638).jpg,0,0,6,8
+594,595,Training/glioma_tumor/gg (634).jpg,Training/glioma_tumor/gg (635).jpg,0,0,4,4
+596,598,Training/glioma_tumor/gg (636).jpg,Training/glioma_tumor/gg (638).jpg,0,0,4,6
+597,598,Training/glioma_tumor/gg (637).jpg,Training/glioma_tumor/gg (638).jpg,0,0,4,6
+598,599,Training/glioma_tumor/gg (638).jpg,Training/glioma_tumor/gg (639).jpg,0,0,6,8
+601,602,Training/glioma_tumor/gg (640).jpg,Training/glioma_tumor/gg (641).jpg,0,0,6,8
+604,605,Training/glioma_tumor/gg (643).jpg,Training/glioma_tumor/gg (644).jpg,0,0,4,6
+605,606,Training/glioma_tumor/gg (644).jpg,Training/glioma_tumor/gg (645).jpg,0,0,6,3
+605,607,Training/glioma_tumor/gg (644).jpg,Training/glioma_tumor/gg (646).jpg,0,0,6,7
+606,607,Training/glioma_tumor/gg (645).jpg,Training/glioma_tumor/gg (646).jpg,0,0,4,4
+611,622,Training/glioma_tumor/gg (65).jpg,Training/glioma_tumor/gg (66).jpg,0,0,2,6
+613,2928,Training/glioma_tumor/gg (651).jpg,Testing/glioma_tumor/image(61).jpg,0,0,0,0
+614,2929,Training/glioma_tumor/gg (652).jpg,Testing/glioma_tumor/image(62).jpg,0,0,0,0
+624,625,Training/glioma_tumor/gg (661).jpg,Training/glioma_tumor/gg (662).jpg,0,0,6,3
+628,629,Training/glioma_tumor/gg (665).jpg,Training/glioma_tumor/gg (666).jpg,0,0,2,4
+630,631,Training/glioma_tumor/gg (667).jpg,Training/glioma_tumor/gg (668).jpg,0,0,6,4
+634,635,Training/glioma_tumor/gg (670).jpg,Training/glioma_tumor/gg (671).jpg,0,0,6,4
+636,637,Training/glioma_tumor/gg (672).jpg,Training/glioma_tumor/gg (673).jpg,0,0,2,4
+638,639,Training/glioma_tumor/gg (674).jpg,Training/glioma_tumor/gg (675).jpg,0,0,6,6
+639,640,Training/glioma_tumor/gg (675).jpg,Training/glioma_tumor/gg (676).jpg,0,0,4,6
+640,641,Training/glioma_tumor/gg (676).jpg,Training/glioma_tumor/gg (677).jpg,0,0,4,5
+646,647,Training/glioma_tumor/gg (681).jpg,Training/glioma_tumor/gg (682).jpg,0,0,6,6
+655,667,Training/glioma_tumor/gg (69).jpg,Training/glioma_tumor/gg (70).jpg,0,0,6,5
+656,657,Training/glioma_tumor/gg (690).jpg,Training/glioma_tumor/gg (691).jpg,0,0,6,7
+657,658,Training/glioma_tumor/gg (691).jpg,Training/glioma_tumor/gg (692).jpg,0,0,6,7
+659,661,Training/glioma_tumor/gg (693).jpg,Training/glioma_tumor/gg (695).jpg,0,0,6,8
+662,663,Training/glioma_tumor/gg (696).jpg,Training/glioma_tumor/gg (697).jpg,0,0,4,6
+666,2942,Training/glioma_tumor/gg (7).jpg,Testing/glioma_tumor/image(74).jpg,0,0,0,0
+668,669,Training/glioma_tumor/gg (700).jpg,Training/glioma_tumor/gg (701).jpg,0,0,6,8
+675,2930,Training/glioma_tumor/gg (707).jpg,Testing/glioma_tumor/image(63).jpg,0,0,0,0
+684,686,Training/glioma_tumor/gg (715).jpg,Training/glioma_tumor/gg (717).jpg,0,0,6,5
+685,686,Training/glioma_tumor/gg (716).jpg,Training/glioma_tumor/gg (717).jpg,0,0,6,6
+688,690,Training/glioma_tumor/gg (719).jpg,Training/glioma_tumor/gg (720).jpg,0,0,6,6
+701,702,Training/glioma_tumor/gg (730).jpg,Training/glioma_tumor/gg (731).jpg,0,0,2,5
+701,703,Training/glioma_tumor/gg (730).jpg,Training/glioma_tumor/gg (732).jpg,0,0,6,5
+705,706,Training/glioma_tumor/gg (734).jpg,Training/glioma_tumor/gg (735).jpg,0,0,6,3
+708,709,Training/glioma_tumor/gg (737).jpg,Training/glioma_tumor/gg (738).jpg,0,0,4,3
+709,710,Training/glioma_tumor/gg (738).jpg,Training/glioma_tumor/gg (739).jpg,0,0,6,5
+710,712,Training/glioma_tumor/gg (739).jpg,Training/glioma_tumor/gg (740).jpg,0,0,2,6
+711,755,Training/glioma_tumor/gg (74).jpg,Training/glioma_tumor/gg (78).jpg,0,0,4,8
+713,714,Training/glioma_tumor/gg (741).jpg,Training/glioma_tumor/gg (742).jpg,0,0,4,6
+714,715,Training/glioma_tumor/gg (742).jpg,Training/glioma_tumor/gg (743).jpg,0,0,6,6
+715,716,Training/glioma_tumor/gg (743).jpg,Training/glioma_tumor/gg (744).jpg,0,0,6,8
+717,718,Training/glioma_tumor/gg (745).jpg,Training/glioma_tumor/gg (746).jpg,0,0,6,6
+718,719,Training/glioma_tumor/gg (746).jpg,Training/glioma_tumor/gg (747).jpg,0,0,6,4
+720,721,Training/glioma_tumor/gg (748).jpg,Training/glioma_tumor/gg (749).jpg,0,0,6,5
+721,723,Training/glioma_tumor/gg (749).jpg,Training/glioma_tumor/gg (750).jpg,0,0,6,4
+722,733,Training/glioma_tumor/gg (75).jpg,Training/glioma_tumor/gg (76).jpg,0,0,6,5
+722,744,Training/glioma_tumor/gg (75).jpg,Training/glioma_tumor/gg (77).jpg,0,0,6,7
+724,725,Training/glioma_tumor/gg (751).jpg,Training/glioma_tumor/gg (752).jpg,0,0,4,4
+724,726,Training/glioma_tumor/gg (751).jpg,Training/glioma_tumor/gg (753).jpg,0,0,4,5
+725,726,Training/glioma_tumor/gg (752).jpg,Training/glioma_tumor/gg (753).jpg,0,0,4,1
+726,2007,Training/glioma_tumor/gg (753).jpg,Training/no_tumor/image(67).jpg,0,2,4,5
+726,3181,Training/glioma_tumor/gg (753).jpg,Testing/no_tumor/image(92).jpg,0,2,4,5
+727,801,Training/glioma_tumor/gg (754).jpg,Training/glioma_tumor/gg (820).jpg,0,0,4,3
+727,802,Training/glioma_tumor/gg (754).jpg,Training/glioma_tumor/gg (821).jpg,0,0,6,6
+730,731,Training/glioma_tumor/gg (757).jpg,Training/glioma_tumor/gg (758).jpg,0,0,4,4
+732,734,Training/glioma_tumor/gg (759).jpg,Training/glioma_tumor/gg (760).jpg,0,0,6,5
+736,737,Training/glioma_tumor/gg (762).jpg,Training/glioma_tumor/gg (763).jpg,0,0,0,0
+740,741,Training/glioma_tumor/gg (766).jpg,Training/glioma_tumor/gg (767).jpg,0,0,6,3
+741,742,Training/glioma_tumor/gg (767).jpg,Training/glioma_tumor/gg (768).jpg,0,0,6,6
+742,743,Training/glioma_tumor/gg (768).jpg,Training/glioma_tumor/gg (769).jpg,0,0,4,4
+747,2935,Training/glioma_tumor/gg (772).jpg,Testing/glioma_tumor/image(68).jpg,0,0,0,0
+748,749,Training/glioma_tumor/gg (773).jpg,Training/glioma_tumor/gg (774).jpg,0,0,6,6
+748,2936,Training/glioma_tumor/gg (773).jpg,Testing/glioma_tumor/image(69).jpg,0,0,6,6
+749,2936,Training/glioma_tumor/gg (774).jpg,Testing/glioma_tumor/image(69).jpg,0,0,0,0
+750,2938,Training/glioma_tumor/gg (775).jpg,Testing/glioma_tumor/image(70).jpg,0,0,0,0
+750,2939,Training/glioma_tumor/gg (775).jpg,Testing/glioma_tumor/image(71).jpg,0,0,0,0
+751,752,Training/glioma_tumor/gg (776).jpg,Training/glioma_tumor/gg (777).jpg,0,0,4,2
+754,756,Training/glioma_tumor/gg (779).jpg,Training/glioma_tumor/gg (780).jpg,0,0,2,7
+757,758,Training/glioma_tumor/gg (781).jpg,Training/glioma_tumor/gg (782).jpg,0,0,4,6
+758,759,Training/glioma_tumor/gg (782).jpg,Training/glioma_tumor/gg (783).jpg,0,0,6,6
+765,767,Training/glioma_tumor/gg (789).jpg,Training/glioma_tumor/gg (790).jpg,0,0,4,8
+768,769,Training/glioma_tumor/gg (791).jpg,Training/glioma_tumor/gg (792).jpg,0,0,6,5
+769,770,Training/glioma_tumor/gg (792).jpg,Training/glioma_tumor/gg (793).jpg,0,0,6,8
+774,2940,Training/glioma_tumor/gg (797).jpg,Testing/glioma_tumor/image(72).jpg,0,0,0,0
+775,776,Training/glioma_tumor/gg (798).jpg,Training/glioma_tumor/gg (799).jpg,0,0,4,8
+777,815,Training/glioma_tumor/gg (8).jpg,Training/glioma_tumor/gg (9).jpg,0,0,4,6
+777,2943,Training/glioma_tumor/gg (8).jpg,Testing/glioma_tumor/image(75).jpg,0,0,4,6
+782,783,Training/glioma_tumor/gg (803).jpg,Training/glioma_tumor/gg (804).jpg,0,0,6,7
+783,784,Training/glioma_tumor/gg (804).jpg,Training/glioma_tumor/gg (805).jpg,0,0,4,1
+783,2941,Training/glioma_tumor/gg (804).jpg,Testing/glioma_tumor/image(73).jpg,0,0,4,1
+784,785,Training/glioma_tumor/gg (805).jpg,Training/glioma_tumor/gg (806).jpg,0,0,6,5
+784,2941,Training/glioma_tumor/gg (805).jpg,Testing/glioma_tumor/image(73).jpg,0,0,0,0
+785,786,Training/glioma_tumor/gg (806).jpg,Training/glioma_tumor/gg (807).jpg,0,0,2,5
+785,2941,Training/glioma_tumor/gg (806).jpg,Testing/glioma_tumor/image(73).jpg,0,0,6,5
+788,792,Training/glioma_tumor/gg (809).jpg,Training/glioma_tumor/gg (812).jpg,0,0,6,8
+789,800,Training/glioma_tumor/gg (81).jpg,Training/glioma_tumor/gg (82).jpg,0,0,6,6
+791,792,Training/glioma_tumor/gg (811).jpg,Training/glioma_tumor/gg (812).jpg,0,0,2,3
+794,795,Training/glioma_tumor/gg (814).jpg,Training/glioma_tumor/gg (815).jpg,0,0,4,2
+795,796,Training/glioma_tumor/gg (815).jpg,Training/glioma_tumor/gg (816).jpg,0,0,6,6
+796,797,Training/glioma_tumor/gg (816).jpg,Training/glioma_tumor/gg (817).jpg,0,0,6,5
+801,802,Training/glioma_tumor/gg (820).jpg,Training/glioma_tumor/gg (821).jpg,0,0,4,3
+815,2943,Training/glioma_tumor/gg (9).jpg,Testing/glioma_tumor/image(75).jpg,0,0,0,0
+817,818,Training/glioma_tumor/gg (91).jpg,Training/glioma_tumor/gg (92).jpg,0,0,6,4
+827,828,Training/meningioma_tumor/m (100).jpg,Training/meningioma_tumor/m (101).jpg,1,1,6,4
+827,1025,Training/meningioma_tumor/m (100).jpg,Training/meningioma_tumor/m (99).jpg,1,1,2,8
+834,835,Training/meningioma_tumor/m (107).jpg,Training/meningioma_tumor/m (108).jpg,1,1,6,3
+836,838,Training/meningioma_tumor/m (109).jpg,Training/meningioma_tumor/m (110).jpg,1,1,2,5
+839,840,Training/meningioma_tumor/m (111).jpg,Training/meningioma_tumor/m (112).jpg,1,1,2,4
+846,847,Training/meningioma_tumor/m (118).jpg,Training/meningioma_tumor/m (119).jpg,1,1,4,7
+846,849,Training/meningioma_tumor/m (118).jpg,Training/meningioma_tumor/m (120).jpg,1,1,6,8
+847,849,Training/meningioma_tumor/m (119).jpg,Training/meningioma_tumor/m (120).jpg,1,1,4,3
+849,850,Training/meningioma_tumor/m (120).jpg,Training/meningioma_tumor/m (121).jpg,1,1,6,8
+858,860,Training/meningioma_tumor/m (129).jpg,Training/meningioma_tumor/m (130).jpg,1,1,4,5
+859,870,Training/meningioma_tumor/m (13).jpg,Training/meningioma_tumor/m (14).jpg,1,1,6,8
+863,864,Training/meningioma_tumor/m (133).jpg,Training/meningioma_tumor/m (134).jpg,1,1,6,7
+867,920,Training/meningioma_tumor/m (137).jpg,Training/meningioma_tumor/m (185).jpg,1,1,6,8
+869,871,Training/meningioma_tumor/m (139).jpg,Training/meningioma_tumor/m (140).jpg,1,1,4,7
+870,881,Training/meningioma_tumor/m (14).jpg,Training/meningioma_tumor/m (15).jpg,1,1,4,5
+870,892,Training/meningioma_tumor/m (14).jpg,Training/meningioma_tumor/m (16).jpg,1,1,6,8
+873,874,Training/meningioma_tumor/m (142).jpg,Training/meningioma_tumor/m (143).jpg,1,1,4,8
+878,879,Training/meningioma_tumor/m (147).jpg,Training/meningioma_tumor/m (148).jpg,1,1,2,3
+878,880,Training/meningioma_tumor/m (147).jpg,Training/meningioma_tumor/m (149).jpg,1,1,6,4
+878,882,Training/meningioma_tumor/m (147).jpg,Training/meningioma_tumor/m (150).jpg,1,1,6,5
+879,880,Training/meningioma_tumor/m (148).jpg,Training/meningioma_tumor/m (149).jpg,1,1,6,5
+879,882,Training/meningioma_tumor/m (148).jpg,Training/meningioma_tumor/m (150).jpg,1,1,6,6
+880,882,Training/meningioma_tumor/m (149).jpg,Training/meningioma_tumor/m (150).jpg,1,1,2,3
+880,883,Training/meningioma_tumor/m (149).jpg,Training/meningioma_tumor/m (151).jpg,1,1,4,7
+881,892,Training/meningioma_tumor/m (15).jpg,Training/meningioma_tumor/m (16).jpg,1,1,6,5
+882,883,Training/meningioma_tumor/m (150).jpg,Training/meningioma_tumor/m (151).jpg,1,1,2,4
+883,884,Training/meningioma_tumor/m (151).jpg,Training/meningioma_tumor/m (152).jpg,1,1,4,8
+887,888,Training/meningioma_tumor/m (155).jpg,Training/meningioma_tumor/m (156).jpg,1,1,4,6
+889,890,Training/meningioma_tumor/m (157).jpg,Training/meningioma_tumor/m (158).jpg,1,1,6,4
+890,891,Training/meningioma_tumor/m (158).jpg,Training/meningioma_tumor/m (159).jpg,1,1,4,6
+896,897,Training/meningioma_tumor/m (163).jpg,Training/meningioma_tumor/m (164).jpg,1,1,4,3
+896,898,Training/meningioma_tumor/m (163).jpg,Training/meningioma_tumor/m (165).jpg,1,1,6,5
+897,898,Training/meningioma_tumor/m (164).jpg,Training/meningioma_tumor/m (165).jpg,1,1,6,2
+900,901,Training/meningioma_tumor/m (167).jpg,Training/meningioma_tumor/m (168).jpg,1,1,6,3
+902,904,Training/meningioma_tumor/m (169).jpg,Training/meningioma_tumor/m (170).jpg,1,1,4,2
+904,905,Training/meningioma_tumor/m (170).jpg,Training/meningioma_tumor/m (171).jpg,1,1,6,6
+906,907,Training/meningioma_tumor/m (172).jpg,Training/meningioma_tumor/m (173).jpg,1,1,6,4
+907,908,Training/meningioma_tumor/m (173).jpg,Training/meningioma_tumor/m (174).jpg,1,1,2,3
+912,913,Training/meningioma_tumor/m (178).jpg,Training/meningioma_tumor/m (179).jpg,1,1,2,2
+917,918,Training/meningioma_tumor/m (182).jpg,Training/meningioma_tumor/m (183).jpg,1,1,0,0
+927,928,Training/meningioma_tumor/m (191).jpg,Training/meningioma_tumor/m (192).jpg,1,1,6,6
+929,930,Training/meningioma_tumor/m (193).jpg,Training/meningioma_tumor/m (194).jpg,1,1,6,5
+930,931,Training/meningioma_tumor/m (194).jpg,Training/meningioma_tumor/m (195).jpg,1,1,6,4
+931,932,Training/meningioma_tumor/m (195).jpg,Training/meningioma_tumor/m (196).jpg,1,1,6,7
+932,933,Training/meningioma_tumor/m (196).jpg,Training/meningioma_tumor/m (197).jpg,1,1,4,5
+936,939,Training/meningioma_tumor/m (2).jpg,Training/meningioma_tumor/m (201).jpg,1,1,6,8
+940,941,Training/meningioma_tumor/m (21).jpg,Training/meningioma_tumor/m (22).jpg,1,1,2,8
+941,942,Training/meningioma_tumor/m (22).jpg,Training/meningioma_tumor/m (23).jpg,1,1,4,7
+942,943,Training/meningioma_tumor/m (23).jpg,Training/meningioma_tumor/m (24).jpg,1,1,6,4
+946,947,Training/meningioma_tumor/m (27).jpg,Training/meningioma_tumor/m (28).jpg,1,1,6,4
+947,948,Training/meningioma_tumor/m (28).jpg,Training/meningioma_tumor/m (29).jpg,1,1,4,6
+951,1400,Training/meningioma_tumor/m (31).jpg,Training/meningioma_tumor/m2 (98).jpg,1,1,6,8
+955,956,Training/meningioma_tumor/m (35).jpg,Training/meningioma_tumor/m (36).jpg,1,1,6,4
+957,958,Training/meningioma_tumor/m (37).jpg,Training/meningioma_tumor/m (38).jpg,1,1,6,3
+972,973,Training/meningioma_tumor/m (50).jpg,Training/meningioma_tumor/m (51).jpg,1,1,6,6
+973,974,Training/meningioma_tumor/m (51).jpg,Training/meningioma_tumor/m (52).jpg,1,1,6,6
+980,981,Training/meningioma_tumor/m (58).jpg,Training/meningioma_tumor/m (59).jpg,1,1,2,3
+985,986,Training/meningioma_tumor/m (62).jpg,Training/meningioma_tumor/m (63).jpg,1,1,4,7
+987,988,Training/meningioma_tumor/m (64).jpg,Training/meningioma_tumor/m (65).jpg,1,1,4,3
+989,990,Training/meningioma_tumor/m (66).jpg,Training/meningioma_tumor/m (67).jpg,1,1,4,5
+991,992,Training/meningioma_tumor/m (68).jpg,Training/meningioma_tumor/m (69).jpg,1,1,6,7
+997,998,Training/meningioma_tumor/m (73).jpg,Training/meningioma_tumor/m (74).jpg,1,1,4,7
+1006,1007,Training/meningioma_tumor/m (81).jpg,Training/meningioma_tumor/m (82).jpg,1,1,6,6
+1012,1013,Training/meningioma_tumor/m (87).jpg,Training/meningioma_tumor/m (88).jpg,1,1,2,3
+1012,1212,Training/meningioma_tumor/m (87).jpg,Training/meningioma_tumor/m1(88).jpg,1,1,2,7
+1012,1213,Training/meningioma_tumor/m (87).jpg,Training/meningioma_tumor/m1(89).jpg,1,1,4,3
+1013,1213,Training/meningioma_tumor/m (88).jpg,Training/meningioma_tumor/m1(89).jpg,1,1,4,6
+1014,1016,Training/meningioma_tumor/m (89).jpg,Training/meningioma_tumor/m (90).jpg,1,1,4,5
+1019,1020,Training/meningioma_tumor/m (93).jpg,Training/meningioma_tumor/m (94).jpg,1,1,6,6
+1026,2972,Training/meningioma_tumor/m1(10).jpg,Testing/meningioma_tumor/image(100).jpg,1,1,0,0
+1027,1057,Training/meningioma_tumor/m1(100).jpg,Training/meningioma_tumor/m1(129).jpg,1,1,0,0
+1027,1136,Training/meningioma_tumor/m1(100).jpg,Training/meningioma_tumor/m1(200).jpg,1,1,0,0
+1027,2995,Training/meningioma_tumor/m1(100).jpg,Testing/meningioma_tumor/image(19).jpg,1,1,0,0
+1027,3074,Training/meningioma_tumor/m1(100).jpg,Testing/meningioma_tumor/image(90).jpg,1,1,0,0
+1028,1063,Training/meningioma_tumor/m1(101).jpg,Training/meningioma_tumor/m1(134).jpg,1,1,0,0
+1028,1223,Training/meningioma_tumor/m1(101).jpg,Training/meningioma_tumor/m1(98).jpg,1,1,0,0
+1028,2980,Training/meningioma_tumor/m1(101).jpg,Testing/meningioma_tumor/image(118).jpg,1,1,0,0
+1028,3001,Training/meningioma_tumor/m1(101).jpg,Testing/meningioma_tumor/image(24).jpg,1,1,0,0
+1030,2982,Training/meningioma_tumor/m1(103).jpg,Testing/meningioma_tumor/image(120).jpg,1,1,0,0
+1031,1127,Training/meningioma_tumor/m1(104).jpg,Training/meningioma_tumor/m1(193).jpg,1,1,0,0
+1031,2983,Training/meningioma_tumor/m1(104).jpg,Testing/meningioma_tumor/image(121).jpg,1,1,0,0
+1031,3066,Training/meningioma_tumor/m1(104).jpg,Testing/meningioma_tumor/image(83).jpg,1,1,0,0
+1034,2985,Training/meningioma_tumor/m1(107).jpg,Testing/meningioma_tumor/image(124).jpg,1,1,0,0
+1035,1073,Training/meningioma_tumor/m1(108).jpg,Training/meningioma_tumor/m1(143).jpg,1,1,2,0
+1035,2986,Training/meningioma_tumor/m1(108).jpg,Testing/meningioma_tumor/image(125).jpg,1,1,0,0
+1035,3011,Training/meningioma_tumor/m1(108).jpg,Testing/meningioma_tumor/image(33).jpg,1,1,2,0
+1036,3084,Training/meningioma_tumor/m1(109).jpg,Testing/meningioma_tumor/image.jpg,1,1,0,0
+1039,1099,Training/meningioma_tumor/m1(111).jpg,Training/meningioma_tumor/m1(168).jpg,1,1,2,0
+1039,1126,Training/meningioma_tumor/m1(111).jpg,Training/meningioma_tumor/m1(192).jpg,1,1,0,0
+1039,2913,Training/meningioma_tumor/m1(111).jpg,Testing/glioma_tumor/image(48).jpg,1,0,2,0
+1039,2996,Training/meningioma_tumor/m1(111).jpg,Testing/meningioma_tumor/image(2).jpg,1,1,0,0
+1039,3038,Training/meningioma_tumor/m1(111).jpg,Testing/meningioma_tumor/image(58).jpg,1,1,2,0
+1039,3065,Training/meningioma_tumor/m1(111).jpg,Testing/meningioma_tumor/image(82).jpg,1,1,0,0
+1040,3007,Training/meningioma_tumor/m1(112).jpg,Testing/meningioma_tumor/image(3).jpg,1,1,0,0
+1041,3018,Training/meningioma_tumor/m1(113).jpg,Testing/meningioma_tumor/image(4).jpg,1,1,0,0
+1042,1148,Training/meningioma_tumor/m1(114).jpg,Training/meningioma_tumor/m1(3).jpg,1,1,2,1
+1042,1452,Training/meningioma_tumor/m1(114).jpg,Training/meningioma_tumor/m3 (145).jpg,1,1,0,0
+1042,2974,Training/meningioma_tumor/m1(114).jpg,Testing/meningioma_tumor/image(106).jpg,1,1,0,0
+1042,2987,Training/meningioma_tumor/m1(114).jpg,Testing/meningioma_tumor/image(126).jpg,1,1,0,0
+1042,3077,Training/meningioma_tumor/m1(114).jpg,Testing/meningioma_tumor/image(93).jpg,1,1,2,1
+1043,1115,Training/meningioma_tumor/m1(116).jpg,Training/meningioma_tumor/m1(182).jpg,1,1,6,8
+1043,3040,Training/meningioma_tumor/m1(116).jpg,Testing/meningioma_tumor/image(6).jpg,1,1,0,0
+1043,3054,Training/meningioma_tumor/m1(116).jpg,Testing/meningioma_tumor/image(72).jpg,1,1,6,8
+1044,3051,Training/meningioma_tumor/m1(117).jpg,Testing/meningioma_tumor/image(7).jpg,1,1,0,0
+1045,3062,Training/meningioma_tumor/m1(118).jpg,Testing/meningioma_tumor/image(8).jpg,1,1,0,0
+1046,3073,Training/meningioma_tumor/m1(119).jpg,Testing/meningioma_tumor/image(9).jpg,1,1,0,0
+1047,2973,Training/meningioma_tumor/m1(12).jpg,Testing/meningioma_tumor/image(102).jpg,1,1,0,0
+1048,2918,Training/meningioma_tumor/m1(120).jpg,Testing/glioma_tumor/image(52).jpg,1,0,6,6
+1048,2967,Training/meningioma_tumor/m1(120).jpg,Testing/glioma_tumor/image(98).jpg,1,0,6,6
+1048,2968,Training/meningioma_tumor/m1(120).jpg,Testing/glioma_tumor/image(99).jpg,1,0,6,6
+1048,2971,Training/meningioma_tumor/m1(120).jpg,Testing/meningioma_tumor/image(10).jpg,1,1,0,0
+1049,2977,Training/meningioma_tumor/m1(121).jpg,Testing/meningioma_tumor/image(11).jpg,1,1,0,0
+1050,2981,Training/meningioma_tumor/m1(122).jpg,Testing/meningioma_tumor/image(12).jpg,1,1,0,0
+1051,2882,Training/meningioma_tumor/m1(123).jpg,Testing/glioma_tumor/image(2).jpg,1,0,2,1
+1051,2989,Training/meningioma_tumor/m1(123).jpg,Testing/meningioma_tumor/image(13).jpg,1,1,0,0
+1052,2990,Training/meningioma_tumor/m1(124).jpg,Testing/meningioma_tumor/image(14).jpg,1,1,0,0
+1053,2991,Training/meningioma_tumor/m1(125).jpg,Testing/meningioma_tumor/image(15).jpg,1,1,0,0
+1054,2992,Training/meningioma_tumor/m1(126).jpg,Testing/meningioma_tumor/image(16).jpg,1,1,0,0
+1055,2993,Training/meningioma_tumor/m1(127).jpg,Testing/meningioma_tumor/image(17).jpg,1,1,0,0
+1056,2994,Training/meningioma_tumor/m1(128).jpg,Testing/meningioma_tumor/image(18).jpg,1,1,0,0
+1057,1136,Training/meningioma_tumor/m1(129).jpg,Training/meningioma_tumor/m1(200).jpg,1,1,0,0
+1057,2995,Training/meningioma_tumor/m1(129).jpg,Testing/meningioma_tumor/image(19).jpg,1,1,0,0
+1057,3074,Training/meningioma_tumor/m1(129).jpg,Testing/meningioma_tumor/image(90).jpg,1,1,0,0
+1059,2997,Training/meningioma_tumor/m1(130).jpg,Testing/meningioma_tumor/image(20).jpg,1,1,0,0
+1060,1107,Training/meningioma_tumor/m1(131).jpg,Training/meningioma_tumor/m1(175).jpg,1,1,2,0
+1060,2998,Training/meningioma_tumor/m1(131).jpg,Testing/meningioma_tumor/image(21).jpg,1,1,0,0
+1060,3046,Training/meningioma_tumor/m1(131).jpg,Testing/meningioma_tumor/image(65).jpg,1,1,2,0
+1061,2999,Training/meningioma_tumor/m1(132).jpg,Testing/meningioma_tumor/image(22).jpg,1,1,0,0
+1062,3000,Training/meningioma_tumor/m1(133).jpg,Testing/meningioma_tumor/image(23).jpg,1,1,0,0
+1063,1223,Training/meningioma_tumor/m1(134).jpg,Training/meningioma_tumor/m1(98).jpg,1,1,0,0
+1063,2980,Training/meningioma_tumor/m1(134).jpg,Testing/meningioma_tumor/image(118).jpg,1,1,0,0
+1063,3001,Training/meningioma_tumor/m1(134).jpg,Testing/meningioma_tumor/image(24).jpg,1,1,0,0
+1064,1124,Training/meningioma_tumor/m1(135).jpg,Training/meningioma_tumor/m1(190).jpg,1,1,0,0
+1064,3002,Training/meningioma_tumor/m1(135).jpg,Testing/meningioma_tumor/image(25).jpg,1,1,0,0
+1064,3063,Training/meningioma_tumor/m1(135).jpg,Testing/meningioma_tumor/image(80).jpg,1,1,0,0
+1065,1214,Training/meningioma_tumor/m1(136).jpg,Training/meningioma_tumor/m1(9).jpg,1,1,6,5
+1065,3083,Training/meningioma_tumor/m1(136).jpg,Testing/meningioma_tumor/image(99).jpg,1,1,6,5
+1066,3004,Training/meningioma_tumor/m1(137).jpg,Testing/meningioma_tumor/image(27).jpg,1,1,0,0
+1067,3005,Training/meningioma_tumor/m1(138).jpg,Testing/meningioma_tumor/image(28).jpg,1,1,0,0
+1068,3006,Training/meningioma_tumor/m1(139).jpg,Testing/meningioma_tumor/image(29).jpg,1,1,0,0
+1070,3008,Training/meningioma_tumor/m1(140).jpg,Testing/meningioma_tumor/image(30).jpg,1,1,0,0
+1071,3009,Training/meningioma_tumor/m1(141).jpg,Testing/meningioma_tumor/image(31).jpg,1,1,0,0
+1072,3010,Training/meningioma_tumor/m1(142).jpg,Testing/meningioma_tumor/image(32).jpg,1,1,0,0
+1073,2986,Training/meningioma_tumor/m1(143).jpg,Testing/meningioma_tumor/image(125).jpg,1,1,2,0
+1073,3011,Training/meningioma_tumor/m1(143).jpg,Testing/meningioma_tumor/image(33).jpg,1,1,0,0
+1074,1086,Training/meningioma_tumor/m1(144).jpg,Training/meningioma_tumor/m1(155).jpg,1,1,0,0
+1074,3012,Training/meningioma_tumor/m1(144).jpg,Testing/meningioma_tumor/image(34).jpg,1,1,0,0
+1074,3024,Training/meningioma_tumor/m1(144).jpg,Testing/meningioma_tumor/image(45).jpg,1,1,0,0
+1075,1087,Training/meningioma_tumor/m1(145).jpg,Training/meningioma_tumor/m1(156).jpg,1,1,2,1
+1075,3013,Training/meningioma_tumor/m1(145).jpg,Testing/meningioma_tumor/image(35).jpg,1,1,0,0
+1075,3025,Training/meningioma_tumor/m1(145).jpg,Testing/meningioma_tumor/image(46).jpg,1,1,2,1
+1076,3014,Training/meningioma_tumor/m1(146).jpg,Testing/meningioma_tumor/image(36).jpg,1,1,0,0
+1077,3015,Training/meningioma_tumor/m1(147).jpg,Testing/meningioma_tumor/image(37).jpg,1,1,0,0
+1078,3016,Training/meningioma_tumor/m1(148).jpg,Testing/meningioma_tumor/image(38).jpg,1,1,0,0
+1079,3017,Training/meningioma_tumor/m1(149).jpg,Testing/meningioma_tumor/image(39).jpg,1,1,0,0
+1080,1091,Training/meningioma_tumor/m1(15).jpg,Training/meningioma_tumor/m1(16).jpg,1,1,0,0
+1080,1101,Training/meningioma_tumor/m1(15).jpg,Training/meningioma_tumor/m1(17).jpg,1,1,4,8
+1081,3019,Training/meningioma_tumor/m1(150).jpg,Testing/meningioma_tumor/image(40).jpg,1,1,0,0
+1082,3020,Training/meningioma_tumor/m1(151).jpg,Testing/meningioma_tumor/image(41).jpg,1,1,0,0
+1083,3021,Training/meningioma_tumor/m1(152).jpg,Testing/meningioma_tumor/image(42).jpg,1,1,0,0
+1084,3022,Training/meningioma_tumor/m1(153).jpg,Testing/meningioma_tumor/image(43).jpg,1,1,0,0
+1085,3023,Training/meningioma_tumor/m1(154).jpg,Testing/meningioma_tumor/image(44).jpg,1,1,0,0
+1086,3012,Training/meningioma_tumor/m1(155).jpg,Testing/meningioma_tumor/image(34).jpg,1,1,0,0
+1086,3024,Training/meningioma_tumor/m1(155).jpg,Testing/meningioma_tumor/image(45).jpg,1,1,0,0
+1087,3013,Training/meningioma_tumor/m1(156).jpg,Testing/meningioma_tumor/image(35).jpg,1,1,2,1
+1087,3025,Training/meningioma_tumor/m1(156).jpg,Testing/meningioma_tumor/image(46).jpg,1,1,0,0
+1088,3026,Training/meningioma_tumor/m1(157).jpg,Testing/meningioma_tumor/image(47).jpg,1,1,0,0
+1089,3027,Training/meningioma_tumor/m1(158).jpg,Testing/meningioma_tumor/image(48).jpg,1,1,0,0
+1090,3028,Training/meningioma_tumor/m1(159).jpg,Testing/meningioma_tumor/image(49).jpg,1,1,0,0
+1091,1101,Training/meningioma_tumor/m1(16).jpg,Training/meningioma_tumor/m1(17).jpg,1,1,4,8
+1092,3030,Training/meningioma_tumor/m1(160).jpg,Testing/meningioma_tumor/image(50).jpg,1,1,0,0
+1093,3031,Training/meningioma_tumor/m1(161).jpg,Testing/meningioma_tumor/image(51).jpg,1,1,6,7
+1094,3032,Training/meningioma_tumor/m1(162).jpg,Testing/meningioma_tumor/image(52).jpg,1,1,0,0
+1095,3033,Training/meningioma_tumor/m1(163).jpg,Testing/meningioma_tumor/image(53).jpg,1,1,0,0
+1096,3035,Training/meningioma_tumor/m1(165).jpg,Testing/meningioma_tumor/image(55).jpg,1,1,0,0
+1097,3036,Training/meningioma_tumor/m1(166).jpg,Testing/meningioma_tumor/image(56).jpg,1,1,0,0
+1098,3037,Training/meningioma_tumor/m1(167).jpg,Testing/meningioma_tumor/image(57).jpg,1,1,0,0
+1099,1126,Training/meningioma_tumor/m1(168).jpg,Training/meningioma_tumor/m1(192).jpg,1,1,2,0
+1099,2913,Training/meningioma_tumor/m1(168).jpg,Testing/glioma_tumor/image(48).jpg,1,0,0,0
+1099,2996,Training/meningioma_tumor/m1(168).jpg,Testing/meningioma_tumor/image(2).jpg,1,1,2,0
+1099,3038,Training/meningioma_tumor/m1(168).jpg,Testing/meningioma_tumor/image(58).jpg,1,1,0,0
+1099,3065,Training/meningioma_tumor/m1(168).jpg,Testing/meningioma_tumor/image(82).jpg,1,1,2,0
+1100,3039,Training/meningioma_tumor/m1(169).jpg,Testing/meningioma_tumor/image(59).jpg,1,1,0,0
+1102,1104,Training/meningioma_tumor/m1(170).jpg,Training/meningioma_tumor/m1(172).jpg,1,1,0,0
+1102,3041,Training/meningioma_tumor/m1(170).jpg,Testing/meningioma_tumor/image(60).jpg,1,1,0,0
+1102,3043,Training/meningioma_tumor/m1(170).jpg,Testing/meningioma_tumor/image(62).jpg,1,1,0,0
+1103,3042,Training/meningioma_tumor/m1(171).jpg,Testing/meningioma_tumor/image(61).jpg,1,1,0,0
+1104,3041,Training/meningioma_tumor/m1(172).jpg,Testing/meningioma_tumor/image(60).jpg,1,1,0,0
+1104,3043,Training/meningioma_tumor/m1(172).jpg,Testing/meningioma_tumor/image(62).jpg,1,1,0,0
+1105,3044,Training/meningioma_tumor/m1(173).jpg,Testing/meningioma_tumor/image(63).jpg,1,1,0,0
+1106,3045,Training/meningioma_tumor/m1(174).jpg,Testing/meningioma_tumor/image(64).jpg,1,1,0,0
+1107,2998,Training/meningioma_tumor/m1(175).jpg,Testing/meningioma_tumor/image(21).jpg,1,1,2,0
+1107,3046,Training/meningioma_tumor/m1(175).jpg,Testing/meningioma_tumor/image(65).jpg,1,1,0,0
+1108,3047,Training/meningioma_tumor/m1(176).jpg,Testing/meningioma_tumor/image(66).jpg,1,1,0,0
+1109,3048,Training/meningioma_tumor/m1(177).jpg,Testing/meningioma_tumor/image(67).jpg,1,1,0,0
+1110,3049,Training/meningioma_tumor/m1(178).jpg,Testing/meningioma_tumor/image(68).jpg,1,1,0,0
+1111,3050,Training/meningioma_tumor/m1(179).jpg,Testing/meningioma_tumor/image(69).jpg,1,1,0,0
+1113,3052,Training/meningioma_tumor/m1(180).jpg,Testing/meningioma_tumor/image(70).jpg,1,1,0,0
+1114,3053,Training/meningioma_tumor/m1(181).jpg,Testing/meningioma_tumor/image(71).jpg,1,1,0,0
+1115,3040,Training/meningioma_tumor/m1(182).jpg,Testing/meningioma_tumor/image(6).jpg,1,1,6,8
+1115,3054,Training/meningioma_tumor/m1(182).jpg,Testing/meningioma_tumor/image(72).jpg,1,1,0,0
+1116,3055,Training/meningioma_tumor/m1(183).jpg,Testing/meningioma_tumor/image(73).jpg,1,1,0,0
+1117,3056,Training/meningioma_tumor/m1(184).jpg,Testing/meningioma_tumor/image(74).jpg,1,1,0,0
+1118,3057,Training/meningioma_tumor/m1(185).jpg,Testing/meningioma_tumor/image(75).jpg,1,1,0,0
+1119,3058,Training/meningioma_tumor/m1(186).jpg,Testing/meningioma_tumor/image(76).jpg,1,1,0,0
+1120,3059,Training/meningioma_tumor/m1(187).jpg,Testing/meningioma_tumor/image(77).jpg,1,1,0,0
+1121,3060,Training/meningioma_tumor/m1(188).jpg,Testing/meningioma_tumor/image(78).jpg,1,1,0,1
+1122,3061,Training/meningioma_tumor/m1(189).jpg,Testing/meningioma_tumor/image(79).jpg,1,1,0,0
+1123,1139,Training/meningioma_tumor/m1(19).jpg,Training/meningioma_tumor/m1(21).jpg,1,1,4,5
+1124,3002,Training/meningioma_tumor/m1(190).jpg,Testing/meningioma_tumor/image(25).jpg,1,1,0,0
+1124,3063,Training/meningioma_tumor/m1(190).jpg,Testing/meningioma_tumor/image(80).jpg,1,1,0,0
+1125,3064,Training/meningioma_tumor/m1(191).jpg,Testing/meningioma_tumor/image(81).jpg,1,1,0,0
+1126,2913,Training/meningioma_tumor/m1(192).jpg,Testing/glioma_tumor/image(48).jpg,1,0,2,0
+1126,2996,Training/meningioma_tumor/m1(192).jpg,Testing/meningioma_tumor/image(2).jpg,1,1,0,0
+1126,3038,Training/meningioma_tumor/m1(192).jpg,Testing/meningioma_tumor/image(58).jpg,1,1,2,0
+1126,3065,Training/meningioma_tumor/m1(192).jpg,Testing/meningioma_tumor/image(82).jpg,1,1,0,0
+1127,2983,Training/meningioma_tumor/m1(193).jpg,Testing/meningioma_tumor/image(121).jpg,1,1,0,0
+1127,3066,Training/meningioma_tumor/m1(193).jpg,Testing/meningioma_tumor/image(83).jpg,1,1,0,0
+1128,3067,Training/meningioma_tumor/m1(194).jpg,Testing/meningioma_tumor/image(84).jpg,1,1,0,0
+1129,1224,Training/meningioma_tumor/m1(195).jpg,Training/meningioma_tumor/m1(99).jpg,1,1,4,8
+1129,3068,Training/meningioma_tumor/m1(195).jpg,Testing/meningioma_tumor/image(85).jpg,1,1,0,0
+1130,3069,Training/meningioma_tumor/m1(196).jpg,Testing/meningioma_tumor/image(86).jpg,1,1,0,0
+1131,3070,Training/meningioma_tumor/m1(197).jpg,Testing/meningioma_tumor/image(87).jpg,1,1,0,0
+1132,3071,Training/meningioma_tumor/m1(198).jpg,Testing/meningioma_tumor/image(88).jpg,1,1,0,0
+1133,3072,Training/meningioma_tumor/m1(199).jpg,Testing/meningioma_tumor/image(89).jpg,1,1,0,0
+1134,1138,Training/meningioma_tumor/m1(2).jpg,Training/meningioma_tumor/m1(202).jpg,1,1,0,0
+1134,3076,Training/meningioma_tumor/m1(2).jpg,Testing/meningioma_tumor/image(92).jpg,1,1,0,0
+1135,1139,Training/meningioma_tumor/m1(20).jpg,Training/meningioma_tumor/m1(21).jpg,1,1,6,2
+1136,2995,Training/meningioma_tumor/m1(200).jpg,Testing/meningioma_tumor/image(19).jpg,1,1,0,0
+1136,3074,Training/meningioma_tumor/m1(200).jpg,Testing/meningioma_tumor/image(90).jpg,1,1,0,0
+1137,1221,Training/meningioma_tumor/m1(201).jpg,Training/meningioma_tumor/m1(96).jpg,1,1,2,1
+1137,2979,Training/meningioma_tumor/m1(201).jpg,Testing/meningioma_tumor/image(113).jpg,1,1,2,1
+1137,3075,Training/meningioma_tumor/m1(201).jpg,Testing/meningioma_tumor/image(91).jpg,1,1,0,0
+1138,3076,Training/meningioma_tumor/m1(202).jpg,Testing/meningioma_tumor/image(92).jpg,1,1,0,0
+1140,1141,Training/meningioma_tumor/m1(22).jpg,Training/meningioma_tumor/m1(23).jpg,1,1,4,7
+1140,1142,Training/meningioma_tumor/m1(22).jpg,Training/meningioma_tumor/m1(24).jpg,1,1,6,8
+1141,1142,Training/meningioma_tumor/m1(23).jpg,Training/meningioma_tumor/m1(24).jpg,1,1,2,3
+1141,1143,Training/meningioma_tumor/m1(23).jpg,Training/meningioma_tumor/m1(25).jpg,1,1,6,6
+1142,1143,Training/meningioma_tumor/m1(24).jpg,Training/meningioma_tumor/m1(25).jpg,1,1,4,3
+1147,1149,Training/meningioma_tumor/m1(29).jpg,Training/meningioma_tumor/m1(30).jpg,1,1,4,3
+1148,1452,Training/meningioma_tumor/m1(3).jpg,Training/meningioma_tumor/m3 (145).jpg,1,1,2,1
+1148,2974,Training/meningioma_tumor/m1(3).jpg,Testing/meningioma_tumor/image(106).jpg,1,1,2,1
+1148,2987,Training/meningioma_tumor/m1(3).jpg,Testing/meningioma_tumor/image(126).jpg,1,1,2,1
+1148,3077,Training/meningioma_tumor/m1(3).jpg,Testing/meningioma_tumor/image(93).jpg,1,1,0,0
+1150,1151,Training/meningioma_tumor/m1(31).jpg,Training/meningioma_tumor/m1(32).jpg,1,1,4,3
+1150,1152,Training/meningioma_tumor/m1(31).jpg,Training/meningioma_tumor/m1(33).jpg,1,1,2,4
+1151,1152,Training/meningioma_tumor/m1(32).jpg,Training/meningioma_tumor/m1(33).jpg,1,1,2,1
+1153,1154,Training/meningioma_tumor/m1(34).jpg,Training/meningioma_tumor/m1(35).jpg,1,1,6,6
+1158,1160,Training/meningioma_tumor/m1(39).jpg,Training/meningioma_tumor/m1(40).jpg,1,1,4,6
+1159,3078,Training/meningioma_tumor/m1(4).jpg,Testing/meningioma_tumor/image(94).jpg,1,1,0,0
+1164,1165,Training/meningioma_tumor/m1(44).jpg,Training/meningioma_tumor/m1(45).jpg,1,1,6,5
+1165,1166,Training/meningioma_tumor/m1(45).jpg,Training/meningioma_tumor/m1(46).jpg,1,1,6,5
+1165,1168,Training/meningioma_tumor/m1(45).jpg,Training/meningioma_tumor/m1(48).jpg,1,1,6,5
+1166,1167,Training/meningioma_tumor/m1(46).jpg,Training/meningioma_tumor/m1(47).jpg,1,1,4,4
+1166,1168,Training/meningioma_tumor/m1(46).jpg,Training/meningioma_tumor/m1(48).jpg,1,1,6,4
+1167,1168,Training/meningioma_tumor/m1(47).jpg,Training/meningioma_tumor/m1(48).jpg,1,1,6,2
+1170,3079,Training/meningioma_tumor/m1(5).jpg,Testing/meningioma_tumor/image(95).jpg,1,1,0,0
+1174,1175,Training/meningioma_tumor/m1(53).jpg,Training/meningioma_tumor/m1(54).jpg,1,1,2,4
+1175,1176,Training/meningioma_tumor/m1(54).jpg,Training/meningioma_tumor/m1(55).jpg,1,1,6,4
+1176,1177,Training/meningioma_tumor/m1(55).jpg,Training/meningioma_tumor/m1(56).jpg,1,1,2,6
+1179,1180,Training/meningioma_tumor/m1(58).jpg,Training/meningioma_tumor/m1(59).jpg,1,1,6,4
+1180,1182,Training/meningioma_tumor/m1(59).jpg,Training/meningioma_tumor/m1(60).jpg,1,1,6,6
+1180,1183,Training/meningioma_tumor/m1(59).jpg,Training/meningioma_tumor/m1(61).jpg,1,1,6,7
+1181,3080,Training/meningioma_tumor/m1(6).jpg,Testing/meningioma_tumor/image(96).jpg,1,1,0,0
+1182,1183,Training/meningioma_tumor/m1(60).jpg,Training/meningioma_tumor/m1(61).jpg,1,1,0,1
+1183,1184,Training/meningioma_tumor/m1(61).jpg,Training/meningioma_tumor/m1(62).jpg,1,1,4,8
+1184,1201,Training/meningioma_tumor/m1(62).jpg,Training/meningioma_tumor/m1(78).jpg,1,1,4,6
+1192,3081,Training/meningioma_tumor/m1(7).jpg,Testing/meningioma_tumor/image(97).jpg,1,1,0,0
+1193,1194,Training/meningioma_tumor/m1(70).jpg,Training/meningioma_tumor/m1(71).jpg,1,1,6,6
+1197,1198,Training/meningioma_tumor/m1(74).jpg,Training/meningioma_tumor/m1(75).jpg,1,1,4,4
+1197,1199,Training/meningioma_tumor/m1(74).jpg,Training/meningioma_tumor/m1(76).jpg,1,1,4,6
+1197,1200,Training/meningioma_tumor/m1(74).jpg,Training/meningioma_tumor/m1(77).jpg,1,1,6,8
+1199,1200,Training/meningioma_tumor/m1(76).jpg,Training/meningioma_tumor/m1(77).jpg,1,1,4,6
+1201,1202,Training/meningioma_tumor/m1(78).jpg,Training/meningioma_tumor/m1(79).jpg,1,1,4,3
+1203,3082,Training/meningioma_tumor/m1(8).jpg,Testing/meningioma_tumor/image(98).jpg,1,1,0,0
+1204,1205,Training/meningioma_tumor/m1(80).jpg,Training/meningioma_tumor/m1(81).jpg,1,1,6,2
+1205,1206,Training/meningioma_tumor/m1(81).jpg,Training/meningioma_tumor/m1(82).jpg,1,1,6,4
+1208,1209,Training/meningioma_tumor/m1(84).jpg,Training/meningioma_tumor/m1(85).jpg,1,1,6,3
+1212,1213,Training/meningioma_tumor/m1(88).jpg,Training/meningioma_tumor/m1(89).jpg,1,1,2,4
+1214,1222,Training/meningioma_tumor/m1(9).jpg,Training/meningioma_tumor/m1(97).jpg,1,1,2,6
+1214,3083,Training/meningioma_tumor/m1(9).jpg,Testing/meningioma_tumor/image(99).jpg,1,1,0,0
+1215,2975,Training/meningioma_tumor/m1(90).jpg,Testing/meningioma_tumor/image(107).jpg,1,1,0,0
+1217,2976,Training/meningioma_tumor/m1(92).jpg,Testing/meningioma_tumor/image(109).jpg,1,1,0,0
+1220,2978,Training/meningioma_tumor/m1(95).jpg,Testing/meningioma_tumor/image(112).jpg,1,1,0,0
+1221,2979,Training/meningioma_tumor/m1(96).jpg,Testing/meningioma_tumor/image(113).jpg,1,1,0,0
+1221,3075,Training/meningioma_tumor/m1(96).jpg,Testing/meningioma_tumor/image(91).jpg,1,1,2,1
+1222,3003,Training/meningioma_tumor/m1(97).jpg,Testing/meningioma_tumor/image(26).jpg,1,1,6,5
+1222,3083,Training/meningioma_tumor/m1(97).jpg,Testing/meningioma_tumor/image(99).jpg,1,1,2,6
+1223,2980,Training/meningioma_tumor/m1(98).jpg,Testing/meningioma_tumor/image(118).jpg,1,1,0,0
+1223,3001,Training/meningioma_tumor/m1(98).jpg,Testing/meningioma_tumor/image(24).jpg,1,1,0,0
+1224,3068,Training/meningioma_tumor/m1(99).jpg,Testing/meningioma_tumor/image(85).jpg,1,1,4,8
+1230,1231,Training/meningioma_tumor/m2 (103).jpg,Training/meningioma_tumor/m2 (104).jpg,1,1,6,6
+1234,1235,Training/meningioma_tumor/m2 (107).jpg,Training/meningioma_tumor/m2 (108).jpg,1,1,4,5
+1235,1236,Training/meningioma_tumor/m2 (108).jpg,Training/meningioma_tumor/m2 (109).jpg,1,1,6,6
+1237,1248,Training/meningioma_tumor/m2 (11).jpg,Training/meningioma_tumor/m2 (12).jpg,1,1,4,4
+1239,1240,Training/meningioma_tumor/m2 (111).jpg,Training/meningioma_tumor/m2 (112).jpg,1,1,6,7
+1242,1243,Training/meningioma_tumor/m2 (114).jpg,Training/meningioma_tumor/m2 (115).jpg,1,1,6,5
+1250,1251,Training/meningioma_tumor/m2 (121).jpg,Training/meningioma_tumor/m2 (122).jpg,1,1,4,6
+1261,1262,Training/meningioma_tumor/m2 (131).jpg,Training/meningioma_tumor/m2 (132).jpg,1,1,4,3
+1262,1263,Training/meningioma_tumor/m2 (132).jpg,Training/meningioma_tumor/m2 (133).jpg,1,1,4,6
+1266,1267,Training/meningioma_tumor/m2 (136).jpg,Training/meningioma_tumor/m2 (137).jpg,1,1,6,1
+1271,1272,Training/meningioma_tumor/m2 (140).jpg,Training/meningioma_tumor/m2 (141).jpg,1,1,6,4
+1287,1288,Training/meningioma_tumor/m2 (155).jpg,Training/meningioma_tumor/m2 (156).jpg,1,1,4,6
+1298,1299,Training/meningioma_tumor/m2 (165).jpg,Training/meningioma_tumor/m2 (166).jpg,1,1,6,5
+1303,1312,Training/meningioma_tumor/m2 (17).jpg,Training/meningioma_tumor/m2 (18).jpg,1,1,4,5
+1309,1310,Training/meningioma_tumor/m2 (175).jpg,Training/meningioma_tumor/m2 (176).jpg,1,1,4,4
+1317,1318,Training/meningioma_tumor/m2 (22).jpg,Training/meningioma_tumor/m2 (23).jpg,1,1,6,5
+1318,1319,Training/meningioma_tumor/m2 (23).jpg,Training/meningioma_tumor/m2 (24).jpg,1,1,6,6
+1319,1320,Training/meningioma_tumor/m2 (24).jpg,Training/meningioma_tumor/m2 (25).jpg,1,1,4,7
+1321,1322,Training/meningioma_tumor/m2 (26).jpg,Training/meningioma_tumor/m2 (27).jpg,1,1,6,8
+1325,1336,Training/meningioma_tumor/m2 (3).jpg,Training/meningioma_tumor/m2 (4).jpg,1,1,6,7
+1329,1330,Training/meningioma_tumor/m2 (33).jpg,Training/meningioma_tumor/m2 (34).jpg,1,1,4,7
+1331,1332,Training/meningioma_tumor/m2 (35).jpg,Training/meningioma_tumor/m2 (36).jpg,1,1,6,5
+1335,1337,Training/meningioma_tumor/m2 (39).jpg,Training/meningioma_tumor/m2 (40).jpg,1,1,2,7
+1335,1339,Training/meningioma_tumor/m2 (39).jpg,Training/meningioma_tumor/m2 (42).jpg,1,1,6,8
+1336,1347,Training/meningioma_tumor/m2 (4).jpg,Training/meningioma_tumor/m2 (5).jpg,1,1,6,6
+1337,1338,Training/meningioma_tumor/m2 (40).jpg,Training/meningioma_tumor/m2 (41).jpg,1,1,4,2
+1337,1339,Training/meningioma_tumor/m2 (40).jpg,Training/meningioma_tumor/m2 (42).jpg,1,1,6,7
+1344,1345,Training/meningioma_tumor/m2 (47).jpg,Training/meningioma_tumor/m2 (48).jpg,1,1,6,6
+1347,1358,Training/meningioma_tumor/m2 (5).jpg,Training/meningioma_tumor/m2 (6).jpg,1,1,4,7
+1349,1350,Training/meningioma_tumor/m2 (51).jpg,Training/meningioma_tumor/m2 (52).jpg,1,1,6,5
+1360,1361,Training/meningioma_tumor/m2 (61).jpg,Training/meningioma_tumor/m2 (62).jpg,1,1,2,6
+1361,1362,Training/meningioma_tumor/m2 (62).jpg,Training/meningioma_tumor/m2 (63).jpg,1,1,4,7
+1366,1367,Training/meningioma_tumor/m2 (67).jpg,Training/meningioma_tumor/m2 (68).jpg,1,1,2,4
+1366,1368,Training/meningioma_tumor/m2 (67).jpg,Training/meningioma_tumor/m2 (69).jpg,1,1,2,2
+1366,1370,Training/meningioma_tumor/m2 (67).jpg,Training/meningioma_tumor/m2 (70).jpg,1,1,4,4
+1367,1368,Training/meningioma_tumor/m2 (68).jpg,Training/meningioma_tumor/m2 (69).jpg,1,1,2,4
+1367,1370,Training/meningioma_tumor/m2 (68).jpg,Training/meningioma_tumor/m2 (70).jpg,1,1,4,6
+1368,1370,Training/meningioma_tumor/m2 (69).jpg,Training/meningioma_tumor/m2 (70).jpg,1,1,2,6
+1369,1380,Training/meningioma_tumor/m2 (7).jpg,Training/meningioma_tumor/m2 (8).jpg,1,1,6,5
+1372,1374,Training/meningioma_tumor/m2 (72).jpg,Training/meningioma_tumor/m2 (74).jpg,1,1,6,5
+1372,1375,Training/meningioma_tumor/m2 (72).jpg,Training/meningioma_tumor/m2 (75).jpg,1,1,6,8
+1373,1374,Training/meningioma_tumor/m2 (73).jpg,Training/meningioma_tumor/m2 (74).jpg,1,1,6,5
+1374,1375,Training/meningioma_tumor/m2 (74).jpg,Training/meningioma_tumor/m2 (75).jpg,1,1,6,7
+1390,1392,Training/meningioma_tumor/m2 (89).jpg,Training/meningioma_tumor/m2 (90).jpg,1,1,4,5
+1399,1400,Training/meningioma_tumor/m2 (97).jpg,Training/meningioma_tumor/m2 (98).jpg,1,1,6,3
+1403,1637,Training/meningioma_tumor/m3 (10).jpg,Training/meningioma_tumor/m3 (9).jpg,1,1,4,8
+1415,1416,Training/meningioma_tumor/m3 (110).jpg,Training/meningioma_tumor/m3 (111).jpg,1,1,6,3
+1428,1429,Training/meningioma_tumor/m3 (122).jpg,Training/meningioma_tumor/m3 (123).jpg,1,1,6,5
+1452,2974,Training/meningioma_tumor/m3 (145).jpg,Testing/meningioma_tumor/image(106).jpg,1,1,0,0
+1452,2987,Training/meningioma_tumor/m3 (145).jpg,Testing/meningioma_tumor/image(126).jpg,1,1,0,0
+1452,3077,Training/meningioma_tumor/m3 (145).jpg,Testing/meningioma_tumor/image(93).jpg,1,1,2,1
+1453,2988,Training/meningioma_tumor/m3 (146).jpg,Testing/meningioma_tumor/image(127).jpg,1,1,2,0
+1454,1455,Training/meningioma_tumor/m3 (147).jpg,Training/meningioma_tumor/m3 (148).jpg,1,1,6,7
+1473,1474,Training/meningioma_tumor/m3 (164).jpg,Training/meningioma_tumor/m3 (165).jpg,1,1,0,0
+1481,1483,Training/meningioma_tumor/m3 (171).jpg,Training/meningioma_tumor/m3 (173).jpg,1,1,6,7
+1481,1484,Training/meningioma_tumor/m3 (171).jpg,Training/meningioma_tumor/m3 (174).jpg,1,1,6,7
+1483,1484,Training/meningioma_tumor/m3 (173).jpg,Training/meningioma_tumor/m3 (174).jpg,1,1,6,4
+1489,1491,Training/meningioma_tumor/m3 (179).jpg,Training/meningioma_tumor/m3 (180).jpg,1,1,4,7
+1492,1493,Training/meningioma_tumor/m3 (181).jpg,Training/meningioma_tumor/m3 (182).jpg,1,1,4,7
+1498,1499,Training/meningioma_tumor/m3 (187).jpg,Training/meningioma_tumor/m3 (188).jpg,1,1,6,8
+1499,1500,Training/meningioma_tumor/m3 (188).jpg,Training/meningioma_tumor/m3 (189).jpg,1,1,0,4
+1506,1507,Training/meningioma_tumor/m3 (194).jpg,Training/meningioma_tumor/m3 (195).jpg,1,1,6,7
+1514,1515,Training/meningioma_tumor/m3 (200).jpg,Training/meningioma_tumor/m3 (201).jpg,1,1,6,8
+1521,1522,Training/meningioma_tumor/m3 (207).jpg,Training/meningioma_tumor/m3 (208).jpg,1,1,6,7
+1529,1530,Training/meningioma_tumor/m3 (214).jpg,Training/meningioma_tumor/m3 (215).jpg,1,1,6,7
+1530,1531,Training/meningioma_tumor/m3 (215).jpg,Training/meningioma_tumor/m3 (216).jpg,1,1,6,6
+1532,1533,Training/meningioma_tumor/m3 (217).jpg,Training/meningioma_tumor/m3 (218).jpg,1,1,4,7
+1533,1534,Training/meningioma_tumor/m3 (218).jpg,Training/meningioma_tumor/m3 (219).jpg,1,1,6,4
+1534,1536,Training/meningioma_tumor/m3 (219).jpg,Training/meningioma_tumor/m3 (220).jpg,1,1,4,8
+1563,1564,Training/meningioma_tumor/m3 (245).jpg,Training/meningioma_tumor/m3 (246).jpg,1,1,6,4
+1572,1573,Training/meningioma_tumor/m3 (30).jpg,Training/meningioma_tumor/m3 (31).jpg,1,1,6,8
+1583,1584,Training/meningioma_tumor/m3 (40).jpg,Training/meningioma_tumor/m3 (41).jpg,1,1,6,8
+1589,1590,Training/meningioma_tumor/m3 (46).jpg,Training/meningioma_tumor/m3 (47).jpg,1,1,2,7
+1591,1592,Training/meningioma_tumor/m3 (48).jpg,Training/meningioma_tumor/m3 (49).jpg,1,1,6,8
+1592,1594,Training/meningioma_tumor/m3 (49).jpg,Training/meningioma_tumor/m3 (50).jpg,1,1,4,4
+1597,1599,Training/meningioma_tumor/m3 (53).jpg,Training/meningioma_tumor/m3 (55).jpg,1,1,6,3
+1598,1599,Training/meningioma_tumor/m3 (54).jpg,Training/meningioma_tumor/m3 (55).jpg,1,1,6,4
+1618,1619,Training/meningioma_tumor/m3 (72).jpg,Training/meningioma_tumor/m3 (73).jpg,1,1,4,4
+1625,1627,Training/meningioma_tumor/m3 (79).jpg,Training/meningioma_tumor/m3 (80).jpg,1,1,4,3
+1626,1637,Training/meningioma_tumor/m3 (8).jpg,Training/meningioma_tumor/m3 (9).jpg,1,1,6,6
+1631,1632,Training/meningioma_tumor/m3 (84).jpg,Training/meningioma_tumor/m3 (85).jpg,1,1,6,6
+1638,1639,Training/meningioma_tumor/m3 (90).jpg,Training/meningioma_tumor/m3 (91).jpg,1,1,6,8
+1639,1640,Training/meningioma_tumor/m3 (91).jpg,Training/meningioma_tumor/m3 (92).jpg,1,1,6,4
+1653,1677,Training/no_tumor/6.jpg,Training/no_tumor/image (31).jpg,2,2,0,0
+1653,1831,Training/no_tumor/6.jpg,Training/no_tumor/image(202).jpg,2,2,0,1
+1659,1660,Training/no_tumor/image (13).jpg,Training/no_tumor/image (14).jpg,2,2,0,0
+1659,1672,Training/no_tumor/image (13).jpg,Training/no_tumor/image (26).jpg,2,2,0,0
+1659,1845,Training/no_tumor/image (13).jpg,Training/no_tumor/image(215).jpg,2,2,2,0
+1659,1879,Training/no_tumor/image (13).jpg,Training/no_tumor/image(246).jpg,2,2,0,0
+1659,1924,Training/no_tumor/image (13).jpg,Training/no_tumor/image(287).jpg,2,2,2,0
+1659,1946,Training/no_tumor/image (13).jpg,Training/no_tumor/image(306).jpg,2,2,0,0
+1660,1672,Training/no_tumor/image (14).jpg,Training/no_tumor/image (26).jpg,2,2,0,0
+1660,1845,Training/no_tumor/image (14).jpg,Training/no_tumor/image(215).jpg,2,2,2,0
+1660,1879,Training/no_tumor/image (14).jpg,Training/no_tumor/image(246).jpg,2,2,0,0
+1660,1924,Training/no_tumor/image (14).jpg,Training/no_tumor/image(287).jpg,2,2,2,0
+1660,1946,Training/no_tumor/image (14).jpg,Training/no_tumor/image(306).jpg,2,2,0,0
+1661,1662,Training/no_tumor/image (15).jpg,Training/no_tumor/image (16).jpg,2,2,0,0
+1661,1843,Training/no_tumor/image (15).jpg,Training/no_tumor/image(213).jpg,2,2,0,1
+1661,1877,Training/no_tumor/image (15).jpg,Training/no_tumor/image(244).jpg,2,2,0,1
+1662,1843,Training/no_tumor/image (16).jpg,Training/no_tumor/image(213).jpg,2,2,0,1
+1662,1877,Training/no_tumor/image (16).jpg,Training/no_tumor/image(244).jpg,2,2,0,1
+1670,1891,Training/no_tumor/image (24).jpg,Training/no_tumor/image(257).jpg,2,2,0,0
+1672,1845,Training/no_tumor/image (26).jpg,Training/no_tumor/image(215).jpg,2,2,2,0
+1672,1879,Training/no_tumor/image (26).jpg,Training/no_tumor/image(246).jpg,2,2,0,0
+1672,1924,Training/no_tumor/image (26).jpg,Training/no_tumor/image(287).jpg,2,2,2,0
+1672,1946,Training/no_tumor/image (26).jpg,Training/no_tumor/image(306).jpg,2,2,0,0
+1673,1674,Training/no_tumor/image (27).jpg,Training/no_tumor/image (28).jpg,2,2,0,0
+1675,1676,Training/no_tumor/image (29).jpg,Training/no_tumor/image (30).jpg,2,2,4,1
+1677,1831,Training/no_tumor/image (31).jpg,Training/no_tumor/image(202).jpg,2,2,0,1
+1687,1793,Training/no_tumor/image (40).jpg,Training/no_tumor/image(169).jpg,2,2,2,5
+1687,1796,Training/no_tumor/image (40).jpg,Training/no_tumor/image(171).jpg,2,2,2,4
+1687,1830,Training/no_tumor/image (40).jpg,Training/no_tumor/image(201).jpg,2,2,2,5
+1687,1870,Training/no_tumor/image (40).jpg,Training/no_tumor/image(238).jpg,2,2,2,4
+1687,1930,Training/no_tumor/image (40).jpg,Training/no_tumor/image(292).jpg,2,2,2,4
+1687,1992,Training/no_tumor/image (40).jpg,Training/no_tumor/image(53).jpg,2,2,2,4
+1687,3165,Training/no_tumor/image (40).jpg,Testing/no_tumor/image(78).jpg,2,2,2,4
+1688,3189,Training/no_tumor/image (41).jpg,Testing/no_tumor/image.jpg,2,2,0,0
+1689,3085,Training/no_tumor/image (42).jpg,Testing/no_tumor/image(1).jpg,2,2,0,0
+1690,3101,Training/no_tumor/image (43).jpg,Testing/no_tumor/image(2).jpg,2,2,0,0
+1691,1722,Training/no_tumor/image (44).jpg,Training/no_tumor/image(103).jpg,2,2,0,0
+1691,1727,Training/no_tumor/image (44).jpg,Training/no_tumor/image(108).jpg,2,2,0,0
+1691,3112,Training/no_tumor/image (44).jpg,Testing/no_tumor/image(3).jpg,2,2,0,0
+1692,3123,Training/no_tumor/image (45).jpg,Testing/no_tumor/image(4).jpg,2,2,0,0
+1693,3134,Training/no_tumor/image (46).jpg,Testing/no_tumor/image(5).jpg,2,2,0,0
+1694,1761,Training/no_tumor/image (47).jpg,Training/no_tumor/image(14).jpg,2,2,2,0
+1694,1850,Training/no_tumor/image (47).jpg,Training/no_tumor/image(22).jpg,2,2,0,4
+1694,1975,Training/no_tumor/image (47).jpg,Training/no_tumor/image(38).jpg,2,2,4,4
+1694,1988,Training/no_tumor/image (47).jpg,Training/no_tumor/image(5).jpg,2,2,2,2
+1694,3111,Training/no_tumor/image (47).jpg,Testing/no_tumor/image(29).jpg,2,2,2,2
+1694,3122,Training/no_tumor/image (47).jpg,Testing/no_tumor/image(39).jpg,2,2,2,0
+1694,3131,Training/no_tumor/image (47).jpg,Testing/no_tumor/image(47).jpg,2,2,0,4
+1694,3145,Training/no_tumor/image (47).jpg,Testing/no_tumor/image(6).jpg,2,2,0,0
+1694,3149,Training/no_tumor/image (47).jpg,Testing/no_tumor/image(63).jpg,2,2,4,4
+1695,1999,Training/no_tumor/image (48).jpg,Training/no_tumor/image(6).jpg,2,2,6,3
+1695,3113,Training/no_tumor/image (48).jpg,Testing/no_tumor/image(30).jpg,2,2,6,3
+1695,3156,Training/no_tumor/image (48).jpg,Testing/no_tumor/image(7).jpg,2,2,0,0
+1696,1794,Training/no_tumor/image (49).jpg,Training/no_tumor/image(17).jpg,2,2,4,2
+1696,1861,Training/no_tumor/image (49).jpg,Training/no_tumor/image(23).jpg,2,2,6,2
+1696,1989,Training/no_tumor/image (49).jpg,Training/no_tumor/image(50).jpg,2,2,6,2
+1696,3126,Training/no_tumor/image (49).jpg,Testing/no_tumor/image(42).jpg,2,2,4,2
+1696,3132,Training/no_tumor/image (49).jpg,Testing/no_tumor/image(48).jpg,2,2,6,2
+1696,3162,Training/no_tumor/image (49).jpg,Testing/no_tumor/image(75).jpg,2,2,6,2
+1696,3167,Training/no_tumor/image (49).jpg,Testing/no_tumor/image(8).jpg,2,2,0,0
+1698,1994,Training/no_tumor/image (50).jpg,Training/no_tumor/image(55).jpg,2,2,0,0
+1698,3168,Training/no_tumor/image (50).jpg,Testing/no_tumor/image(80).jpg,2,2,0,0
+1698,3178,Training/no_tumor/image (50).jpg,Testing/no_tumor/image(9).jpg,2,2,0,0
+1699,1979,Training/no_tumor/image (51).jpg,Training/no_tumor/image(41).jpg,2,2,0,0
+1699,1995,Training/no_tumor/image (51).jpg,Training/no_tumor/image(56).jpg,2,2,0,0
+1699,2021,Training/no_tumor/image (51).jpg,Training/no_tumor/image(8).jpg,2,2,0,0
+1699,3086,Training/no_tumor/image (51).jpg,Testing/no_tumor/image(10).jpg,2,2,0,0
+1699,3116,Training/no_tumor/image (51).jpg,Testing/no_tumor/image(33).jpg,2,2,0,0
+1699,3152,Training/no_tumor/image (51).jpg,Testing/no_tumor/image(66).jpg,2,2,0,0
+1699,3169,Training/no_tumor/image (51).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+1700,2000,Training/no_tumor/image (52).jpg,Training/no_tumor/image(60).jpg,2,2,0,0
+1700,3092,Training/no_tumor/image (52).jpg,Testing/no_tumor/image(11).jpg,2,2,0,0
+1700,3173,Training/no_tumor/image (52).jpg,Testing/no_tumor/image(85).jpg,2,2,0,0
+1701,1978,Training/no_tumor/image (53).jpg,Training/no_tumor/image(40).jpg,2,2,4,5
+1701,1990,Training/no_tumor/image (53).jpg,Training/no_tumor/image(51).jpg,2,2,4,5
+1701,3093,Training/no_tumor/image (53).jpg,Testing/no_tumor/image(12).jpg,2,2,0,0
+1701,3151,Training/no_tumor/image (53).jpg,Testing/no_tumor/image(65).jpg,2,2,4,5
+1701,3163,Training/no_tumor/image (53).jpg,Testing/no_tumor/image(76).jpg,2,2,4,5
+1702,3094,Training/no_tumor/image (54).jpg,Testing/no_tumor/image(13).jpg,2,2,0,0
+1703,1728,Training/no_tumor/image (55).jpg,Training/no_tumor/image(11).jpg,2,2,2,4
+1703,1961,Training/no_tumor/image (55).jpg,Training/no_tumor/image(32).jpg,2,2,6,5
+1703,3095,Training/no_tumor/image (55).jpg,Testing/no_tumor/image(14).jpg,2,2,0,0
+1703,3119,Training/no_tumor/image (55).jpg,Testing/no_tumor/image(36).jpg,2,2,2,4
+1703,3142,Training/no_tumor/image (55).jpg,Testing/no_tumor/image(57).jpg,2,2,6,5
+1704,1872,Training/no_tumor/image (56).jpg,Training/no_tumor/image(24).jpg,2,2,0,0
+1704,1916,Training/no_tumor/image (56).jpg,Training/no_tumor/image(28).jpg,2,2,0,0
+1704,1980,Training/no_tumor/image (56).jpg,Training/no_tumor/image(42).jpg,2,2,0,0
+1704,1998,Training/no_tumor/image (56).jpg,Training/no_tumor/image(59).jpg,2,2,0,0
+1704,3096,Training/no_tumor/image (56).jpg,Testing/no_tumor/image(15).jpg,2,2,0,0
+1704,3133,Training/no_tumor/image (56).jpg,Testing/no_tumor/image(49).jpg,2,2,0,0
+1704,3138,Training/no_tumor/image (56).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+1704,3153,Training/no_tumor/image (56).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+1704,3172,Training/no_tumor/image (56).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+1705,1828,Training/no_tumor/image (57).jpg,Training/no_tumor/image(20).jpg,2,2,0,0
+1705,1939,Training/no_tumor/image (57).jpg,Training/no_tumor/image(30).jpg,2,2,0,0
+1705,1972,Training/no_tumor/image (57).jpg,Training/no_tumor/image(35).jpg,2,2,0,0
+1705,3097,Training/no_tumor/image (57).jpg,Testing/no_tumor/image(16).jpg,2,2,0,0
+1705,3129,Training/no_tumor/image (57).jpg,Testing/no_tumor/image(45).jpg,2,2,0,0
+1705,3140,Training/no_tumor/image (57).jpg,Testing/no_tumor/image(55).jpg,2,2,0,0
+1705,3146,Training/no_tumor/image (57).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+1706,3098,Training/no_tumor/image (58).jpg,Testing/no_tumor/image(17).jpg,2,2,0,0
+1707,3099,Training/no_tumor/image (59).jpg,Testing/no_tumor/image(18).jpg,2,2,0,0
+1709,3100,Training/no_tumor/image (60).jpg,Testing/no_tumor/image(19).jpg,2,2,0,0
+1710,1985,Training/no_tumor/image (61).jpg,Training/no_tumor/image(47).jpg,2,2,2,1
+1710,3102,Training/no_tumor/image (61).jpg,Testing/no_tumor/image(20).jpg,2,2,0,0
+1710,3159,Training/no_tumor/image (61).jpg,Testing/no_tumor/image(72).jpg,2,2,2,1
+1711,1982,Training/no_tumor/image (62).jpg,Training/no_tumor/image(44).jpg,2,2,0,0
+1711,3103,Training/no_tumor/image (62).jpg,Testing/no_tumor/image(21).jpg,2,2,0,0
+1711,3155,Training/no_tumor/image (62).jpg,Testing/no_tumor/image(69).jpg,2,2,0,0
+1712,1973,Training/no_tumor/image (63).jpg,Training/no_tumor/image(36).jpg,2,2,0,0
+1712,1984,Training/no_tumor/image (63).jpg,Training/no_tumor/image(46).jpg,2,2,0,0
+1712,3104,Training/no_tumor/image (63).jpg,Testing/no_tumor/image(22).jpg,2,2,0,0
+1712,3147,Training/no_tumor/image (63).jpg,Testing/no_tumor/image(61).jpg,2,2,0,0
+1712,3158,Training/no_tumor/image (63).jpg,Testing/no_tumor/image(71).jpg,2,2,0,0
+1713,3105,Training/no_tumor/image (64).jpg,Testing/no_tumor/image(23).jpg,2,2,0,0
+1714,2012,Training/no_tumor/image (7).jpg,Training/no_tumor/image(71).jpg,2,2,0,1
+1714,3185,Training/no_tumor/image (7).jpg,Testing/no_tumor/image(96).jpg,2,2,0,1
+1716,1844,Training/no_tumor/image (9).jpg,Training/no_tumor/image(214).jpg,2,2,2,1
+1717,1986,Training/no_tumor/image(1).jpg,Training/no_tumor/image(48).jpg,2,2,0,0
+1717,3107,Training/no_tumor/image(1).jpg,Testing/no_tumor/image(25).jpg,2,2,0,0
+1717,3160,Training/no_tumor/image(1).jpg,Testing/no_tumor/image(73).jpg,2,2,0,0
+1718,3118,Training/no_tumor/image(10).jpg,Testing/no_tumor/image(35).jpg,2,2,0,0
+1720,1725,Training/no_tumor/image(101).jpg,Training/no_tumor/image(106).jpg,2,2,0,0
+1721,1726,Training/no_tumor/image(102).jpg,Training/no_tumor/image(107).jpg,2,2,0,0
+1722,1727,Training/no_tumor/image(103).jpg,Training/no_tumor/image(108).jpg,2,2,0,0
+1722,3112,Training/no_tumor/image(103).jpg,Testing/no_tumor/image(3).jpg,2,2,0,0
+1724,1729,Training/no_tumor/image(105).jpg,Training/no_tumor/image(110).jpg,2,2,0,0
+1727,3112,Training/no_tumor/image(108).jpg,Testing/no_tumor/image(3).jpg,2,2,0,0
+1728,1961,Training/no_tumor/image(11).jpg,Training/no_tumor/image(32).jpg,2,2,4,3
+1728,1974,Training/no_tumor/image(11).jpg,Training/no_tumor/image(37).jpg,2,2,6,4
+1728,3095,Training/no_tumor/image(11).jpg,Testing/no_tumor/image(14).jpg,2,2,2,4
+1728,3119,Training/no_tumor/image(11).jpg,Testing/no_tumor/image(36).jpg,2,2,0,0
+1728,3142,Training/no_tumor/image(11).jpg,Testing/no_tumor/image(57).jpg,2,2,4,3
+1728,3148,Training/no_tumor/image(11).jpg,Testing/no_tumor/image(62).jpg,2,2,6,4
+1731,1944,Training/no_tumor/image(112).jpg,Training/no_tumor/image(304).jpg,2,2,0,1
+1736,1851,Training/no_tumor/image(117).jpg,Training/no_tumor/image(220).jpg,2,2,2,0
+1736,2024,Training/no_tumor/image(117).jpg,Training/no_tumor/image(82).jpg,2,2,0,0
+1739,1993,Training/no_tumor/image(12).jpg,Training/no_tumor/image(54).jpg,2,2,0,0
+1739,3120,Training/no_tumor/image(12).jpg,Testing/no_tumor/image(37).jpg,2,2,0,0
+1739,3166,Training/no_tumor/image(12).jpg,Testing/no_tumor/image(79).jpg,2,2,0,0
+1747,1762,Training/no_tumor/image(127).jpg,Training/no_tumor/image(140).jpg,2,2,6,4
+1747,1829,Training/no_tumor/image(127).jpg,Training/no_tumor/image(200).jpg,2,2,0,0
+1750,3121,Training/no_tumor/image(13).jpg,Testing/no_tumor/image(38).jpg,2,2,0,0
+1757,1833,Training/no_tumor/image(136).jpg,Training/no_tumor/image(204).jpg,2,2,0,0
+1757,1835,Training/no_tumor/image(136).jpg,Training/no_tumor/image(206).jpg,2,2,0,0
+1759,1807,Training/no_tumor/image(138).jpg,Training/no_tumor/image(181).jpg,2,2,0,0
+1760,1869,Training/no_tumor/image(139).jpg,Training/no_tumor/image(237).jpg,2,2,2,6
+1761,1850,Training/no_tumor/image(14).jpg,Training/no_tumor/image(22).jpg,2,2,2,4
+1761,1975,Training/no_tumor/image(14).jpg,Training/no_tumor/image(38).jpg,2,2,4,4
+1761,1988,Training/no_tumor/image(14).jpg,Training/no_tumor/image(5).jpg,2,2,0,2
+1761,3111,Training/no_tumor/image(14).jpg,Testing/no_tumor/image(29).jpg,2,2,0,2
+1761,3122,Training/no_tumor/image(14).jpg,Testing/no_tumor/image(39).jpg,2,2,0,0
+1761,3131,Training/no_tumor/image(14).jpg,Testing/no_tumor/image(47).jpg,2,2,2,4
+1761,3145,Training/no_tumor/image(14).jpg,Testing/no_tumor/image(6).jpg,2,2,2,0
+1761,3149,Training/no_tumor/image(14).jpg,Testing/no_tumor/image(63).jpg,2,2,4,4
+1762,1829,Training/no_tumor/image(140).jpg,Training/no_tumor/image(200).jpg,2,2,6,4
+1764,1778,Training/no_tumor/image(142).jpg,Training/no_tumor/image(155).jpg,2,2,0,0
+1764,1780,Training/no_tumor/image(142).jpg,Training/no_tumor/image(157).jpg,2,2,0,0
+1764,2019,Training/no_tumor/image(142).jpg,Training/no_tumor/image(78).jpg,2,2,0,0
+1765,1779,Training/no_tumor/image(143).jpg,Training/no_tumor/image(156).jpg,2,2,0,0
+1765,2014,Training/no_tumor/image(143).jpg,Training/no_tumor/image(73).jpg,2,2,0,0
+1765,2017,Training/no_tumor/image(143).jpg,Training/no_tumor/image(76).jpg,2,2,0,0
+1766,1771,Training/no_tumor/image(144).jpg,Training/no_tumor/image(149).jpg,2,2,0,0
+1766,1784,Training/no_tumor/image(144).jpg,Training/no_tumor/image(160).jpg,2,2,0,0
+1767,1770,Training/no_tumor/image(145).jpg,Training/no_tumor/image(148).jpg,2,2,0,0
+1767,1777,Training/no_tumor/image(145).jpg,Training/no_tumor/image(154).jpg,2,2,6,4
+1767,2022,Training/no_tumor/image(145).jpg,Training/no_tumor/image(80).jpg,2,2,6,4
+1768,1773,Training/no_tumor/image(146).jpg,Training/no_tumor/image(150).jpg,2,2,0,0
+1768,2013,Training/no_tumor/image(146).jpg,Training/no_tumor/image(72).jpg,2,2,0,0
+1768,2016,Training/no_tumor/image(146).jpg,Training/no_tumor/image(75).jpg,2,2,0,0
+1770,1777,Training/no_tumor/image(148).jpg,Training/no_tumor/image(154).jpg,2,2,6,4
+1770,2022,Training/no_tumor/image(148).jpg,Training/no_tumor/image(80).jpg,2,2,6,4
+1771,1784,Training/no_tumor/image(149).jpg,Training/no_tumor/image(160).jpg,2,2,0,0
+1772,3124,Training/no_tumor/image(15).jpg,Testing/no_tumor/image(40).jpg,2,2,0,0
+1773,2013,Training/no_tumor/image(150).jpg,Training/no_tumor/image(72).jpg,2,2,0,0
+1773,2016,Training/no_tumor/image(150).jpg,Training/no_tumor/image(75).jpg,2,2,0,0
+1774,1782,Training/no_tumor/image(151).jpg,Training/no_tumor/image(159).jpg,2,2,6,8
+1774,2015,Training/no_tumor/image(151).jpg,Training/no_tumor/image(74).jpg,2,2,6,8
+1776,1785,Training/no_tumor/image(153).jpg,Training/no_tumor/image(161).jpg,2,2,0,0
+1777,2022,Training/no_tumor/image(154).jpg,Training/no_tumor/image(80).jpg,2,2,0,0
+1778,1780,Training/no_tumor/image(155).jpg,Training/no_tumor/image(157).jpg,2,2,0,0
+1778,2019,Training/no_tumor/image(155).jpg,Training/no_tumor/image(78).jpg,2,2,0,0
+1779,2014,Training/no_tumor/image(156).jpg,Training/no_tumor/image(73).jpg,2,2,0,0
+1779,2017,Training/no_tumor/image(156).jpg,Training/no_tumor/image(76).jpg,2,2,0,0
+1780,2019,Training/no_tumor/image(157).jpg,Training/no_tumor/image(78).jpg,2,2,0,0
+1781,2018,Training/no_tumor/image(158).jpg,Training/no_tumor/image(77).jpg,2,2,0,0
+1782,2015,Training/no_tumor/image(159).jpg,Training/no_tumor/image(74).jpg,2,2,0,0
+1783,1905,Training/no_tumor/image(16).jpg,Training/no_tumor/image(27).jpg,2,2,0,0
+1783,3125,Training/no_tumor/image(16).jpg,Testing/no_tumor/image(41).jpg,2,2,0,0
+1783,3137,Training/no_tumor/image(16).jpg,Testing/no_tumor/image(52).jpg,2,2,0,0
+1788,1871,Training/no_tumor/image(164).jpg,Training/no_tumor/image(239).jpg,2,2,0,0
+1790,1791,Training/no_tumor/image(166).jpg,Training/no_tumor/image(167).jpg,2,2,0,0
+1790,1797,Training/no_tumor/image(166).jpg,Training/no_tumor/image(172).jpg,2,2,0,0
+1790,1847,Training/no_tumor/image(166).jpg,Training/no_tumor/image(217).jpg,2,2,0,0
+1791,1797,Training/no_tumor/image(167).jpg,Training/no_tumor/image(172).jpg,2,2,0,0
+1791,1847,Training/no_tumor/image(167).jpg,Training/no_tumor/image(217).jpg,2,2,0,0
+1792,1942,Training/no_tumor/image(168).jpg,Training/no_tumor/image(302).jpg,2,2,0,0
+1793,1796,Training/no_tumor/image(169).jpg,Training/no_tumor/image(171).jpg,2,2,0,1
+1793,1830,Training/no_tumor/image(169).jpg,Training/no_tumor/image(201).jpg,2,2,0,0
+1793,1870,Training/no_tumor/image(169).jpg,Training/no_tumor/image(238).jpg,2,2,0,1
+1793,1930,Training/no_tumor/image(169).jpg,Training/no_tumor/image(292).jpg,2,2,0,1
+1793,1992,Training/no_tumor/image(169).jpg,Training/no_tumor/image(53).jpg,2,2,0,1
+1793,3165,Training/no_tumor/image(169).jpg,Testing/no_tumor/image(78).jpg,2,2,0,1
+1794,1861,Training/no_tumor/image(17).jpg,Training/no_tumor/image(23).jpg,2,2,4,0
+1794,1989,Training/no_tumor/image(17).jpg,Training/no_tumor/image(50).jpg,2,2,4,0
+1794,3126,Training/no_tumor/image(17).jpg,Testing/no_tumor/image(42).jpg,2,2,0,0
+1794,3132,Training/no_tumor/image(17).jpg,Testing/no_tumor/image(48).jpg,2,2,4,0
+1794,3162,Training/no_tumor/image(17).jpg,Testing/no_tumor/image(75).jpg,2,2,4,0
+1794,3167,Training/no_tumor/image(17).jpg,Testing/no_tumor/image(8).jpg,2,2,4,2
+1796,1830,Training/no_tumor/image(171).jpg,Training/no_tumor/image(201).jpg,2,2,0,1
+1796,1870,Training/no_tumor/image(171).jpg,Training/no_tumor/image(238).jpg,2,2,0,0
+1796,1930,Training/no_tumor/image(171).jpg,Training/no_tumor/image(292).jpg,2,2,0,0
+1796,1992,Training/no_tumor/image(171).jpg,Training/no_tumor/image(53).jpg,2,2,0,0
+1796,3165,Training/no_tumor/image(171).jpg,Testing/no_tumor/image(78).jpg,2,2,0,0
+1797,1847,Training/no_tumor/image(172).jpg,Training/no_tumor/image(217).jpg,2,2,0,0
+1798,1812,Training/no_tumor/image(173).jpg,Training/no_tumor/image(186).jpg,2,2,0,0
+1798,1890,Training/no_tumor/image(173).jpg,Training/no_tumor/image(256).jpg,2,2,0,0
+1799,1826,Training/no_tumor/image(174).jpg,Training/no_tumor/image(199).jpg,2,2,2,0
+1802,1885,Training/no_tumor/image(177).jpg,Training/no_tumor/image(251).jpg,2,2,0,0
+1805,3127,Training/no_tumor/image(18).jpg,Testing/no_tumor/image(43).jpg,2,2,0,0
+1812,1890,Training/no_tumor/image(186).jpg,Training/no_tumor/image(256).jpg,2,2,0,0
+1816,3128,Training/no_tumor/image(19).jpg,Testing/no_tumor/image(44).jpg,2,2,0,0
+1822,1837,Training/no_tumor/image(195).jpg,Training/no_tumor/image(208).jpg,2,2,0,0
+1827,1987,Training/no_tumor/image(2).jpg,Training/no_tumor/image(49).jpg,2,2,4,2
+1827,3108,Training/no_tumor/image(2).jpg,Testing/no_tumor/image(26).jpg,2,2,0,0
+1827,3161,Training/no_tumor/image(2).jpg,Testing/no_tumor/image(74).jpg,2,2,4,2
+1828,1939,Training/no_tumor/image(20).jpg,Training/no_tumor/image(30).jpg,2,2,0,0
+1828,1972,Training/no_tumor/image(20).jpg,Training/no_tumor/image(35).jpg,2,2,0,0
+1828,3097,Training/no_tumor/image(20).jpg,Testing/no_tumor/image(16).jpg,2,2,0,0
+1828,3129,Training/no_tumor/image(20).jpg,Testing/no_tumor/image(45).jpg,2,2,0,0
+1828,3140,Training/no_tumor/image(20).jpg,Testing/no_tumor/image(55).jpg,2,2,0,0
+1828,3146,Training/no_tumor/image(20).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+1830,1870,Training/no_tumor/image(201).jpg,Training/no_tumor/image(238).jpg,2,2,0,1
+1830,1930,Training/no_tumor/image(201).jpg,Training/no_tumor/image(292).jpg,2,2,0,1
+1830,1992,Training/no_tumor/image(201).jpg,Training/no_tumor/image(53).jpg,2,2,0,1
+1830,3165,Training/no_tumor/image(201).jpg,Testing/no_tumor/image(78).jpg,2,2,0,1
+1833,1835,Training/no_tumor/image(204).jpg,Training/no_tumor/image(206).jpg,2,2,0,0
+1839,1883,Training/no_tumor/image(21).jpg,Training/no_tumor/image(25).jpg,2,2,0,0
+1839,1927,Training/no_tumor/image(21).jpg,Training/no_tumor/image(29).jpg,2,2,0,0
+1839,3130,Training/no_tumor/image(21).jpg,Testing/no_tumor/image(46).jpg,2,2,0,0
+1839,3135,Training/no_tumor/image(21).jpg,Testing/no_tumor/image(50).jpg,2,2,0,0
+1839,3139,Training/no_tumor/image(21).jpg,Testing/no_tumor/image(54).jpg,2,2,0,0
+1841,1867,Training/no_tumor/image(211).jpg,Training/no_tumor/image(235).jpg,2,2,0,0
+1841,2023,Training/no_tumor/image(211).jpg,Training/no_tumor/image(81).jpg,2,2,0,0
+1842,1848,Training/no_tumor/image(212).jpg,Training/no_tumor/image(218).jpg,2,2,0,0
+1843,1877,Training/no_tumor/image(213).jpg,Training/no_tumor/image(244).jpg,2,2,0,0
+1845,1879,Training/no_tumor/image(215).jpg,Training/no_tumor/image(246).jpg,2,2,2,0
+1845,1924,Training/no_tumor/image(215).jpg,Training/no_tumor/image(287).jpg,2,2,0,0
+1845,1946,Training/no_tumor/image(215).jpg,Training/no_tumor/image(306).jpg,2,2,2,0
+1850,1975,Training/no_tumor/image(22).jpg,Training/no_tumor/image(38).jpg,2,2,4,0
+1850,1988,Training/no_tumor/image(22).jpg,Training/no_tumor/image(5).jpg,2,2,2,2
+1850,3111,Training/no_tumor/image(22).jpg,Testing/no_tumor/image(29).jpg,2,2,2,2
+1850,3122,Training/no_tumor/image(22).jpg,Testing/no_tumor/image(39).jpg,2,2,2,4
+1850,3131,Training/no_tumor/image(22).jpg,Testing/no_tumor/image(47).jpg,2,2,0,0
+1850,3145,Training/no_tumor/image(22).jpg,Testing/no_tumor/image(6).jpg,2,2,0,4
+1850,3149,Training/no_tumor/image(22).jpg,Testing/no_tumor/image(63).jpg,2,2,4,0
+1851,2024,Training/no_tumor/image(220).jpg,Training/no_tumor/image(82).jpg,2,2,2,0
+1861,1989,Training/no_tumor/image(23).jpg,Training/no_tumor/image(50).jpg,2,2,0,0
+1861,3126,Training/no_tumor/image(23).jpg,Testing/no_tumor/image(42).jpg,2,2,4,0
+1861,3132,Training/no_tumor/image(23).jpg,Testing/no_tumor/image(48).jpg,2,2,0,0
+1861,3162,Training/no_tumor/image(23).jpg,Testing/no_tumor/image(75).jpg,2,2,0,0
+1861,3167,Training/no_tumor/image(23).jpg,Testing/no_tumor/image(8).jpg,2,2,6,2
+1867,2023,Training/no_tumor/image(235).jpg,Training/no_tumor/image(81).jpg,2,2,0,0
+1870,1930,Training/no_tumor/image(238).jpg,Training/no_tumor/image(292).jpg,2,2,0,0
+1870,1992,Training/no_tumor/image(238).jpg,Training/no_tumor/image(53).jpg,2,2,0,0
+1870,3165,Training/no_tumor/image(238).jpg,Testing/no_tumor/image(78).jpg,2,2,0,0
+1872,1916,Training/no_tumor/image(24).jpg,Training/no_tumor/image(28).jpg,2,2,0,0
+1872,1980,Training/no_tumor/image(24).jpg,Training/no_tumor/image(42).jpg,2,2,0,0
+1872,1998,Training/no_tumor/image(24).jpg,Training/no_tumor/image(59).jpg,2,2,0,0
+1872,3096,Training/no_tumor/image(24).jpg,Testing/no_tumor/image(15).jpg,2,2,0,0
+1872,3133,Training/no_tumor/image(24).jpg,Testing/no_tumor/image(49).jpg,2,2,0,0
+1872,3138,Training/no_tumor/image(24).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+1872,3153,Training/no_tumor/image(24).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+1872,3172,Training/no_tumor/image(24).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+1879,1924,Training/no_tumor/image(246).jpg,Training/no_tumor/image(287).jpg,2,2,2,0
+1879,1946,Training/no_tumor/image(246).jpg,Training/no_tumor/image(306).jpg,2,2,0,0
+1882,1887,Training/no_tumor/image(249).jpg,Training/no_tumor/image(253).jpg,2,2,0,0
+1883,1927,Training/no_tumor/image(25).jpg,Training/no_tumor/image(29).jpg,2,2,0,0
+1883,3130,Training/no_tumor/image(25).jpg,Testing/no_tumor/image(46).jpg,2,2,0,0
+1883,3135,Training/no_tumor/image(25).jpg,Testing/no_tumor/image(50).jpg,2,2,0,0
+1883,3139,Training/no_tumor/image(25).jpg,Testing/no_tumor/image(54).jpg,2,2,0,0
+1886,1915,Training/no_tumor/image(252).jpg,Training/no_tumor/image(279).jpg,2,2,0,0
+1886,1964,Training/no_tumor/image(252).jpg,Training/no_tumor/image(322).jpg,2,2,0,2
+1894,3136,Training/no_tumor/image(26).jpg,Testing/no_tumor/image(51).jpg,2,2,0,0
+1897,3186,Training/no_tumor/image(262).jpg,Testing/no_tumor/image(97).jpg,2,2,0,0
+1899,3187,Training/no_tumor/image(264).jpg,Testing/no_tumor/image(98).jpg,2,2,0,0
+1901,3087,Training/no_tumor/image(266).jpg,Testing/no_tumor/image(100).jpg,2,2,0,0
+1903,3089,Training/no_tumor/image(268).jpg,Testing/no_tumor/image(102).jpg,2,2,0,0
+1905,3125,Training/no_tumor/image(27).jpg,Testing/no_tumor/image(41).jpg,2,2,0,0
+1905,3137,Training/no_tumor/image(27).jpg,Testing/no_tumor/image(52).jpg,2,2,0,0
+1906,3090,Training/no_tumor/image(270).jpg,Testing/no_tumor/image(103).jpg,2,2,0,0
+1908,3091,Training/no_tumor/image(272).jpg,Testing/no_tumor/image(104).jpg,2,2,0,0
+1912,1918,Training/no_tumor/image(276).jpg,Training/no_tumor/image(281).jpg,2,2,0,0
+1915,1964,Training/no_tumor/image(279).jpg,Training/no_tumor/image(322).jpg,2,2,0,2
+1916,1980,Training/no_tumor/image(28).jpg,Training/no_tumor/image(42).jpg,2,2,0,0
+1916,1998,Training/no_tumor/image(28).jpg,Training/no_tumor/image(59).jpg,2,2,0,0
+1916,3096,Training/no_tumor/image(28).jpg,Testing/no_tumor/image(15).jpg,2,2,0,0
+1916,3133,Training/no_tumor/image(28).jpg,Testing/no_tumor/image(49).jpg,2,2,0,0
+1916,3138,Training/no_tumor/image(28).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+1916,3153,Training/no_tumor/image(28).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+1916,3172,Training/no_tumor/image(28).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+1924,1946,Training/no_tumor/image(287).jpg,Training/no_tumor/image(306).jpg,2,2,2,0
+1927,3130,Training/no_tumor/image(29).jpg,Testing/no_tumor/image(46).jpg,2,2,0,0
+1927,3135,Training/no_tumor/image(29).jpg,Testing/no_tumor/image(50).jpg,2,2,0,0
+1927,3139,Training/no_tumor/image(29).jpg,Testing/no_tumor/image(54).jpg,2,2,0,0
+1930,1992,Training/no_tumor/image(292).jpg,Training/no_tumor/image(53).jpg,2,2,0,0
+1930,3165,Training/no_tumor/image(292).jpg,Testing/no_tumor/image(78).jpg,2,2,0,0
+1938,1991,Training/no_tumor/image(3).jpg,Training/no_tumor/image(52).jpg,2,2,2,2
+1938,3109,Training/no_tumor/image(3).jpg,Testing/no_tumor/image(27).jpg,2,2,0,0
+1938,3164,Training/no_tumor/image(3).jpg,Testing/no_tumor/image(77).jpg,2,2,2,2
+1939,1972,Training/no_tumor/image(30).jpg,Training/no_tumor/image(35).jpg,2,2,0,0
+1939,3097,Training/no_tumor/image(30).jpg,Testing/no_tumor/image(16).jpg,2,2,0,0
+1939,3129,Training/no_tumor/image(30).jpg,Testing/no_tumor/image(45).jpg,2,2,0,0
+1939,3140,Training/no_tumor/image(30).jpg,Testing/no_tumor/image(55).jpg,2,2,0,0
+1939,3146,Training/no_tumor/image(30).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+1950,3141,Training/no_tumor/image(31).jpg,Testing/no_tumor/image(56).jpg,2,2,0,0
+1961,1974,Training/no_tumor/image(32).jpg,Training/no_tumor/image(37).jpg,2,2,2,1
+1961,3095,Training/no_tumor/image(32).jpg,Testing/no_tumor/image(14).jpg,2,2,6,5
+1961,3119,Training/no_tumor/image(32).jpg,Testing/no_tumor/image(36).jpg,2,2,4,3
+1961,3142,Training/no_tumor/image(32).jpg,Testing/no_tumor/image(57).jpg,2,2,0,0
+1961,3148,Training/no_tumor/image(32).jpg,Testing/no_tumor/image(62).jpg,2,2,2,1
+1967,3188,Training/no_tumor/image(325).jpg,Testing/no_tumor/image(99).jpg,2,2,0,0
+1968,3088,Training/no_tumor/image(326).jpg,Testing/no_tumor/image(101).jpg,2,2,0,0
+1970,3143,Training/no_tumor/image(33).jpg,Testing/no_tumor/image(58).jpg,2,2,0,0
+1971,3144,Training/no_tumor/image(34).jpg,Testing/no_tumor/image(59).jpg,2,2,0,0
+1972,3097,Training/no_tumor/image(35).jpg,Testing/no_tumor/image(16).jpg,2,2,0,0
+1972,3129,Training/no_tumor/image(35).jpg,Testing/no_tumor/image(45).jpg,2,2,0,0
+1972,3140,Training/no_tumor/image(35).jpg,Testing/no_tumor/image(55).jpg,2,2,0,0
+1972,3146,Training/no_tumor/image(35).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+1973,1984,Training/no_tumor/image(36).jpg,Training/no_tumor/image(46).jpg,2,2,0,0
+1973,3104,Training/no_tumor/image(36).jpg,Testing/no_tumor/image(22).jpg,2,2,0,0
+1973,3147,Training/no_tumor/image(36).jpg,Testing/no_tumor/image(61).jpg,2,2,0,0
+1973,3158,Training/no_tumor/image(36).jpg,Testing/no_tumor/image(71).jpg,2,2,0,0
+1974,3119,Training/no_tumor/image(37).jpg,Testing/no_tumor/image(36).jpg,2,2,6,4
+1974,3142,Training/no_tumor/image(37).jpg,Testing/no_tumor/image(57).jpg,2,2,2,1
+1974,3148,Training/no_tumor/image(37).jpg,Testing/no_tumor/image(62).jpg,2,2,0,0
+1975,1988,Training/no_tumor/image(38).jpg,Training/no_tumor/image(5).jpg,2,2,4,2
+1975,3111,Training/no_tumor/image(38).jpg,Testing/no_tumor/image(29).jpg,2,2,4,2
+1975,3122,Training/no_tumor/image(38).jpg,Testing/no_tumor/image(39).jpg,2,2,4,4
+1975,3131,Training/no_tumor/image(38).jpg,Testing/no_tumor/image(47).jpg,2,2,4,0
+1975,3145,Training/no_tumor/image(38).jpg,Testing/no_tumor/image(6).jpg,2,2,4,4
+1975,3149,Training/no_tumor/image(38).jpg,Testing/no_tumor/image(63).jpg,2,2,0,0
+1976,2010,Training/no_tumor/image(39).jpg,Training/no_tumor/image(7).jpg,2,2,0,0
+1976,3115,Training/no_tumor/image(39).jpg,Testing/no_tumor/image(32).jpg,2,2,0,0
+1976,3150,Training/no_tumor/image(39).jpg,Testing/no_tumor/image(64).jpg,2,2,0,0
+1977,3110,Training/no_tumor/image(4).jpg,Testing/no_tumor/image(28).jpg,2,2,0,0
+1978,1990,Training/no_tumor/image(40).jpg,Training/no_tumor/image(51).jpg,2,2,4,0
+1978,3093,Training/no_tumor/image(40).jpg,Testing/no_tumor/image(12).jpg,2,2,4,5
+1978,3151,Training/no_tumor/image(40).jpg,Testing/no_tumor/image(65).jpg,2,2,0,0
+1978,3163,Training/no_tumor/image(40).jpg,Testing/no_tumor/image(76).jpg,2,2,4,0
+1979,1995,Training/no_tumor/image(41).jpg,Training/no_tumor/image(56).jpg,2,2,0,0
+1979,2021,Training/no_tumor/image(41).jpg,Training/no_tumor/image(8).jpg,2,2,0,0
+1979,3086,Training/no_tumor/image(41).jpg,Testing/no_tumor/image(10).jpg,2,2,0,0
+1979,3116,Training/no_tumor/image(41).jpg,Testing/no_tumor/image(33).jpg,2,2,0,0
+1979,3152,Training/no_tumor/image(41).jpg,Testing/no_tumor/image(66).jpg,2,2,0,0
+1979,3169,Training/no_tumor/image(41).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+1980,1998,Training/no_tumor/image(42).jpg,Training/no_tumor/image(59).jpg,2,2,0,0
+1980,3096,Training/no_tumor/image(42).jpg,Testing/no_tumor/image(15).jpg,2,2,0,0
+1980,3133,Training/no_tumor/image(42).jpg,Testing/no_tumor/image(49).jpg,2,2,0,0
+1980,3138,Training/no_tumor/image(42).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+1980,3153,Training/no_tumor/image(42).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+1980,3172,Training/no_tumor/image(42).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+1981,3114,Training/no_tumor/image(43).jpg,Testing/no_tumor/image(31).jpg,2,2,0,0
+1981,3154,Training/no_tumor/image(43).jpg,Testing/no_tumor/image(68).jpg,2,2,0,0
+1982,3103,Training/no_tumor/image(44).jpg,Testing/no_tumor/image(21).jpg,2,2,0,0
+1982,3155,Training/no_tumor/image(44).jpg,Testing/no_tumor/image(69).jpg,2,2,0,0
+1983,2042,Training/no_tumor/image(45).jpg,Training/no_tumor/image.jpg,2,2,0,0
+1983,3106,Training/no_tumor/image(45).jpg,Testing/no_tumor/image(24).jpg,2,2,0,0
+1983,3157,Training/no_tumor/image(45).jpg,Testing/no_tumor/image(70).jpg,2,2,0,0
+1984,3104,Training/no_tumor/image(46).jpg,Testing/no_tumor/image(22).jpg,2,2,0,0
+1984,3147,Training/no_tumor/image(46).jpg,Testing/no_tumor/image(61).jpg,2,2,0,0
+1984,3158,Training/no_tumor/image(46).jpg,Testing/no_tumor/image(71).jpg,2,2,0,0
+1985,3102,Training/no_tumor/image(47).jpg,Testing/no_tumor/image(20).jpg,2,2,2,1
+1985,3159,Training/no_tumor/image(47).jpg,Testing/no_tumor/image(72).jpg,2,2,0,0
+1986,3107,Training/no_tumor/image(48).jpg,Testing/no_tumor/image(25).jpg,2,2,0,0
+1986,3160,Training/no_tumor/image(48).jpg,Testing/no_tumor/image(73).jpg,2,2,0,0
+1987,3108,Training/no_tumor/image(49).jpg,Testing/no_tumor/image(26).jpg,2,2,4,2
+1987,3161,Training/no_tumor/image(49).jpg,Testing/no_tumor/image(74).jpg,2,2,0,0
+1988,3111,Training/no_tumor/image(5).jpg,Testing/no_tumor/image(29).jpg,2,2,0,0
+1988,3122,Training/no_tumor/image(5).jpg,Testing/no_tumor/image(39).jpg,2,2,0,2
+1988,3131,Training/no_tumor/image(5).jpg,Testing/no_tumor/image(47).jpg,2,2,2,2
+1988,3145,Training/no_tumor/image(5).jpg,Testing/no_tumor/image(6).jpg,2,2,2,2
+1988,3149,Training/no_tumor/image(5).jpg,Testing/no_tumor/image(63).jpg,2,2,4,2
+1989,3126,Training/no_tumor/image(50).jpg,Testing/no_tumor/image(42).jpg,2,2,4,0
+1989,3132,Training/no_tumor/image(50).jpg,Testing/no_tumor/image(48).jpg,2,2,0,0
+1989,3162,Training/no_tumor/image(50).jpg,Testing/no_tumor/image(75).jpg,2,2,0,0
+1989,3167,Training/no_tumor/image(50).jpg,Testing/no_tumor/image(8).jpg,2,2,6,2
+1990,3093,Training/no_tumor/image(51).jpg,Testing/no_tumor/image(12).jpg,2,2,4,5
+1990,3151,Training/no_tumor/image(51).jpg,Testing/no_tumor/image(65).jpg,2,2,4,0
+1990,3163,Training/no_tumor/image(51).jpg,Testing/no_tumor/image(76).jpg,2,2,0,0
+1991,3109,Training/no_tumor/image(52).jpg,Testing/no_tumor/image(27).jpg,2,2,2,2
+1991,3164,Training/no_tumor/image(52).jpg,Testing/no_tumor/image(77).jpg,2,2,0,0
+1992,3165,Training/no_tumor/image(53).jpg,Testing/no_tumor/image(78).jpg,2,2,0,0
+1993,3120,Training/no_tumor/image(54).jpg,Testing/no_tumor/image(37).jpg,2,2,0,0
+1993,3166,Training/no_tumor/image(54).jpg,Testing/no_tumor/image(79).jpg,2,2,0,0
+1994,3168,Training/no_tumor/image(55).jpg,Testing/no_tumor/image(80).jpg,2,2,0,0
+1994,3178,Training/no_tumor/image(55).jpg,Testing/no_tumor/image(9).jpg,2,2,0,0
+1995,2021,Training/no_tumor/image(56).jpg,Training/no_tumor/image(8).jpg,2,2,0,0
+1995,3086,Training/no_tumor/image(56).jpg,Testing/no_tumor/image(10).jpg,2,2,0,0
+1995,3116,Training/no_tumor/image(56).jpg,Testing/no_tumor/image(33).jpg,2,2,0,0
+1995,3152,Training/no_tumor/image(56).jpg,Testing/no_tumor/image(66).jpg,2,2,0,0
+1995,3169,Training/no_tumor/image(56).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+1996,3170,Training/no_tumor/image(57).jpg,Testing/no_tumor/image(82).jpg,2,2,0,0
+1997,3171,Training/no_tumor/image(58).jpg,Testing/no_tumor/image(83).jpg,2,2,0,0
+1998,3096,Training/no_tumor/image(59).jpg,Testing/no_tumor/image(15).jpg,2,2,0,0
+1998,3133,Training/no_tumor/image(59).jpg,Testing/no_tumor/image(49).jpg,2,2,0,0
+1998,3138,Training/no_tumor/image(59).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+1998,3153,Training/no_tumor/image(59).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+1998,3172,Training/no_tumor/image(59).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+1999,3113,Training/no_tumor/image(6).jpg,Testing/no_tumor/image(30).jpg,2,2,0,0
+1999,3156,Training/no_tumor/image(6).jpg,Testing/no_tumor/image(7).jpg,2,2,6,3
+2000,3092,Training/no_tumor/image(60).jpg,Testing/no_tumor/image(11).jpg,2,2,0,0
+2000,3173,Training/no_tumor/image(60).jpg,Testing/no_tumor/image(85).jpg,2,2,0,0
+2001,3174,Training/no_tumor/image(61).jpg,Testing/no_tumor/image(86).jpg,2,2,0,0
+2002,3175,Training/no_tumor/image(62).jpg,Testing/no_tumor/image(87).jpg,2,2,0,0
+2003,3176,Training/no_tumor/image(63).jpg,Testing/no_tumor/image(88).jpg,2,2,0,0
+2004,3177,Training/no_tumor/image(64).jpg,Testing/no_tumor/image(89).jpg,2,2,0,0
+2005,3179,Training/no_tumor/image(65).jpg,Testing/no_tumor/image(90).jpg,2,2,0,0
+2006,3180,Training/no_tumor/image(66).jpg,Testing/no_tumor/image(91).jpg,2,2,0,0
+2007,3181,Training/no_tumor/image(67).jpg,Testing/no_tumor/image(92).jpg,2,2,0,0
+2008,3182,Training/no_tumor/image(68).jpg,Testing/no_tumor/image(93).jpg,2,2,0,0
+2009,3183,Training/no_tumor/image(69).jpg,Testing/no_tumor/image(94).jpg,2,2,0,0
+2010,3115,Training/no_tumor/image(7).jpg,Testing/no_tumor/image(32).jpg,2,2,0,0
+2010,3150,Training/no_tumor/image(7).jpg,Testing/no_tumor/image(64).jpg,2,2,0,0
+2011,3184,Training/no_tumor/image(70).jpg,Testing/no_tumor/image(95).jpg,2,2,0,0
+2012,3185,Training/no_tumor/image(71).jpg,Testing/no_tumor/image(96).jpg,2,2,0,0
+2013,2016,Training/no_tumor/image(72).jpg,Training/no_tumor/image(75).jpg,2,2,0,0
+2014,2017,Training/no_tumor/image(73).jpg,Training/no_tumor/image(76).jpg,2,2,0,0
+2021,3086,Training/no_tumor/image(8).jpg,Testing/no_tumor/image(10).jpg,2,2,0,0
+2021,3116,Training/no_tumor/image(8).jpg,Testing/no_tumor/image(33).jpg,2,2,0,0
+2021,3152,Training/no_tumor/image(8).jpg,Testing/no_tumor/image(66).jpg,2,2,0,0
+2021,3169,Training/no_tumor/image(8).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+2032,3117,Training/no_tumor/image(9).jpg,Testing/no_tumor/image(34).jpg,2,2,0,0
+2038,2041,Training/no_tumor/image(95).jpg,Training/no_tumor/image(99).jpg,2,2,6,1
+2042,3106,Training/no_tumor/image.jpg,Testing/no_tumor/image(24).jpg,2,2,0,0
+2042,3157,Training/no_tumor/image.jpg,Testing/no_tumor/image(70).jpg,2,2,0,0
+2044,2055,Training/pituitary_tumor/p (10).jpg,Training/pituitary_tumor/p (11).jpg,3,3,4,8
+2045,2296,Training/pituitary_tumor/p (100).jpg,Training/pituitary_tumor/p (327).jpg,3,3,4,4
+2048,2049,Training/pituitary_tumor/p (103).jpg,Training/pituitary_tumor/p (104).jpg,3,3,4,8
+2049,2050,Training/pituitary_tumor/p (104).jpg,Training/pituitary_tumor/p (105).jpg,3,3,2,5
+2049,2051,Training/pituitary_tumor/p (104).jpg,Training/pituitary_tumor/p (106).jpg,3,3,4,4
+2050,2051,Training/pituitary_tumor/p (105).jpg,Training/pituitary_tumor/p (106).jpg,3,3,4,3
+2055,2066,Training/pituitary_tumor/p (11).jpg,Training/pituitary_tumor/p (12).jpg,3,3,6,8
+2056,2057,Training/pituitary_tumor/p (110).jpg,Training/pituitary_tumor/p (111).jpg,3,3,4,4
+2056,2058,Training/pituitary_tumor/p (110).jpg,Training/pituitary_tumor/p (112).jpg,3,3,4,4
+2057,2058,Training/pituitary_tumor/p (111).jpg,Training/pituitary_tumor/p (112).jpg,3,3,4,4
+2060,2201,Training/pituitary_tumor/p (114).jpg,Training/pituitary_tumor/p (241).jpg,3,3,4,3
+2060,2202,Training/pituitary_tumor/p (114).jpg,Training/pituitary_tumor/p (242).jpg,3,3,6,3
+2060,2203,Training/pituitary_tumor/p (114).jpg,Training/pituitary_tumor/p (243).jpg,3,3,6,3
+2062,2063,Training/pituitary_tumor/p (116).jpg,Training/pituitary_tumor/p (117).jpg,3,3,6,7
+2065,2068,Training/pituitary_tumor/p (119).jpg,Training/pituitary_tumor/p (121).jpg,3,3,6,8
+2067,2068,Training/pituitary_tumor/p (120).jpg,Training/pituitary_tumor/p (121).jpg,3,3,4,6
+2069,2070,Training/pituitary_tumor/p (122).jpg,Training/pituitary_tumor/p (123).jpg,3,3,6,4
+2071,3221,Training/pituitary_tumor/p (124).jpg,Testing/pituitary_tumor/image(5).jpg,3,3,0,0
+2071,3229,Training/pituitary_tumor/p (124).jpg,Testing/pituitary_tumor/image(6).jpg,3,3,0,0
+2072,3191,Training/pituitary_tumor/p (125).jpg,Testing/pituitary_tumor/image(10).jpg,3,3,0,0
+2073,3192,Training/pituitary_tumor/p (126).jpg,Testing/pituitary_tumor/image(11).jpg,3,3,0,0
+2074,3193,Training/pituitary_tumor/p (127).jpg,Testing/pituitary_tumor/image(13).jpg,3,3,0,0
+2075,3194,Training/pituitary_tumor/p (128).jpg,Testing/pituitary_tumor/image(15).jpg,3,3,0,0
+2077,2088,Training/pituitary_tumor/p (13).jpg,Training/pituitary_tumor/p (14).jpg,3,3,6,3
+2078,2082,Training/pituitary_tumor/p (130).jpg,Training/pituitary_tumor/p (134).jpg,3,3,2,1
+2078,3196,Training/pituitary_tumor/p (130).jpg,Testing/pituitary_tumor/image(19).jpg,3,3,0,0
+2078,3198,Training/pituitary_tumor/p (130).jpg,Testing/pituitary_tumor/image(20).jpg,3,3,0,0
+2078,3199,Training/pituitary_tumor/p (130).jpg,Testing/pituitary_tumor/image(21).jpg,3,3,0,0
+2078,3205,Training/pituitary_tumor/p (130).jpg,Testing/pituitary_tumor/image(30).jpg,3,3,2,1
+2079,3200,Training/pituitary_tumor/p (131).jpg,Testing/pituitary_tumor/image(22).jpg,3,3,0,0
+2079,3201,Training/pituitary_tumor/p (131).jpg,Testing/pituitary_tumor/image(23).jpg,3,3,0,0
+2081,3202,Training/pituitary_tumor/p (133).jpg,Testing/pituitary_tumor/image(27).jpg,3,3,4,3
+2081,3203,Training/pituitary_tumor/p (133).jpg,Testing/pituitary_tumor/image(28).jpg,3,3,4,3
+2082,3196,Training/pituitary_tumor/p (134).jpg,Testing/pituitary_tumor/image(19).jpg,3,3,2,1
+2082,3198,Training/pituitary_tumor/p (134).jpg,Testing/pituitary_tumor/image(20).jpg,3,3,2,1
+2082,3199,Training/pituitary_tumor/p (134).jpg,Testing/pituitary_tumor/image(21).jpg,3,3,2,1
+2082,3205,Training/pituitary_tumor/p (134).jpg,Testing/pituitary_tumor/image(30).jpg,3,3,0,0
+2083,3206,Training/pituitary_tumor/p (135).jpg,Testing/pituitary_tumor/image(31).jpg,3,3,0,0
+2083,3253,Training/pituitary_tumor/p (135).jpg,Testing/pituitary_tumor/image(89).jpg,3,3,6,7
+2083,3254,Training/pituitary_tumor/p (135).jpg,Testing/pituitary_tumor/image(90).jpg,3,3,6,7
+2083,3255,Training/pituitary_tumor/p (135).jpg,Testing/pituitary_tumor/image(91).jpg,3,3,6,7
+2085,3208,Training/pituitary_tumor/p (137).jpg,Testing/pituitary_tumor/image(35).jpg,3,3,0,0
+2085,3209,Training/pituitary_tumor/p (137).jpg,Testing/pituitary_tumor/image(36).jpg,3,3,0,0
+2085,3210,Training/pituitary_tumor/p (137).jpg,Testing/pituitary_tumor/image(37).jpg,3,3,0,0
+2086,3241,Training/pituitary_tumor/p (138).jpg,Testing/pituitary_tumor/image(73).jpg,3,3,0,0
+2087,3251,Training/pituitary_tumor/p (139).jpg,Testing/pituitary_tumor/image(87).jpg,3,3,0,4
+2087,3252,Training/pituitary_tumor/p (139).jpg,Testing/pituitary_tumor/image(88).jpg,3,3,0,4
+2089,2200,Training/pituitary_tumor/p (140).jpg,Training/pituitary_tumor/p (240).jpg,3,3,0,0
+2089,2293,Training/pituitary_tumor/p (140).jpg,Training/pituitary_tumor/p (324).jpg,3,3,4,6
+2090,2091,Training/pituitary_tumor/p (141).jpg,Training/pituitary_tumor/p (142).jpg,3,3,4,6
+2090,2092,Training/pituitary_tumor/p (141).jpg,Training/pituitary_tumor/p (143).jpg,3,3,4,8
+2091,2092,Training/pituitary_tumor/p (142).jpg,Training/pituitary_tumor/p (143).jpg,3,3,4,4
+2092,2093,Training/pituitary_tumor/p (143).jpg,Training/pituitary_tumor/p (144).jpg,3,3,4,7
+2095,2096,Training/pituitary_tumor/p (146).jpg,Training/pituitary_tumor/p (147).jpg,3,3,4,6
+2096,2097,Training/pituitary_tumor/p (147).jpg,Training/pituitary_tumor/p (148).jpg,3,3,4,7
+2097,2098,Training/pituitary_tumor/p (148).jpg,Training/pituitary_tumor/p (149).jpg,3,3,4,4
+2097,2100,Training/pituitary_tumor/p (148).jpg,Training/pituitary_tumor/p (150).jpg,3,3,6,6
+2098,2100,Training/pituitary_tumor/p (149).jpg,Training/pituitary_tumor/p (150).jpg,3,3,4,4
+2102,2103,Training/pituitary_tumor/p (152).jpg,Training/pituitary_tumor/p (153).jpg,3,3,6,8
+2102,2107,Training/pituitary_tumor/p (152).jpg,Training/pituitary_tumor/p (157).jpg,3,3,6,8
+2107,2108,Training/pituitary_tumor/p (157).jpg,Training/pituitary_tumor/p (158).jpg,3,3,6,5
+2109,2111,Training/pituitary_tumor/p (159).jpg,Training/pituitary_tumor/p (160).jpg,3,3,4,4
+2114,2115,Training/pituitary_tumor/p (163).jpg,Training/pituitary_tumor/p (164).jpg,3,3,6,8
+2119,2120,Training/pituitary_tumor/p (168).jpg,Training/pituitary_tumor/p (169).jpg,3,3,4,6
+2119,2122,Training/pituitary_tumor/p (168).jpg,Training/pituitary_tumor/p (170).jpg,3,3,4,7
+2120,2122,Training/pituitary_tumor/p (169).jpg,Training/pituitary_tumor/p (170).jpg,3,3,4,5
+2120,2123,Training/pituitary_tumor/p (169).jpg,Training/pituitary_tumor/p (171).jpg,3,3,4,8
+2122,2123,Training/pituitary_tumor/p (170).jpg,Training/pituitary_tumor/p (171).jpg,3,3,4,7
+2125,2126,Training/pituitary_tumor/p (173).jpg,Training/pituitary_tumor/p (174).jpg,3,3,6,7
+2125,2127,Training/pituitary_tumor/p (173).jpg,Training/pituitary_tumor/p (175).jpg,3,3,4,6
+2126,2127,Training/pituitary_tumor/p (174).jpg,Training/pituitary_tumor/p (175).jpg,3,3,4,7
+2127,2128,Training/pituitary_tumor/p (175).jpg,Training/pituitary_tumor/p (176).jpg,3,3,6,5
+2134,2135,Training/pituitary_tumor/p (181).jpg,Training/pituitary_tumor/p (182).jpg,3,3,4,8
+2139,2140,Training/pituitary_tumor/p (186).jpg,Training/pituitary_tumor/p (187).jpg,3,3,6,7
+2141,2142,Training/pituitary_tumor/p (188).jpg,Training/pituitary_tumor/p (189).jpg,3,3,6,8
+2150,2151,Training/pituitary_tumor/p (196).jpg,Training/pituitary_tumor/p (197).jpg,3,3,0,0
+2150,2152,Training/pituitary_tumor/p (196).jpg,Training/pituitary_tumor/p (198).jpg,3,3,2,7
+2151,2152,Training/pituitary_tumor/p (197).jpg,Training/pituitary_tumor/p (198).jpg,3,3,2,7
+2158,2161,Training/pituitary_tumor/p (202).jpg,Training/pituitary_tumor/p (205).jpg,3,3,6,7
+2158,2162,Training/pituitary_tumor/p (202).jpg,Training/pituitary_tumor/p (206).jpg,3,3,4,4
+2159,2161,Training/pituitary_tumor/p (203).jpg,Training/pituitary_tumor/p (205).jpg,3,3,6,4
+2160,2161,Training/pituitary_tumor/p (204).jpg,Training/pituitary_tumor/p (205).jpg,3,3,4,5
+2163,2164,Training/pituitary_tumor/p (207).jpg,Training/pituitary_tumor/p (208).jpg,3,3,2,6
+2163,2168,Training/pituitary_tumor/p (207).jpg,Training/pituitary_tumor/p (211).jpg,3,3,6,8
+2163,2169,Training/pituitary_tumor/p (207).jpg,Training/pituitary_tumor/p (212).jpg,3,3,4,5
+2164,2168,Training/pituitary_tumor/p (208).jpg,Training/pituitary_tumor/p (211).jpg,3,3,6,6
+2164,2169,Training/pituitary_tumor/p (208).jpg,Training/pituitary_tumor/p (212).jpg,3,3,6,7
+2165,2167,Training/pituitary_tumor/p (209).jpg,Training/pituitary_tumor/p (210).jpg,3,3,4,5
+2167,2168,Training/pituitary_tumor/p (210).jpg,Training/pituitary_tumor/p (211).jpg,3,3,2,7
+2167,2169,Training/pituitary_tumor/p (210).jpg,Training/pituitary_tumor/p (212).jpg,3,3,6,8
+2168,2169,Training/pituitary_tumor/p (211).jpg,Training/pituitary_tumor/p (212).jpg,3,3,4,5
+2173,2174,Training/pituitary_tumor/p (216).jpg,Training/pituitary_tumor/p (217).jpg,3,3,6,8
+2174,2175,Training/pituitary_tumor/p (217).jpg,Training/pituitary_tumor/p (218).jpg,3,3,6,4
+2180,2181,Training/pituitary_tumor/p (222).jpg,Training/pituitary_tumor/p (223).jpg,3,3,6,7
+2187,2196,Training/pituitary_tumor/p (229).jpg,Training/pituitary_tumor/p (237).jpg,3,3,6,6
+2190,2191,Training/pituitary_tumor/p (231).jpg,Training/pituitary_tumor/p (232).jpg,3,3,4,3
+2190,2193,Training/pituitary_tumor/p (231).jpg,Training/pituitary_tumor/p (234).jpg,3,3,6,7
+2191,2193,Training/pituitary_tumor/p (232).jpg,Training/pituitary_tumor/p (234).jpg,3,3,4,6
+2192,2193,Training/pituitary_tumor/p (233).jpg,Training/pituitary_tumor/p (234).jpg,3,3,6,5
+2193,2195,Training/pituitary_tumor/p (234).jpg,Training/pituitary_tumor/p (236).jpg,3,3,6,5
+2194,2195,Training/pituitary_tumor/p (235).jpg,Training/pituitary_tumor/p (236).jpg,3,3,4,4
+2195,2196,Training/pituitary_tumor/p (236).jpg,Training/pituitary_tumor/p (237).jpg,3,3,6,4
+2200,2293,Training/pituitary_tumor/p (240).jpg,Training/pituitary_tumor/p (324).jpg,3,3,4,6
+2201,2202,Training/pituitary_tumor/p (241).jpg,Training/pituitary_tumor/p (242).jpg,3,3,4,0
+2201,2203,Training/pituitary_tumor/p (241).jpg,Training/pituitary_tumor/p (243).jpg,3,3,4,0
+2202,2203,Training/pituitary_tumor/p (242).jpg,Training/pituitary_tumor/p (243).jpg,3,3,0,0
+2212,2213,Training/pituitary_tumor/p (251).jpg,Training/pituitary_tumor/p (252).jpg,3,3,0,0
+2217,2218,Training/pituitary_tumor/p (256).jpg,Training/pituitary_tumor/p (257).jpg,3,3,4,3
+2217,2222,Training/pituitary_tumor/p (256).jpg,Training/pituitary_tumor/p (260).jpg,3,3,4,8
+2218,2219,Training/pituitary_tumor/p (257).jpg,Training/pituitary_tumor/p (258).jpg,3,3,4,3
+2218,2222,Training/pituitary_tumor/p (257).jpg,Training/pituitary_tumor/p (260).jpg,3,3,4,7
+2218,2223,Training/pituitary_tumor/p (257).jpg,Training/pituitary_tumor/p (261).jpg,3,3,4,8
+2222,2223,Training/pituitary_tumor/p (260).jpg,Training/pituitary_tumor/p (261).jpg,3,3,2,7
+2224,2225,Training/pituitary_tumor/p (262).jpg,Training/pituitary_tumor/p (263).jpg,3,3,6,8
+2228,2229,Training/pituitary_tumor/p (266).jpg,Training/pituitary_tumor/p (267).jpg,3,3,4,5
+2229,2231,Training/pituitary_tumor/p (267).jpg,Training/pituitary_tumor/p (269).jpg,3,3,6,6
+2230,2231,Training/pituitary_tumor/p (268).jpg,Training/pituitary_tumor/p (269).jpg,3,3,6,7
+2232,2243,Training/pituitary_tumor/p (27).jpg,Training/pituitary_tumor/p (28).jpg,3,3,2,6
+2233,2236,Training/pituitary_tumor/p (270).jpg,Training/pituitary_tumor/p (273).jpg,3,3,4,6
+2233,2237,Training/pituitary_tumor/p (270).jpg,Training/pituitary_tumor/p (274).jpg,3,3,4,3
+2233,2238,Training/pituitary_tumor/p (270).jpg,Training/pituitary_tumor/p (275).jpg,3,3,4,8
+2234,2237,Training/pituitary_tumor/p (271).jpg,Training/pituitary_tumor/p (274).jpg,3,3,2,8
+2235,2237,Training/pituitary_tumor/p (272).jpg,Training/pituitary_tumor/p (274).jpg,3,3,4,6
+2236,2237,Training/pituitary_tumor/p (273).jpg,Training/pituitary_tumor/p (274).jpg,3,3,4,7
+2237,2238,Training/pituitary_tumor/p (274).jpg,Training/pituitary_tumor/p (275).jpg,3,3,4,5
+2245,2246,Training/pituitary_tumor/p (281).jpg,Training/pituitary_tumor/p (282).jpg,3,3,6,8
+2250,2251,Training/pituitary_tumor/p (286).jpg,Training/pituitary_tumor/p (287).jpg,3,3,2,8
+2250,2252,Training/pituitary_tumor/p (286).jpg,Training/pituitary_tumor/p (288).jpg,3,3,2,7
+2250,2253,Training/pituitary_tumor/p (286).jpg,Training/pituitary_tumor/p (289).jpg,3,3,4,3
+2251,2252,Training/pituitary_tumor/p (287).jpg,Training/pituitary_tumor/p (288).jpg,3,3,2,7
+2252,2253,Training/pituitary_tumor/p (288).jpg,Training/pituitary_tumor/p (289).jpg,3,3,2,4
+2254,2266,Training/pituitary_tumor/p (29).jpg,Training/pituitary_tumor/p (30).jpg,3,3,2,2
+2260,2261,Training/pituitary_tumor/p (295).jpg,Training/pituitary_tumor/p (296).jpg,3,3,6,8
+2261,2262,Training/pituitary_tumor/p (296).jpg,Training/pituitary_tumor/p (297).jpg,3,3,6,8
+2261,2263,Training/pituitary_tumor/p (296).jpg,Training/pituitary_tumor/p (298).jpg,3,3,6,7
+2262,2263,Training/pituitary_tumor/p (297).jpg,Training/pituitary_tumor/p (298).jpg,3,3,2,7
+2263,2264,Training/pituitary_tumor/p (298).jpg,Training/pituitary_tumor/p (299).jpg,3,3,6,6
+2265,2376,Training/pituitary_tumor/p (3).jpg,Training/pituitary_tumor/p (4).jpg,3,3,4,6
+2268,2269,Training/pituitary_tumor/p (301).jpg,Training/pituitary_tumor/p (302).jpg,3,3,6,7
+2268,2270,Training/pituitary_tumor/p (301).jpg,Training/pituitary_tumor/p (303).jpg,3,3,6,7
+2268,2274,Training/pituitary_tumor/p (301).jpg,Training/pituitary_tumor/p (307).jpg,3,3,4,7
+2269,2270,Training/pituitary_tumor/p (302).jpg,Training/pituitary_tumor/p (303).jpg,3,3,0,0
+2269,2273,Training/pituitary_tumor/p (302).jpg,Training/pituitary_tumor/p (306).jpg,3,3,6,4
+2270,2273,Training/pituitary_tumor/p (303).jpg,Training/pituitary_tumor/p (306).jpg,3,3,6,4
+2271,2273,Training/pituitary_tumor/p (304).jpg,Training/pituitary_tumor/p (306).jpg,3,3,6,5
+2272,2273,Training/pituitary_tumor/p (305).jpg,Training/pituitary_tumor/p (306).jpg,3,3,4,5
+2273,2274,Training/pituitary_tumor/p (306).jpg,Training/pituitary_tumor/p (307).jpg,3,3,6,2
+2277,2288,Training/pituitary_tumor/p (31).jpg,Training/pituitary_tumor/p (32).jpg,3,3,6,6
+2277,2595,Training/pituitary_tumor/p (31).jpg,Training/pituitary_tumor/p (597).jpg,3,3,6,8
+2281,2282,Training/pituitary_tumor/p (313).jpg,Training/pituitary_tumor/p (314).jpg,3,3,6,6
+2287,2289,Training/pituitary_tumor/p (319).jpg,Training/pituitary_tumor/p (320).jpg,3,3,4,7
+2288,2595,Training/pituitary_tumor/p (32).jpg,Training/pituitary_tumor/p (597).jpg,3,3,4,6
+2295,2378,Training/pituitary_tumor/p (326).jpg,Training/pituitary_tumor/p (400).jpg,3,3,6,2
+2296,2297,Training/pituitary_tumor/p (327).jpg,Training/pituitary_tumor/p (328).jpg,3,3,6,5
+2296,2869,Training/pituitary_tumor/p (327).jpg,Training/pituitary_tumor/p (99).jpg,3,3,6,6
+2298,2300,Training/pituitary_tumor/p (329).jpg,Training/pituitary_tumor/p (330).jpg,3,3,6,1
+2299,2310,Training/pituitary_tumor/p (33).jpg,Training/pituitary_tumor/p (34).jpg,3,3,2,3
+2299,2321,Training/pituitary_tumor/p (33).jpg,Training/pituitary_tumor/p (35).jpg,3,3,4,5
+2299,2332,Training/pituitary_tumor/p (33).jpg,Training/pituitary_tumor/p (36).jpg,3,3,6,4
+2305,2306,Training/pituitary_tumor/p (335).jpg,Training/pituitary_tumor/p (336).jpg,3,3,4,3
+2308,2309,Training/pituitary_tumor/p (338).jpg,Training/pituitary_tumor/p (339).jpg,3,3,4,1
+2310,2321,Training/pituitary_tumor/p (34).jpg,Training/pituitary_tumor/p (35).jpg,3,3,2,2
+2310,2332,Training/pituitary_tumor/p (34).jpg,Training/pituitary_tumor/p (36).jpg,3,3,6,1
+2311,2312,Training/pituitary_tumor/p (340).jpg,Training/pituitary_tumor/p (341).jpg,3,3,4,5
+2312,2313,Training/pituitary_tumor/p (341).jpg,Training/pituitary_tumor/p (342).jpg,3,3,6,3
+2318,2319,Training/pituitary_tumor/p (347).jpg,Training/pituitary_tumor/p (348).jpg,3,3,4,0
+2318,2320,Training/pituitary_tumor/p (347).jpg,Training/pituitary_tumor/p (349).jpg,3,3,6,3
+2319,2320,Training/pituitary_tumor/p (348).jpg,Training/pituitary_tumor/p (349).jpg,3,3,4,3
+2321,2332,Training/pituitary_tumor/p (35).jpg,Training/pituitary_tumor/p (36).jpg,3,3,4,1
+2325,2326,Training/pituitary_tumor/p (353).jpg,Training/pituitary_tumor/p (354).jpg,3,3,6,3
+2327,2328,Training/pituitary_tumor/p (355).jpg,Training/pituitary_tumor/p (356).jpg,3,3,6,5
+2329,2330,Training/pituitary_tumor/p (357).jpg,Training/pituitary_tumor/p (358).jpg,3,3,4,5
+2335,2336,Training/pituitary_tumor/p (362).jpg,Training/pituitary_tumor/p (363).jpg,3,3,2,6
+2340,2341,Training/pituitary_tumor/p (367).jpg,Training/pituitary_tumor/p (368).jpg,3,3,6,4
+2342,2344,Training/pituitary_tumor/p (369).jpg,Training/pituitary_tumor/p (370).jpg,3,3,4,1
+2345,2346,Training/pituitary_tumor/p (371).jpg,Training/pituitary_tumor/p (372).jpg,3,3,6,3
+2346,2347,Training/pituitary_tumor/p (372).jpg,Training/pituitary_tumor/p (373).jpg,3,3,6,5
+2348,2349,Training/pituitary_tumor/p (374).jpg,Training/pituitary_tumor/p (375).jpg,3,3,4,5
+2349,2350,Training/pituitary_tumor/p (375).jpg,Training/pituitary_tumor/p (376).jpg,3,3,6,2
+2350,2351,Training/pituitary_tumor/p (376).jpg,Training/pituitary_tumor/p (377).jpg,3,3,2,1
+2350,2352,Training/pituitary_tumor/p (376).jpg,Training/pituitary_tumor/p (378).jpg,3,3,6,4
+2351,2352,Training/pituitary_tumor/p (377).jpg,Training/pituitary_tumor/p (378).jpg,3,3,4,3
+2353,2355,Training/pituitary_tumor/p (379).jpg,Training/pituitary_tumor/p (380).jpg,3,3,4,3
+2355,2461,Training/pituitary_tumor/p (380).jpg,Training/pituitary_tumor/p (476).jpg,3,3,6,6
+2356,2357,Training/pituitary_tumor/p (381).jpg,Training/pituitary_tumor/p (382).jpg,3,3,6,2
+2356,2358,Training/pituitary_tumor/p (381).jpg,Training/pituitary_tumor/p (383).jpg,3,3,4,8
+2357,2358,Training/pituitary_tumor/p (382).jpg,Training/pituitary_tumor/p (383).jpg,3,3,4,6
+2358,2359,Training/pituitary_tumor/p (383).jpg,Training/pituitary_tumor/p (384).jpg,3,3,4,6
+2358,2360,Training/pituitary_tumor/p (383).jpg,Training/pituitary_tumor/p (385).jpg,3,3,6,7
+2359,2360,Training/pituitary_tumor/p (384).jpg,Training/pituitary_tumor/p (385).jpg,3,3,4,5
+2363,2364,Training/pituitary_tumor/p (388).jpg,Training/pituitary_tumor/p (389).jpg,3,3,0,0
+2367,2368,Training/pituitary_tumor/p (391).jpg,Training/pituitary_tumor/p (392).jpg,3,3,6,5
+2367,2369,Training/pituitary_tumor/p (391).jpg,Training/pituitary_tumor/p (393).jpg,3,3,6,7
+2368,2369,Training/pituitary_tumor/p (392).jpg,Training/pituitary_tumor/p (393).jpg,3,3,4,2
+2368,2370,Training/pituitary_tumor/p (392).jpg,Training/pituitary_tumor/p (394).jpg,3,3,4,7
+2369,2370,Training/pituitary_tumor/p (393).jpg,Training/pituitary_tumor/p (394).jpg,3,3,4,5
+2370,2371,Training/pituitary_tumor/p (394).jpg,Training/pituitary_tumor/p (395).jpg,3,3,6,8
+2375,2378,Training/pituitary_tumor/p (399).jpg,Training/pituitary_tumor/p (400).jpg,3,3,4,6
+2380,2381,Training/pituitary_tumor/p (402).jpg,Training/pituitary_tumor/p (403).jpg,3,3,6,6
+2380,2721,Training/pituitary_tumor/p (402).jpg,Training/pituitary_tumor/p (71).jpg,3,3,6,8
+2380,2732,Training/pituitary_tumor/p (402).jpg,Training/pituitary_tumor/p (72).jpg,3,3,6,4
+2380,2743,Training/pituitary_tumor/p (402).jpg,Training/pituitary_tumor/p (73).jpg,3,3,6,6
+2380,2765,Training/pituitary_tumor/p (402).jpg,Training/pituitary_tumor/p (75).jpg,3,3,6,2
+2383,2384,Training/pituitary_tumor/p (405).jpg,Training/pituitary_tumor/p (406).jpg,3,3,6,8
+2385,2386,Training/pituitary_tumor/p (407).jpg,Training/pituitary_tumor/p (408).jpg,3,3,0,0
+2387,2393,Training/pituitary_tumor/p (409).jpg,Training/pituitary_tumor/p (414).jpg,3,3,2,3
+2389,2390,Training/pituitary_tumor/p (410).jpg,Training/pituitary_tumor/p (411).jpg,3,3,6,7
+2390,2391,Training/pituitary_tumor/p (411).jpg,Training/pituitary_tumor/p (412).jpg,3,3,6,6
+2392,2393,Training/pituitary_tumor/p (413).jpg,Training/pituitary_tumor/p (414).jpg,3,3,4,8
+2399,2455,Training/pituitary_tumor/p (42).jpg,Training/pituitary_tumor/p (470).jpg,3,3,4,3
+2400,2401,Training/pituitary_tumor/p (420).jpg,Training/pituitary_tumor/p (421).jpg,3,3,4,8
+2400,2403,Training/pituitary_tumor/p (420).jpg,Training/pituitary_tumor/p (423).jpg,3,3,2,7
+2402,2403,Training/pituitary_tumor/p (422).jpg,Training/pituitary_tumor/p (423).jpg,3,3,4,4
+2404,2408,Training/pituitary_tumor/p (424).jpg,Training/pituitary_tumor/p (428).jpg,3,3,6,8
+2405,2408,Training/pituitary_tumor/p (425).jpg,Training/pituitary_tumor/p (428).jpg,3,3,6,8
+2410,2421,Training/pituitary_tumor/p (43).jpg,Training/pituitary_tumor/p (44).jpg,3,3,6,5
+2410,2453,Training/pituitary_tumor/p (43).jpg,Training/pituitary_tumor/p (469).jpg,3,3,4,5
+2414,2415,Training/pituitary_tumor/p (433).jpg,Training/pituitary_tumor/p (434).jpg,3,3,4,5
+2419,2420,Training/pituitary_tumor/p (438).jpg,Training/pituitary_tumor/p (439).jpg,3,3,6,8
+2420,2422,Training/pituitary_tumor/p (439).jpg,Training/pituitary_tumor/p (440).jpg,3,3,2,8
+2423,2424,Training/pituitary_tumor/p (441).jpg,Training/pituitary_tumor/p (442).jpg,3,3,6,6
+2424,2425,Training/pituitary_tumor/p (442).jpg,Training/pituitary_tumor/p (443).jpg,3,3,4,4
+2426,2427,Training/pituitary_tumor/p (444).jpg,Training/pituitary_tumor/p (445).jpg,3,3,6,7
+2426,2428,Training/pituitary_tumor/p (444).jpg,Training/pituitary_tumor/p (446).jpg,3,3,6,8
+2428,2429,Training/pituitary_tumor/p (446).jpg,Training/pituitary_tumor/p (447).jpg,3,3,4,5
+2439,2440,Training/pituitary_tumor/p (456).jpg,Training/pituitary_tumor/p (457).jpg,3,3,4,7
+2439,2442,Training/pituitary_tumor/p (456).jpg,Training/pituitary_tumor/p (459).jpg,3,3,4,8
+2440,2441,Training/pituitary_tumor/p (457).jpg,Training/pituitary_tumor/p (458).jpg,3,3,6,8
+2443,2454,Training/pituitary_tumor/p (46).jpg,Training/pituitary_tumor/p (47).jpg,3,3,6,4
+2444,2445,Training/pituitary_tumor/p (460).jpg,Training/pituitary_tumor/p (461).jpg,3,3,6,8
+2444,2447,Training/pituitary_tumor/p (460).jpg,Training/pituitary_tumor/p (463).jpg,3,3,6,8
+2444,2448,Training/pituitary_tumor/p (460).jpg,Training/pituitary_tumor/p (464).jpg,3,3,4,7
+2445,2447,Training/pituitary_tumor/p (461).jpg,Training/pituitary_tumor/p (463).jpg,3,3,0,4
+2445,2448,Training/pituitary_tumor/p (461).jpg,Training/pituitary_tumor/p (464).jpg,3,3,4,7
+2447,2448,Training/pituitary_tumor/p (463).jpg,Training/pituitary_tumor/p (464).jpg,3,3,4,7
+2453,2533,Training/pituitary_tumor/p (469).jpg,Training/pituitary_tumor/p (540).jpg,3,3,6,8
+2456,2457,Training/pituitary_tumor/p (471).jpg,Training/pituitary_tumor/p (472).jpg,3,3,6,5
+2457,2458,Training/pituitary_tumor/p (472).jpg,Training/pituitary_tumor/p (473).jpg,3,3,4,6
+2466,2467,Training/pituitary_tumor/p (480).jpg,Training/pituitary_tumor/p (481).jpg,3,3,6,7
+2471,2472,Training/pituitary_tumor/p (485).jpg,Training/pituitary_tumor/p (486).jpg,3,3,6,5
+2472,2473,Training/pituitary_tumor/p (486).jpg,Training/pituitary_tumor/p (487).jpg,3,3,6,4
+2476,2488,Training/pituitary_tumor/p (49).jpg,Training/pituitary_tumor/p (50).jpg,3,3,4,5
+2476,2499,Training/pituitary_tumor/p (49).jpg,Training/pituitary_tumor/p (51).jpg,3,3,4,5
+2480,2481,Training/pituitary_tumor/p (493).jpg,Training/pituitary_tumor/p (494).jpg,3,3,4,7
+2480,2482,Training/pituitary_tumor/p (493).jpg,Training/pituitary_tumor/p (495).jpg,3,3,6,6
+2480,2483,Training/pituitary_tumor/p (493).jpg,Training/pituitary_tumor/p (496).jpg,3,3,6,8
+2481,2482,Training/pituitary_tumor/p (494).jpg,Training/pituitary_tumor/p (495).jpg,3,3,2,3
+2481,2483,Training/pituitary_tumor/p (494).jpg,Training/pituitary_tumor/p (496).jpg,3,3,4,3
+2482,2483,Training/pituitary_tumor/p (495).jpg,Training/pituitary_tumor/p (496).jpg,3,3,4,4
+2488,2499,Training/pituitary_tumor/p (50).jpg,Training/pituitary_tumor/p (51).jpg,3,3,4,4
+2493,2494,Training/pituitary_tumor/p (504).jpg,Training/pituitary_tumor/p (505).jpg,3,3,4,6
+2494,2495,Training/pituitary_tumor/p (505).jpg,Training/pituitary_tumor/p (506).jpg,3,3,6,6
+2505,2506,Training/pituitary_tumor/p (515).jpg,Training/pituitary_tumor/p (516).jpg,3,3,4,7
+2506,2507,Training/pituitary_tumor/p (516).jpg,Training/pituitary_tumor/p (517).jpg,3,3,4,5
+2508,2509,Training/pituitary_tumor/p (518).jpg,Training/pituitary_tumor/p (519).jpg,3,3,2,3
+2512,2513,Training/pituitary_tumor/p (521).jpg,Training/pituitary_tumor/p (522).jpg,3,3,6,4
+2513,2514,Training/pituitary_tumor/p (522).jpg,Training/pituitary_tumor/p (523).jpg,3,3,4,3
+2514,2515,Training/pituitary_tumor/p (523).jpg,Training/pituitary_tumor/p (524).jpg,3,3,4,3
+2517,2518,Training/pituitary_tumor/p (526).jpg,Training/pituitary_tumor/p (527).jpg,3,3,6,1
+2518,2519,Training/pituitary_tumor/p (527).jpg,Training/pituitary_tumor/p (528).jpg,3,3,6,4
+2519,2520,Training/pituitary_tumor/p (528).jpg,Training/pituitary_tumor/p (529).jpg,3,3,6,3
+2521,2532,Training/pituitary_tumor/p (53).jpg,Training/pituitary_tumor/p (54).jpg,3,3,2,1
+2521,2543,Training/pituitary_tumor/p (53).jpg,Training/pituitary_tumor/p (55).jpg,3,3,2,5
+2524,2525,Training/pituitary_tumor/p (532).jpg,Training/pituitary_tumor/p (533).jpg,3,3,6,3
+2527,2528,Training/pituitary_tumor/p (535).jpg,Training/pituitary_tumor/p (536).jpg,3,3,6,4
+2528,2529,Training/pituitary_tumor/p (536).jpg,Training/pituitary_tumor/p (537).jpg,3,3,6,1
+2532,2543,Training/pituitary_tumor/p (54).jpg,Training/pituitary_tumor/p (55).jpg,3,3,4,4
+2534,2535,Training/pituitary_tumor/p (541).jpg,Training/pituitary_tumor/p (542).jpg,3,3,6,8
+2542,2544,Training/pituitary_tumor/p (549).jpg,Training/pituitary_tumor/p (550).jpg,3,3,6,7
+2544,2545,Training/pituitary_tumor/p (550).jpg,Training/pituitary_tumor/p (551).jpg,3,3,6,6
+2548,2641,Training/pituitary_tumor/p (554).jpg,Training/pituitary_tumor/p (638).jpg,3,3,6,2
+2550,2551,Training/pituitary_tumor/p (556).jpg,Training/pituitary_tumor/p (557).jpg,3,3,4,8
+2551,2552,Training/pituitary_tumor/p (557).jpg,Training/pituitary_tumor/p (558).jpg,3,3,6,3
+2552,2553,Training/pituitary_tumor/p (558).jpg,Training/pituitary_tumor/p (559).jpg,3,3,4,1
+2556,2557,Training/pituitary_tumor/p (561).jpg,Training/pituitary_tumor/p (562).jpg,3,3,6,6
+2559,3242,Training/pituitary_tumor/p (564).jpg,Testing/pituitary_tumor/image(76).jpg,3,3,0,0
+2559,3243,Training/pituitary_tumor/p (564).jpg,Testing/pituitary_tumor/image(77).jpg,3,3,0,0
+2559,3244,Training/pituitary_tumor/p (564).jpg,Testing/pituitary_tumor/image(78).jpg,3,3,0,0
+2560,2561,Training/pituitary_tumor/p (565).jpg,Training/pituitary_tumor/p (566).jpg,3,3,0,0
+2560,2562,Training/pituitary_tumor/p (565).jpg,Training/pituitary_tumor/p (567).jpg,3,3,0,0
+2560,2563,Training/pituitary_tumor/p (565).jpg,Training/pituitary_tumor/p (568).jpg,3,3,0,0
+2561,2562,Training/pituitary_tumor/p (566).jpg,Training/pituitary_tumor/p (567).jpg,3,3,0,0
+2561,2563,Training/pituitary_tumor/p (566).jpg,Training/pituitary_tumor/p (568).jpg,3,3,0,0
+2562,2563,Training/pituitary_tumor/p (567).jpg,Training/pituitary_tumor/p (568).jpg,3,3,0,0
+2564,2566,Training/pituitary_tumor/p (569).jpg,Training/pituitary_tumor/p (570).jpg,3,3,6,6
+2564,3247,Training/pituitary_tumor/p (569).jpg,Testing/pituitary_tumor/image(81).jpg,3,3,6,2
+2564,3248,Training/pituitary_tumor/p (569).jpg,Testing/pituitary_tumor/image(82).jpg,3,3,6,2
+2564,3249,Training/pituitary_tumor/p (569).jpg,Testing/pituitary_tumor/image(85).jpg,3,3,6,6
+2564,3250,Training/pituitary_tumor/p (569).jpg,Testing/pituitary_tumor/image(86).jpg,3,3,6,6
+2564,3263,Training/pituitary_tumor/p (569).jpg,Testing/pituitary_tumor/image.jpg,3,3,6,6
+2566,3249,Training/pituitary_tumor/p (570).jpg,Testing/pituitary_tumor/image(85).jpg,3,3,0,0
+2566,3250,Training/pituitary_tumor/p (570).jpg,Testing/pituitary_tumor/image(86).jpg,3,3,0,0
+2566,3263,Training/pituitary_tumor/p (570).jpg,Testing/pituitary_tumor/image.jpg,3,3,0,0
+2568,2793,Training/pituitary_tumor/p (572).jpg,Training/pituitary_tumor/p (775).jpg,3,3,6,7
+2569,2571,Training/pituitary_tumor/p (573).jpg,Training/pituitary_tumor/p (575).jpg,3,3,6,4
+2569,2572,Training/pituitary_tumor/p (573).jpg,Training/pituitary_tumor/p (576).jpg,3,3,4,7
+2569,2573,Training/pituitary_tumor/p (573).jpg,Training/pituitary_tumor/p (577).jpg,3,3,6,7
+2570,2571,Training/pituitary_tumor/p (574).jpg,Training/pituitary_tumor/p (575).jpg,3,3,4,6
+2570,2572,Training/pituitary_tumor/p (574).jpg,Training/pituitary_tumor/p (576).jpg,3,3,6,3
+2571,2573,Training/pituitary_tumor/p (575).jpg,Training/pituitary_tumor/p (577).jpg,3,3,4,7
+2574,2575,Training/pituitary_tumor/p (578).jpg,Training/pituitary_tumor/p (579).jpg,3,3,0,0
+2574,2577,Training/pituitary_tumor/p (578).jpg,Training/pituitary_tumor/p (580).jpg,3,3,0,0
+2575,2577,Training/pituitary_tumor/p (579).jpg,Training/pituitary_tumor/p (580).jpg,3,3,0,0
+2581,2584,Training/pituitary_tumor/p (584).jpg,Training/pituitary_tumor/p (587).jpg,3,3,2,4
+2583,2584,Training/pituitary_tumor/p (586).jpg,Training/pituitary_tumor/p (587).jpg,3,3,2,5
+2586,2588,Training/pituitary_tumor/p (589).jpg,Training/pituitary_tumor/p (590).jpg,3,3,2,6
+2586,2589,Training/pituitary_tumor/p (589).jpg,Training/pituitary_tumor/p (591).jpg,3,3,4,8
+2588,2589,Training/pituitary_tumor/p (590).jpg,Training/pituitary_tumor/p (591).jpg,3,3,6,6
+2590,2591,Training/pituitary_tumor/p (592).jpg,Training/pituitary_tumor/p (593).jpg,3,3,4,7
+2590,2592,Training/pituitary_tumor/p (592).jpg,Training/pituitary_tumor/p (594).jpg,3,3,4,5
+2591,2592,Training/pituitary_tumor/p (593).jpg,Training/pituitary_tumor/p (594).jpg,3,3,4,6
+2598,2709,Training/pituitary_tumor/p (6).jpg,Training/pituitary_tumor/p (7).jpg,3,3,6,8
+2600,2601,Training/pituitary_tumor/p (600).jpg,Training/pituitary_tumor/p (601).jpg,3,3,6,2
+2601,2602,Training/pituitary_tumor/p (601).jpg,Training/pituitary_tumor/p (602).jpg,3,3,6,1
+2603,2604,Training/pituitary_tumor/p (603).jpg,Training/pituitary_tumor/p (604).jpg,3,3,4,4
+2608,2609,Training/pituitary_tumor/p (608).jpg,Training/pituitary_tumor/p (609).jpg,3,3,6,1
+2608,2612,Training/pituitary_tumor/p (608).jpg,Training/pituitary_tumor/p (611).jpg,3,3,6,3
+2608,2613,Training/pituitary_tumor/p (608).jpg,Training/pituitary_tumor/p (612).jpg,3,3,6,4
+2611,2612,Training/pituitary_tumor/p (610).jpg,Training/pituitary_tumor/p (611).jpg,3,3,2,2
+2611,2613,Training/pituitary_tumor/p (610).jpg,Training/pituitary_tumor/p (612).jpg,3,3,6,5
+2612,2613,Training/pituitary_tumor/p (611).jpg,Training/pituitary_tumor/p (612).jpg,3,3,4,3
+2613,2614,Training/pituitary_tumor/p (612).jpg,Training/pituitary_tumor/p (613).jpg,3,3,2,6
+2615,2616,Training/pituitary_tumor/p (614).jpg,Training/pituitary_tumor/p (615).jpg,3,3,4,5
+2615,2617,Training/pituitary_tumor/p (614).jpg,Training/pituitary_tumor/p (616).jpg,3,3,4,7
+2616,2617,Training/pituitary_tumor/p (615).jpg,Training/pituitary_tumor/p (616).jpg,3,3,0,2
+2618,2619,Training/pituitary_tumor/p (617).jpg,Training/pituitary_tumor/p (618).jpg,3,3,6,6
+2620,2622,Training/pituitary_tumor/p (619).jpg,Training/pituitary_tumor/p (620).jpg,3,3,4,5
+2621,2632,Training/pituitary_tumor/p (62).jpg,Training/pituitary_tumor/p (63).jpg,3,3,4,4
+2623,2624,Training/pituitary_tumor/p (621).jpg,Training/pituitary_tumor/p (622).jpg,3,3,6,0
+2627,2628,Training/pituitary_tumor/p (625).jpg,Training/pituitary_tumor/p (626).jpg,3,3,6,6
+2628,2629,Training/pituitary_tumor/p (626).jpg,Training/pituitary_tumor/p (627).jpg,3,3,6,6
+2637,2638,Training/pituitary_tumor/p (634).jpg,Training/pituitary_tumor/p (635).jpg,3,3,4,3
+2642,2644,Training/pituitary_tumor/p (639).jpg,Training/pituitary_tumor/p (640).jpg,3,3,6,3
+2643,2654,Training/pituitary_tumor/p (64).jpg,Training/pituitary_tumor/p (65).jpg,3,3,4,7
+2645,2646,Training/pituitary_tumor/p (641).jpg,Training/pituitary_tumor/p (642).jpg,3,3,2,5
+2647,2648,Training/pituitary_tumor/p (643).jpg,Training/pituitary_tumor/p (644).jpg,3,3,6,7
+2648,2649,Training/pituitary_tumor/p (644).jpg,Training/pituitary_tumor/p (645).jpg,3,3,4,4
+2649,2650,Training/pituitary_tumor/p (645).jpg,Training/pituitary_tumor/p (646).jpg,3,3,6,5
+2656,2657,Training/pituitary_tumor/p (651).jpg,Training/pituitary_tumor/p (652).jpg,3,3,6,5
+2659,2660,Training/pituitary_tumor/p (654).jpg,Training/pituitary_tumor/p (655).jpg,3,3,6,5
+2666,2667,Training/pituitary_tumor/p (660).jpg,Training/pituitary_tumor/p (661).jpg,3,3,6,5
+2674,2785,Training/pituitary_tumor/p (668).jpg,Training/pituitary_tumor/p (768).jpg,3,3,4,3
+2675,2677,Training/pituitary_tumor/p (669).jpg,Training/pituitary_tumor/p (670).jpg,3,3,2,2
+2678,2679,Training/pituitary_tumor/p (671).jpg,Training/pituitary_tumor/p (672).jpg,3,3,6,4
+2679,2680,Training/pituitary_tumor/p (672).jpg,Training/pituitary_tumor/p (673).jpg,3,3,6,5
+2682,2683,Training/pituitary_tumor/p (675).jpg,Training/pituitary_tumor/p (676).jpg,3,3,4,4
+2688,2689,Training/pituitary_tumor/p (680).jpg,Training/pituitary_tumor/p (681).jpg,3,3,6,2
+2690,2691,Training/pituitary_tumor/p (682).jpg,Training/pituitary_tumor/p (683).jpg,3,3,6,7
+2692,2694,Training/pituitary_tumor/p (684).jpg,Training/pituitary_tumor/p (686).jpg,3,3,6,5
+2694,2695,Training/pituitary_tumor/p (686).jpg,Training/pituitary_tumor/p (687).jpg,3,3,4,7
+2694,2696,Training/pituitary_tumor/p (686).jpg,Training/pituitary_tumor/p (688).jpg,3,3,6,6
+2695,2696,Training/pituitary_tumor/p (687).jpg,Training/pituitary_tumor/p (688).jpg,3,3,4,3
+2695,2697,Training/pituitary_tumor/p (687).jpg,Training/pituitary_tumor/p (689).jpg,3,3,6,8
+2696,2697,Training/pituitary_tumor/p (688).jpg,Training/pituitary_tumor/p (689).jpg,3,3,6,7
+2701,2702,Training/pituitary_tumor/p (692).jpg,Training/pituitary_tumor/p (693).jpg,3,3,6,3
+2704,2705,Training/pituitary_tumor/p (695).jpg,Training/pituitary_tumor/p (696).jpg,3,3,2,5
+2705,2706,Training/pituitary_tumor/p (696).jpg,Training/pituitary_tumor/p (697).jpg,3,3,6,6
+2711,2712,Training/pituitary_tumor/p (700).jpg,Training/pituitary_tumor/p (701).jpg,3,3,6,4
+2713,2714,Training/pituitary_tumor/p (702).jpg,Training/pituitary_tumor/p (703).jpg,3,3,4,2
+2713,2715,Training/pituitary_tumor/p (702).jpg,Training/pituitary_tumor/p (704).jpg,3,3,6,4
+2713,2716,Training/pituitary_tumor/p (702).jpg,Training/pituitary_tumor/p (705).jpg,3,3,6,3
+2714,2715,Training/pituitary_tumor/p (703).jpg,Training/pituitary_tumor/p (704).jpg,3,3,4,2
+2714,2716,Training/pituitary_tumor/p (703).jpg,Training/pituitary_tumor/p (705).jpg,3,3,6,1
+2715,2716,Training/pituitary_tumor/p (704).jpg,Training/pituitary_tumor/p (705).jpg,3,3,6,1
+2716,2717,Training/pituitary_tumor/p (705).jpg,Training/pituitary_tumor/p (706).jpg,3,3,4,1
+2716,2718,Training/pituitary_tumor/p (705).jpg,Training/pituitary_tumor/p (707).jpg,3,3,6,8
+2717,2718,Training/pituitary_tumor/p (706).jpg,Training/pituitary_tumor/p (707).jpg,3,3,4,7
+2718,2719,Training/pituitary_tumor/p (707).jpg,Training/pituitary_tumor/p (708).jpg,3,3,4,3
+2720,2722,Training/pituitary_tumor/p (709).jpg,Training/pituitary_tumor/p (710).jpg,3,3,4,2
+2720,2723,Training/pituitary_tumor/p (709).jpg,Training/pituitary_tumor/p (711).jpg,3,3,4,8
+2722,2723,Training/pituitary_tumor/p (710).jpg,Training/pituitary_tumor/p (711).jpg,3,3,4,8
+2724,2725,Training/pituitary_tumor/p (712).jpg,Training/pituitary_tumor/p (713).jpg,3,3,6,6
+2727,2728,Training/pituitary_tumor/p (715).jpg,Training/pituitary_tumor/p (716).jpg,3,3,6,3
+2728,2729,Training/pituitary_tumor/p (716).jpg,Training/pituitary_tumor/p (717).jpg,3,3,6,4
+2731,2733,Training/pituitary_tumor/p (719).jpg,Training/pituitary_tumor/p (720).jpg,3,3,2,3
+2742,2744,Training/pituitary_tumor/p (729).jpg,Training/pituitary_tumor/p (730).jpg,3,3,4,4
+2744,2745,Training/pituitary_tumor/p (730).jpg,Training/pituitary_tumor/p (731).jpg,3,3,6,6
+2751,2752,Training/pituitary_tumor/p (737).jpg,Training/pituitary_tumor/p (738).jpg,3,3,0,0
+2756,2757,Training/pituitary_tumor/p (741).jpg,Training/pituitary_tumor/p (742).jpg,3,3,0,0
+2762,2763,Training/pituitary_tumor/p (747).jpg,Training/pituitary_tumor/p (748).jpg,3,3,6,8
+2767,2768,Training/pituitary_tumor/p (751).jpg,Training/pituitary_tumor/p (752).jpg,3,3,0,0
+2773,2774,Training/pituitary_tumor/p (757).jpg,Training/pituitary_tumor/p (758).jpg,3,3,6,5
+2774,2775,Training/pituitary_tumor/p (758).jpg,Training/pituitary_tumor/p (759).jpg,3,3,4,7
+2778,2779,Training/pituitary_tumor/p (761).jpg,Training/pituitary_tumor/p (762).jpg,3,3,4,3
+2780,2781,Training/pituitary_tumor/p (763).jpg,Training/pituitary_tumor/p (764).jpg,3,3,6,5
+2781,2782,Training/pituitary_tumor/p (764).jpg,Training/pituitary_tumor/p (765).jpg,3,3,6,4
+2782,2783,Training/pituitary_tumor/p (765).jpg,Training/pituitary_tumor/p (766).jpg,3,3,6,4
+2794,2795,Training/pituitary_tumor/p (776).jpg,Training/pituitary_tumor/p (777).jpg,3,3,6,7
+2799,2800,Training/pituitary_tumor/p (780).jpg,Training/pituitary_tumor/p (781).jpg,3,3,0,0
+2802,2803,Training/pituitary_tumor/p (783).jpg,Training/pituitary_tumor/p (784).jpg,3,3,6,6
+2804,2805,Training/pituitary_tumor/p (785).jpg,Training/pituitary_tumor/p (786).jpg,3,3,2,6
+2804,2806,Training/pituitary_tumor/p (785).jpg,Training/pituitary_tumor/p (787).jpg,3,3,4,7
+2805,2806,Training/pituitary_tumor/p (786).jpg,Training/pituitary_tumor/p (787).jpg,3,3,4,1
+2806,2807,Training/pituitary_tumor/p (787).jpg,Training/pituitary_tumor/p (788).jpg,3,3,4,3
+2806,2808,Training/pituitary_tumor/p (787).jpg,Training/pituitary_tumor/p (789).jpg,3,3,6,7
+2807,2808,Training/pituitary_tumor/p (788).jpg,Training/pituitary_tumor/p (789).jpg,3,3,6,4
+2808,2810,Training/pituitary_tumor/p (789).jpg,Training/pituitary_tumor/p (790).jpg,3,3,2,8
+2809,2821,Training/pituitary_tumor/p (79).jpg,Training/pituitary_tumor/p (80).jpg,3,3,6,3
+2812,2813,Training/pituitary_tumor/p (792).jpg,Training/pituitary_tumor/p (793).jpg,3,3,2,1
+2812,2814,Training/pituitary_tumor/p (792).jpg,Training/pituitary_tumor/p (794).jpg,3,3,4,5
+2813,2814,Training/pituitary_tumor/p (793).jpg,Training/pituitary_tumor/p (794).jpg,3,3,4,4
+2815,2816,Training/pituitary_tumor/p (795).jpg,Training/pituitary_tumor/p (796).jpg,3,3,6,4
+2819,2822,Training/pituitary_tumor/p (799).jpg,Training/pituitary_tumor/p (800).jpg,3,3,6,5
+2821,2832,Training/pituitary_tumor/p (80).jpg,Training/pituitary_tumor/p (81).jpg,3,3,6,3
+2822,2823,Training/pituitary_tumor/p (800).jpg,Training/pituitary_tumor/p (801).jpg,3,3,6,5
+2823,2824,Training/pituitary_tumor/p (801).jpg,Training/pituitary_tumor/p (802).jpg,3,3,6,4
+2827,2828,Training/pituitary_tumor/p (805).jpg,Training/pituitary_tumor/p (806).jpg,3,3,4,8
+2831,2833,Training/pituitary_tumor/p (809).jpg,Training/pituitary_tumor/p (810).jpg,3,3,6,4
+2833,2834,Training/pituitary_tumor/p (810).jpg,Training/pituitary_tumor/p (811).jpg,3,3,6,4
+2842,2844,Training/pituitary_tumor/p (819).jpg,Training/pituitary_tumor/p (820).jpg,3,3,4,4
+2843,2852,Training/pituitary_tumor/p (82).jpg,Training/pituitary_tumor/p (83).jpg,3,3,6,7
+2844,2845,Training/pituitary_tumor/p (820).jpg,Training/pituitary_tumor/p (821).jpg,3,3,4,6
+2844,2846,Training/pituitary_tumor/p (820).jpg,Training/pituitary_tumor/p (822).jpg,3,3,4,8
+2845,2846,Training/pituitary_tumor/p (821).jpg,Training/pituitary_tumor/p (822).jpg,3,3,6,6
+2848,2849,Training/pituitary_tumor/p (824).jpg,Training/pituitary_tumor/p (825).jpg,3,3,6,5
+2848,2850,Training/pituitary_tumor/p (824).jpg,Training/pituitary_tumor/p (826).jpg,3,3,6,5
+2849,2850,Training/pituitary_tumor/p (825).jpg,Training/pituitary_tumor/p (826).jpg,3,3,0,0
+2849,2851,Training/pituitary_tumor/p (825).jpg,Training/pituitary_tumor/p (827).jpg,3,3,6,6
+2850,2851,Training/pituitary_tumor/p (826).jpg,Training/pituitary_tumor/p (827).jpg,3,3,6,6
+2852,2853,Training/pituitary_tumor/p (83).jpg,Training/pituitary_tumor/p (84).jpg,3,3,0,3
+2852,2854,Training/pituitary_tumor/p (83).jpg,Training/pituitary_tumor/p (85).jpg,3,3,4,7
+2853,2854,Training/pituitary_tumor/p (84).jpg,Training/pituitary_tumor/p (85).jpg,3,3,4,4
+2856,2857,Training/pituitary_tumor/p (87).jpg,Training/pituitary_tumor/p (88).jpg,3,3,6,5
+2860,2861,Training/pituitary_tumor/p (90).jpg,Training/pituitary_tumor/p (91).jpg,3,3,2,5
+2860,2862,Training/pituitary_tumor/p (90).jpg,Training/pituitary_tumor/p (92).jpg,3,3,4,8
+2861,2862,Training/pituitary_tumor/p (91).jpg,Training/pituitary_tumor/p (92).jpg,3,3,2,3
+2868,2869,Training/pituitary_tumor/p (98).jpg,Training/pituitary_tumor/p (99).jpg,3,3,6,7
+2870,2969,Testing/glioma_tumor/image(1).jpg,Testing/glioma_tumor/image.jpg,0,0,0,0
+2873,2874,Testing/glioma_tumor/image(11).jpg,Testing/glioma_tumor/image(12).jpg,0,0,0,0
+2873,2960,Testing/glioma_tumor/image(11).jpg,Testing/glioma_tumor/image(90).jpg,0,0,0,0
+2874,2960,Testing/glioma_tumor/image(12).jpg,Testing/glioma_tumor/image(90).jpg,0,0,0,0
+2882,2989,Testing/glioma_tumor/image(2).jpg,Testing/meningioma_tumor/image(13).jpg,0,1,2,1
+2884,2965,Testing/glioma_tumor/image(21).jpg,Testing/glioma_tumor/image(95).jpg,0,0,0,0
+2889,2966,Testing/glioma_tumor/image(26).jpg,Testing/glioma_tumor/image(97).jpg,0,0,0,0
+2891,2892,Testing/glioma_tumor/image(28).jpg,Testing/glioma_tumor/image(29).jpg,0,0,0,0
+2891,2947,Testing/glioma_tumor/image(28).jpg,Testing/glioma_tumor/image(79).jpg,0,0,0,0
+2892,2947,Testing/glioma_tumor/image(29).jpg,Testing/glioma_tumor/image(79).jpg,0,0,0,0
+2893,2926,Testing/glioma_tumor/image(3).jpg,Testing/glioma_tumor/image(6).jpg,0,0,0,0
+2894,2953,Testing/glioma_tumor/image(30).jpg,Testing/glioma_tumor/image(84).jpg,0,0,0,0
+2895,2911,Testing/glioma_tumor/image(31).jpg,Testing/glioma_tumor/image(46).jpg,0,0,0,0
+2902,2955,Testing/glioma_tumor/image(38).jpg,Testing/glioma_tumor/image(86).jpg,0,0,6,5
+2904,2937,Testing/glioma_tumor/image(4).jpg,Testing/glioma_tumor/image(7).jpg,0,0,0,6
+2913,2996,Testing/glioma_tumor/image(48).jpg,Testing/meningioma_tumor/image(2).jpg,0,1,2,0
+2913,3038,Testing/glioma_tumor/image(48).jpg,Testing/meningioma_tumor/image(58).jpg,0,1,0,0
+2913,3065,Testing/glioma_tumor/image(48).jpg,Testing/meningioma_tumor/image(82).jpg,0,1,2,0
+2916,2921,Testing/glioma_tumor/image(50).jpg,Testing/glioma_tumor/image(55).jpg,0,0,0,0
+2918,2967,Testing/glioma_tumor/image(52).jpg,Testing/glioma_tumor/image(98).jpg,0,0,0,0
+2918,2968,Testing/glioma_tumor/image(52).jpg,Testing/glioma_tumor/image(99).jpg,0,0,0,0
+2918,2971,Testing/glioma_tumor/image(52).jpg,Testing/meningioma_tumor/image(10).jpg,0,1,6,6
+2931,2932,Testing/glioma_tumor/image(64).jpg,Testing/glioma_tumor/image(65).jpg,0,0,0,0
+2938,2939,Testing/glioma_tumor/image(70).jpg,Testing/glioma_tumor/image(71).jpg,0,0,0,0
+2945,2949,Testing/glioma_tumor/image(77).jpg,Testing/glioma_tumor/image(80).jpg,0,0,0,0
+2963,2964,Testing/glioma_tumor/image(93).jpg,Testing/glioma_tumor/image(94).jpg,0,0,0,0
+2967,2968,Testing/glioma_tumor/image(98).jpg,Testing/glioma_tumor/image(99).jpg,0,0,0,0
+2967,2971,Testing/glioma_tumor/image(98).jpg,Testing/meningioma_tumor/image(10).jpg,0,1,6,6
+2968,2971,Testing/glioma_tumor/image(99).jpg,Testing/meningioma_tumor/image(10).jpg,0,1,6,6
+2974,2987,Testing/meningioma_tumor/image(106).jpg,Testing/meningioma_tumor/image(126).jpg,1,1,0,0
+2974,3077,Testing/meningioma_tumor/image(106).jpg,Testing/meningioma_tumor/image(93).jpg,1,1,2,1
+2979,3075,Testing/meningioma_tumor/image(113).jpg,Testing/meningioma_tumor/image(91).jpg,1,1,2,1
+2980,3001,Testing/meningioma_tumor/image(118).jpg,Testing/meningioma_tumor/image(24).jpg,1,1,0,0
+2983,3066,Testing/meningioma_tumor/image(121).jpg,Testing/meningioma_tumor/image(83).jpg,1,1,0,0
+2986,3011,Testing/meningioma_tumor/image(125).jpg,Testing/meningioma_tumor/image(33).jpg,1,1,2,0
+2987,3077,Testing/meningioma_tumor/image(126).jpg,Testing/meningioma_tumor/image(93).jpg,1,1,2,1
+2995,3074,Testing/meningioma_tumor/image(19).jpg,Testing/meningioma_tumor/image(90).jpg,1,1,0,0
+2996,3038,Testing/meningioma_tumor/image(2).jpg,Testing/meningioma_tumor/image(58).jpg,1,1,2,0
+2996,3065,Testing/meningioma_tumor/image(2).jpg,Testing/meningioma_tumor/image(82).jpg,1,1,0,0
+2998,3046,Testing/meningioma_tumor/image(21).jpg,Testing/meningioma_tumor/image(65).jpg,1,1,2,0
+3002,3063,Testing/meningioma_tumor/image(25).jpg,Testing/meningioma_tumor/image(80).jpg,1,1,0,0
+3012,3024,Testing/meningioma_tumor/image(34).jpg,Testing/meningioma_tumor/image(45).jpg,1,1,0,0
+3013,3025,Testing/meningioma_tumor/image(35).jpg,Testing/meningioma_tumor/image(46).jpg,1,1,2,1
+3038,3065,Testing/meningioma_tumor/image(58).jpg,Testing/meningioma_tumor/image(82).jpg,1,1,2,0
+3040,3054,Testing/meningioma_tumor/image(6).jpg,Testing/meningioma_tumor/image(72).jpg,1,1,6,8
+3041,3043,Testing/meningioma_tumor/image(60).jpg,Testing/meningioma_tumor/image(62).jpg,1,1,0,0
+3086,3116,Testing/no_tumor/image(10).jpg,Testing/no_tumor/image(33).jpg,2,2,0,0
+3086,3152,Testing/no_tumor/image(10).jpg,Testing/no_tumor/image(66).jpg,2,2,0,0
+3086,3169,Testing/no_tumor/image(10).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+3092,3173,Testing/no_tumor/image(11).jpg,Testing/no_tumor/image(85).jpg,2,2,0,0
+3093,3151,Testing/no_tumor/image(12).jpg,Testing/no_tumor/image(65).jpg,2,2,4,5
+3093,3163,Testing/no_tumor/image(12).jpg,Testing/no_tumor/image(76).jpg,2,2,4,5
+3095,3119,Testing/no_tumor/image(14).jpg,Testing/no_tumor/image(36).jpg,2,2,2,4
+3095,3142,Testing/no_tumor/image(14).jpg,Testing/no_tumor/image(57).jpg,2,2,6,5
+3096,3133,Testing/no_tumor/image(15).jpg,Testing/no_tumor/image(49).jpg,2,2,0,0
+3096,3138,Testing/no_tumor/image(15).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+3096,3153,Testing/no_tumor/image(15).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+3096,3172,Testing/no_tumor/image(15).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+3097,3129,Testing/no_tumor/image(16).jpg,Testing/no_tumor/image(45).jpg,2,2,0,0
+3097,3140,Testing/no_tumor/image(16).jpg,Testing/no_tumor/image(55).jpg,2,2,0,0
+3097,3146,Testing/no_tumor/image(16).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+3102,3159,Testing/no_tumor/image(20).jpg,Testing/no_tumor/image(72).jpg,2,2,2,1
+3103,3155,Testing/no_tumor/image(21).jpg,Testing/no_tumor/image(69).jpg,2,2,0,0
+3104,3147,Testing/no_tumor/image(22).jpg,Testing/no_tumor/image(61).jpg,2,2,0,0
+3104,3158,Testing/no_tumor/image(22).jpg,Testing/no_tumor/image(71).jpg,2,2,0,0
+3106,3157,Testing/no_tumor/image(24).jpg,Testing/no_tumor/image(70).jpg,2,2,0,0
+3107,3160,Testing/no_tumor/image(25).jpg,Testing/no_tumor/image(73).jpg,2,2,0,0
+3108,3161,Testing/no_tumor/image(26).jpg,Testing/no_tumor/image(74).jpg,2,2,4,2
+3109,3164,Testing/no_tumor/image(27).jpg,Testing/no_tumor/image(77).jpg,2,2,2,2
+3111,3122,Testing/no_tumor/image(29).jpg,Testing/no_tumor/image(39).jpg,2,2,0,2
+3111,3131,Testing/no_tumor/image(29).jpg,Testing/no_tumor/image(47).jpg,2,2,2,2
+3111,3145,Testing/no_tumor/image(29).jpg,Testing/no_tumor/image(6).jpg,2,2,2,2
+3111,3149,Testing/no_tumor/image(29).jpg,Testing/no_tumor/image(63).jpg,2,2,4,2
+3113,3156,Testing/no_tumor/image(30).jpg,Testing/no_tumor/image(7).jpg,2,2,6,3
+3114,3154,Testing/no_tumor/image(31).jpg,Testing/no_tumor/image(68).jpg,2,2,0,0
+3115,3150,Testing/no_tumor/image(32).jpg,Testing/no_tumor/image(64).jpg,2,2,0,0
+3116,3152,Testing/no_tumor/image(33).jpg,Testing/no_tumor/image(66).jpg,2,2,0,0
+3116,3169,Testing/no_tumor/image(33).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+3119,3142,Testing/no_tumor/image(36).jpg,Testing/no_tumor/image(57).jpg,2,2,4,3
+3119,3148,Testing/no_tumor/image(36).jpg,Testing/no_tumor/image(62).jpg,2,2,6,4
+3120,3166,Testing/no_tumor/image(37).jpg,Testing/no_tumor/image(79).jpg,2,2,0,0
+3122,3131,Testing/no_tumor/image(39).jpg,Testing/no_tumor/image(47).jpg,2,2,2,4
+3122,3145,Testing/no_tumor/image(39).jpg,Testing/no_tumor/image(6).jpg,2,2,2,0
+3122,3149,Testing/no_tumor/image(39).jpg,Testing/no_tumor/image(63).jpg,2,2,4,4
+3125,3137,Testing/no_tumor/image(41).jpg,Testing/no_tumor/image(52).jpg,2,2,0,0
+3126,3132,Testing/no_tumor/image(42).jpg,Testing/no_tumor/image(48).jpg,2,2,4,0
+3126,3162,Testing/no_tumor/image(42).jpg,Testing/no_tumor/image(75).jpg,2,2,4,0
+3126,3167,Testing/no_tumor/image(42).jpg,Testing/no_tumor/image(8).jpg,2,2,4,2
+3129,3140,Testing/no_tumor/image(45).jpg,Testing/no_tumor/image(55).jpg,2,2,0,0
+3129,3146,Testing/no_tumor/image(45).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+3130,3135,Testing/no_tumor/image(46).jpg,Testing/no_tumor/image(50).jpg,2,2,0,0
+3130,3139,Testing/no_tumor/image(46).jpg,Testing/no_tumor/image(54).jpg,2,2,0,0
+3131,3145,Testing/no_tumor/image(47).jpg,Testing/no_tumor/image(6).jpg,2,2,0,4
+3131,3149,Testing/no_tumor/image(47).jpg,Testing/no_tumor/image(63).jpg,2,2,4,0
+3132,3162,Testing/no_tumor/image(48).jpg,Testing/no_tumor/image(75).jpg,2,2,0,0
+3132,3167,Testing/no_tumor/image(48).jpg,Testing/no_tumor/image(8).jpg,2,2,6,2
+3133,3138,Testing/no_tumor/image(49).jpg,Testing/no_tumor/image(53).jpg,2,2,0,0
+3133,3153,Testing/no_tumor/image(49).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+3133,3172,Testing/no_tumor/image(49).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+3135,3139,Testing/no_tumor/image(50).jpg,Testing/no_tumor/image(54).jpg,2,2,0,0
+3138,3153,Testing/no_tumor/image(53).jpg,Testing/no_tumor/image(67).jpg,2,2,0,0
+3138,3172,Testing/no_tumor/image(53).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+3140,3146,Testing/no_tumor/image(55).jpg,Testing/no_tumor/image(60).jpg,2,2,0,0
+3142,3148,Testing/no_tumor/image(57).jpg,Testing/no_tumor/image(62).jpg,2,2,2,1
+3145,3149,Testing/no_tumor/image(6).jpg,Testing/no_tumor/image(63).jpg,2,2,4,4
+3147,3158,Testing/no_tumor/image(61).jpg,Testing/no_tumor/image(71).jpg,2,2,0,0
+3151,3163,Testing/no_tumor/image(65).jpg,Testing/no_tumor/image(76).jpg,2,2,4,0
+3152,3169,Testing/no_tumor/image(66).jpg,Testing/no_tumor/image(81).jpg,2,2,0,0
+3153,3172,Testing/no_tumor/image(67).jpg,Testing/no_tumor/image(84).jpg,2,2,0,0
+3162,3167,Testing/no_tumor/image(75).jpg,Testing/no_tumor/image(8).jpg,2,2,6,2
+3168,3178,Testing/no_tumor/image(80).jpg,Testing/no_tumor/image(9).jpg,2,2,0,0
+3190,3197,Testing/pituitary_tumor/image(1).jpg,Testing/pituitary_tumor/image(2).jpg,3,3,0,0
+3190,3204,Testing/pituitary_tumor/image(1).jpg,Testing/pituitary_tumor/image(3).jpg,3,3,0,0
+3196,3198,Testing/pituitary_tumor/image(19).jpg,Testing/pituitary_tumor/image(20).jpg,3,3,0,0
+3196,3199,Testing/pituitary_tumor/image(19).jpg,Testing/pituitary_tumor/image(21).jpg,3,3,0,0
+3196,3205,Testing/pituitary_tumor/image(19).jpg,Testing/pituitary_tumor/image(30).jpg,3,3,2,1
+3197,3204,Testing/pituitary_tumor/image(2).jpg,Testing/pituitary_tumor/image(3).jpg,3,3,0,0
+3198,3199,Testing/pituitary_tumor/image(20).jpg,Testing/pituitary_tumor/image(21).jpg,3,3,0,0
+3198,3205,Testing/pituitary_tumor/image(20).jpg,Testing/pituitary_tumor/image(30).jpg,3,3,2,1
+3199,3205,Testing/pituitary_tumor/image(21).jpg,Testing/pituitary_tumor/image(30).jpg,3,3,2,1
+3200,3201,Testing/pituitary_tumor/image(22).jpg,Testing/pituitary_tumor/image(23).jpg,3,3,0,0
+3202,3203,Testing/pituitary_tumor/image(27).jpg,Testing/pituitary_tumor/image(28).jpg,3,3,0,0
+3206,3253,Testing/pituitary_tumor/image(31).jpg,Testing/pituitary_tumor/image(89).jpg,3,3,6,7
+3206,3254,Testing/pituitary_tumor/image(31).jpg,Testing/pituitary_tumor/image(90).jpg,3,3,6,7
+3206,3255,Testing/pituitary_tumor/image(31).jpg,Testing/pituitary_tumor/image(91).jpg,3,3,6,7
+3208,3209,Testing/pituitary_tumor/image(35).jpg,Testing/pituitary_tumor/image(36).jpg,3,3,0,0
+3208,3210,Testing/pituitary_tumor/image(35).jpg,Testing/pituitary_tumor/image(37).jpg,3,3,0,0
+3209,3210,Testing/pituitary_tumor/image(36).jpg,Testing/pituitary_tumor/image(37).jpg,3,3,0,0
+3211,3222,Testing/pituitary_tumor/image(38).jpg,Testing/pituitary_tumor/image(51).jpg,3,3,0,0
+3211,3223,Testing/pituitary_tumor/image(38).jpg,Testing/pituitary_tumor/image(52).jpg,3,3,0,0
+3212,3213,Testing/pituitary_tumor/image(41).jpg,Testing/pituitary_tumor/image(42).jpg,3,3,0,0
+3212,3214,Testing/pituitary_tumor/image(41).jpg,Testing/pituitary_tumor/image(43).jpg,3,3,0,0
+3212,3230,Testing/pituitary_tumor/image(41).jpg,Testing/pituitary_tumor/image(60).jpg,3,3,0,1
+3212,3231,Testing/pituitary_tumor/image(41).jpg,Testing/pituitary_tumor/image(61).jpg,3,3,0,1
+3212,3238,Testing/pituitary_tumor/image(41).jpg,Testing/pituitary_tumor/image(69).jpg,3,3,2,1
+3212,3240,Testing/pituitary_tumor/image(41).jpg,Testing/pituitary_tumor/image(70).jpg,3,3,2,1
+3213,3214,Testing/pituitary_tumor/image(42).jpg,Testing/pituitary_tumor/image(43).jpg,3,3,0,0
+3213,3230,Testing/pituitary_tumor/image(42).jpg,Testing/pituitary_tumor/image(60).jpg,3,3,0,1
+3213,3231,Testing/pituitary_tumor/image(42).jpg,Testing/pituitary_tumor/image(61).jpg,3,3,0,1
+3213,3238,Testing/pituitary_tumor/image(42).jpg,Testing/pituitary_tumor/image(69).jpg,3,3,2,1
+3213,3240,Testing/pituitary_tumor/image(42).jpg,Testing/pituitary_tumor/image(70).jpg,3,3,2,1
+3214,3230,Testing/pituitary_tumor/image(43).jpg,Testing/pituitary_tumor/image(60).jpg,3,3,0,1
+3214,3231,Testing/pituitary_tumor/image(43).jpg,Testing/pituitary_tumor/image(61).jpg,3,3,0,1
+3214,3238,Testing/pituitary_tumor/image(43).jpg,Testing/pituitary_tumor/image(69).jpg,3,3,2,1
+3214,3240,Testing/pituitary_tumor/image(43).jpg,Testing/pituitary_tumor/image(70).jpg,3,3,2,1
+3215,3216,Testing/pituitary_tumor/image(44).jpg,Testing/pituitary_tumor/image(45).jpg,3,3,0,0
+3215,3217,Testing/pituitary_tumor/image(44).jpg,Testing/pituitary_tumor/image(46).jpg,3,3,0,0
+3215,3224,Testing/pituitary_tumor/image(44).jpg,Testing/pituitary_tumor/image(53).jpg,3,3,0,0
+3215,3225,Testing/pituitary_tumor/image(44).jpg,Testing/pituitary_tumor/image(54).jpg,3,3,0,0
+3215,3226,Testing/pituitary_tumor/image(44).jpg,Testing/pituitary_tumor/image(55).jpg,3,3,0,0
+3216,3217,Testing/pituitary_tumor/image(45).jpg,Testing/pituitary_tumor/image(46).jpg,3,3,0,0
+3216,3224,Testing/pituitary_tumor/image(45).jpg,Testing/pituitary_tumor/image(53).jpg,3,3,0,0
+3216,3225,Testing/pituitary_tumor/image(45).jpg,Testing/pituitary_tumor/image(54).jpg,3,3,0,0
+3216,3226,Testing/pituitary_tumor/image(45).jpg,Testing/pituitary_tumor/image(55).jpg,3,3,0,0
+3217,3224,Testing/pituitary_tumor/image(46).jpg,Testing/pituitary_tumor/image(53).jpg,3,3,0,0
+3217,3225,Testing/pituitary_tumor/image(46).jpg,Testing/pituitary_tumor/image(54).jpg,3,3,0,0
+3217,3226,Testing/pituitary_tumor/image(46).jpg,Testing/pituitary_tumor/image(55).jpg,3,3,0,0
+3218,3219,Testing/pituitary_tumor/image(47).jpg,Testing/pituitary_tumor/image(48).jpg,3,3,0,0
+3218,3220,Testing/pituitary_tumor/image(47).jpg,Testing/pituitary_tumor/image(49).jpg,3,3,0,0
+3219,3220,Testing/pituitary_tumor/image(48).jpg,Testing/pituitary_tumor/image(49).jpg,3,3,0,0
+3221,3229,Testing/pituitary_tumor/image(5).jpg,Testing/pituitary_tumor/image(6).jpg,3,3,0,0
+3222,3223,Testing/pituitary_tumor/image(51).jpg,Testing/pituitary_tumor/image(52).jpg,3,3,0,0
+3224,3225,Testing/pituitary_tumor/image(53).jpg,Testing/pituitary_tumor/image(54).jpg,3,3,0,0
+3224,3226,Testing/pituitary_tumor/image(53).jpg,Testing/pituitary_tumor/image(55).jpg,3,3,0,0
+3225,3226,Testing/pituitary_tumor/image(54).jpg,Testing/pituitary_tumor/image(55).jpg,3,3,0,0
+3227,3228,Testing/pituitary_tumor/image(56).jpg,Testing/pituitary_tumor/image(57).jpg,3,3,0,0
+3230,3231,Testing/pituitary_tumor/image(60).jpg,Testing/pituitary_tumor/image(61).jpg,3,3,0,0
+3230,3238,Testing/pituitary_tumor/image(60).jpg,Testing/pituitary_tumor/image(69).jpg,3,3,2,2
+3230,3240,Testing/pituitary_tumor/image(60).jpg,Testing/pituitary_tumor/image(70).jpg,3,3,2,2
+3231,3238,Testing/pituitary_tumor/image(61).jpg,Testing/pituitary_tumor/image(69).jpg,3,3,2,2
+3231,3240,Testing/pituitary_tumor/image(61).jpg,Testing/pituitary_tumor/image(70).jpg,3,3,2,2
+3232,3233,Testing/pituitary_tumor/image(63).jpg,Testing/pituitary_tumor/image(64).jpg,3,3,0,0
+3234,3235,Testing/pituitary_tumor/image(65).jpg,Testing/pituitary_tumor/image(66).jpg,3,3,0,0
+3236,3237,Testing/pituitary_tumor/image(67).jpg,Testing/pituitary_tumor/image(68).jpg,3,3,0,0
+3238,3240,Testing/pituitary_tumor/image(69).jpg,Testing/pituitary_tumor/image(70).jpg,3,3,0,0
+3239,3246,Testing/pituitary_tumor/image(7).jpg,Testing/pituitary_tumor/image(8).jpg,3,3,0,0
+3242,3243,Testing/pituitary_tumor/image(76).jpg,Testing/pituitary_tumor/image(77).jpg,3,3,0,0
+3242,3244,Testing/pituitary_tumor/image(76).jpg,Testing/pituitary_tumor/image(78).jpg,3,3,0,0
+3243,3244,Testing/pituitary_tumor/image(77).jpg,Testing/pituitary_tumor/image(78).jpg,3,3,0,0
+3247,3248,Testing/pituitary_tumor/image(81).jpg,Testing/pituitary_tumor/image(82).jpg,3,3,0,0
+3249,3250,Testing/pituitary_tumor/image(85).jpg,Testing/pituitary_tumor/image(86).jpg,3,3,0,0
+3249,3263,Testing/pituitary_tumor/image(85).jpg,Testing/pituitary_tumor/image.jpg,3,3,0,0
+3250,3263,Testing/pituitary_tumor/image(86).jpg,Testing/pituitary_tumor/image.jpg,3,3,0,0
+3251,3252,Testing/pituitary_tumor/image(87).jpg,Testing/pituitary_tumor/image(88).jpg,3,3,0,0
+3253,3254,Testing/pituitary_tumor/image(89).jpg,Testing/pituitary_tumor/image(90).jpg,3,3,0,0
+3253,3255,Testing/pituitary_tumor/image(89).jpg,Testing/pituitary_tumor/image(91).jpg,3,3,0,0
+3254,3255,Testing/pituitary_tumor/image(90).jpg,Testing/pituitary_tumor/image(91).jpg,3,3,0,0
+3256,3257,Testing/pituitary_tumor/image(92).jpg,Testing/pituitary_tumor/image(93).jpg,3,3,0,0
+3256,3260,Testing/pituitary_tumor/image(92).jpg,Testing/pituitary_tumor/image(96).jpg,3,3,0,0
+3256,3261,Testing/pituitary_tumor/image(92).jpg,Testing/pituitary_tumor/image(97).jpg,3,3,0,0
+3257,3260,Testing/pituitary_tumor/image(93).jpg,Testing/pituitary_tumor/image(96).jpg,3,3,0,0
+3257,3261,Testing/pituitary_tumor/image(93).jpg,Testing/pituitary_tumor/image(97).jpg,3,3,0,0
+3258,3259,Testing/pituitary_tumor/image(94).jpg,Testing/pituitary_tumor/image(95).jpg,3,3,0,0
+3260,3261,Testing/pituitary_tumor/image(96).jpg,Testing/pituitary_tumor/image(97).jpg,3,3,0,0

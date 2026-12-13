@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Explanation-instability metrics (Combined-7153, RN18-s0, held-out pool): Spearman correlation with $U$ and with MSP, and AUROC for errors. Bottom: occlusion faithfulness on the test partition by $S_{\mathrm{var}}$ quartile (drop in $p_{\hat y}$ when the top-10\% Grad-CAM pixels are replaced by a blurred copy, minus the drop for random patches of equal area).}
+\label{tab:xai}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+Metric & $\rho$ with $U$ & $\rho$ with MSP & AUROC \\
+\midrule
+$S_{\mathrm{var}}$ (V1, min--max) & 0.68 & 0.37 & 0.811 \\
+$S_{\mathrm{var}}$, raw maps & 0.75 & 0.07 & 0.548 \\
+$S_{\mathrm{var}}$, unit-sum maps & 0.90 & 0.52 & 0.815 \\
+$S_\rho$ (Spearman) & 0.87 & 0.55 & 0.804 \\
+$S_{\mathrm{SSIM}}$ & 0.80 & 0.51 & 0.809 \\
+$S_{\mathrm{IoU}}$ (top-20\%) & 0.63 & 0.44 & 0.794 \\
+$S_{\mathrm{CoM}}$ & 0.75 & 0.47 & 0.790 \\
+\midrule
+$S_{\mathrm{var}}$ quartile & gap (mean) & $>0$ (\%) & accuracy \\
+\midrule
+Q1 (stable) & +0.077 & 71 & 0.996 \\
+Q2 & +0.097 & 73 & 0.992 \\
+Q3 & +0.099 & 77 & 0.969 \\
+Q4 (unstable) & +0.182 & 77 & 0.840 \\
+\midrule
+All test images & +0.114 & 74 & $\rho(S,\text{gap})=0.21$ \\
+Randomised last block & \multicolumn{3}{l}{CAM Spearman to trained: median 0.00} \\
+\bottomrule
+\end{tabular}
+\end{table}
