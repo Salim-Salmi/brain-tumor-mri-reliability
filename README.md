@@ -2,9 +2,9 @@
 
 **Code, released results and manuscript for a leakage-audited evaluation of reliability signals and risk-controlled selective classification for brain tumour MRI.**
 
-Salim Salmi and Lahcen Oughdir, Sidi Mohamed Ben Abdellah University, Fez, Morocco.
+Salim Salmi 
 
-This repository accompanies the manuscript *"Does Explanation Instability Add to Confidence? A Leakage-Audited Evaluation of Reliability Signals and Certified Selective Classification for Brain Tumor MRI"* (submitted for review; PDF in [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf)).
+This repository accompanies the manuscript *"Does Explanation Instability Add to Confidence? A Leakage-Audited Evaluation of Reliability Signals and Certified Selective Classification for Brain Tumor MRI"
 
 It includes:
 - all analysis code;
